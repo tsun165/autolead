@@ -50,7 +50,7 @@ def test_columns_are_matched_or_skipped(result):
 def test_questions_for_unknown_column_and_missing_salutation(result):
     ids = {q["id"] for q in result.questions}
     assert "col:Biển số xe cũ" in ids
-    # Notes say "anh An", "chị Bình"… but never name người chấm B, Thắng, Vinh, Mai: ask, do not guess (ADR-003).
+    # Notes say "anh An", "chị Bình"… but never name Long, Thắng, Vinh, Mai: ask, do not guess (ADR-003).
     asked = {q["text"] for q in result.questions if q["kind"] == "name"}
     assert asked == {f"{n} gọi là?" for n in ("Lê Hoàng Long", "Vũ Đức Thắng", "Đỗ Quang Vinh", "Bùi Thanh Mai")}
     assert _row(result, "Nguyễn Văn An").salutation == "anh"

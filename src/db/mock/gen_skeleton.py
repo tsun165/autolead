@@ -1,6 +1,6 @@
 """Generate the lead skeleton for the mock dataset (ADR-027, step 2).
 
-Distributions: docs/research/2026-10-02-mock-data-vn-market.md. Fixed seed and fixed "today",
+Distributions: from internal market research. Fixed seed and fixed "today",
 so a rerun gives the same file. Text slots ("text": null, summary_md, transcript) are left
 empty for the AI writers (step 3). Expected score/tier come from the real engine + barem v0.
 

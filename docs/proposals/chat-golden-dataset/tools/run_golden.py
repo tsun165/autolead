@@ -381,7 +381,7 @@ def judge(run: dict, case: dict) -> dict:
 
 def runnable(case: dict) -> str | None:
     """Lý do bỏ qua một case (chưa viết xong), hoặc None nếu chạy được."""
-    if case.get("cho_son"):
+    if case.get("cho_po"):
         return "nhãn chờ PO trả lời (A4)"
     if case.get("tinh_suat") is False and case.get("tap") == "test":
         return "không tính suất"

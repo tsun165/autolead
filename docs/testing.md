@@ -9,7 +9,6 @@ không cần DB):
 
 | File | Kiểm gì | Cần DB |
 |---|---|---|
-| `tests/test_ai_logging.py` | Hook Codex, Gemini CLI và Antigravity trên Windows: launcher `_pyrun.cmd`, ghi prompt tiếng Việt và sự kiện lifecycle qua `commandWindows`, có metadata Git; dùng log tạm, skip trên hệ điều hành khác | Không |
 | `tests/test_scoring/test_engine.py` | Lõi chấm điểm đọc barem v0: điểm, hạng, lý do | Không |
 | `tests/test_scoring/test_reasons.py` | Mọi mã đóng góp của barem đang dùng đều có câu chữ | Không |
 | `tests/test_signals.py` | Bộ dựng tín hiệu: cọc mới nhất, số lần không nghe liên tiếp, bỏ dòng đã hoàn tác, mua xong thì sang chu kỳ mới; căn cứ RAW mới nhất | Không |

@@ -1,5 +1,5 @@
 {
-  "_about": "Danh mục mock (ADR-027). Mẫu xe lấy từ crawl Gemini 2026-10-02 (docs/research/2026-10-02-catalog-crawl-result.json). Giá màu cơ bản = giá niêm yết bản thường tháng 9/2026 (oto.com.vn); VF 2, VF Wild: giá mock. Màu, mã hex, giá màu nổi bật, tồn kho, khuyến mại: mock. Bảo hành, hậu mãi: theo crawl, chưa kiểm chứng (future work, chưa hiện ở giao diện).",
+  "_about": "Danh mục mock (ADR-027). Mẫu xe lấy từ crawl Gemini 2026-10-02. Giá màu cơ bản = giá niêm yết bản thường tháng 9/2026 (oto.com.vn); VF 2, VF Wild: giá mock. Màu, mã hex, giá màu nổi bật, tồn kho, khuyến mại: mock. Bảo hành, hậu mãi: theo crawl, chưa kiểm chứng (future work, chưa hiện ở giao diện).",
   "colors": {
     "Trắng": "#F2F2F0",
     "Đen": "#1C1C1E",

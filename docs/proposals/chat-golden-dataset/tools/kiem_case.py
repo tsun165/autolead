@@ -89,7 +89,7 @@ def check(case: dict, ids: set, lead_ids: set, catalog: list[str]) -> tuple[list
     cid = case.get("id", "?")
     if not case.get("id"):
         err.append("thiếu id")
-    if case.get("cho_son") or case.get("trang_thai") == "chua_viet":
+    if case.get("cho_po") or case.get("trang_thai") == "chua_viet":
         return err, warn  # chưa viết hoặc chờ PO: chỉ soát id
     for k in ("tap", "tang", "nhom", "what"):
         if not case.get(k):

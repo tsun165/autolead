@@ -25,7 +25,7 @@
 # Khoá "tu_van_vien_thay": huong_diem (tang | giam | giu), ly_do (xem tay), tom_tat_moi (true | false), nut (khong |
 #   xac_nhan | chon_khach). Khoá "kiem_them": ngay_moc, khoi_buoc, tom_tat_khong_co, tom_tat_co, cung_diem_voi,
 #   so_mau_xe, ds_khach (17/10: mã khách trong khối danh sách). tom_tat_khong_co / tom_tat_co so trên chữ đã bỏ dấu, với các dòng tóm tắt mới của lượt.
-# cho_son: true = nhãn chờ PO trả lời ở A4; runner bỏ qua ô này (08/10: không còn ô nào).
+# cho_po: true = nhãn chờ PO trả lời ở A4; runner bỏ qua ô này (08/10: không còn ô nào).
 #
 # Soát lại toàn bộ ngày 08/10 (đối chiếu spec, ADR, dữ liệu khách mock seed 04/10 và code chat): sửa T-GR-01
 # (thêm cách nói thiếu nhu cầu), T-GR-02 (tình huống đổi khả năng tài chính cho rõ), T-GV-03 (câu tự nhiên hơn),
