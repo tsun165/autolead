@@ -1,0 +1,156 @@
+{
+  "_about": "Danh mục mock (ADR-027). Mẫu xe lấy từ crawl Gemini 2026-10-02 (docs/research/2026-10-02-catalog-crawl-result.json). Giá màu cơ bản = giá niêm yết bản thường tháng 9/2026 (oto.com.vn); VF 2, VF Wild: giá mock. Màu, mã hex, giá màu nổi bật, tồn kho, khuyến mại: mock. Bảo hành, hậu mãi: theo crawl, chưa kiểm chứng (future work, chưa hiện ở giao diện).",
+  "colors": {
+    "Trắng": "#F2F2F0",
+    "Đen": "#1C1C1E",
+    "Xám": "#6E7176",
+    "Bạc": "#BFC2C5",
+    "Đỏ": "#A3161F",
+    "Xanh dương": "#1F4E8C",
+    "Xanh lá": "#3E6B48",
+    "Vàng": "#E3B341",
+    "Hồng": "#E8A5B5",
+    "Cam": "#C8641E"
+  },
+  "models": [
+    {
+      "name": "VF 2",
+      "trim": "Tiêu chuẩn",
+      "warranty_text": null,
+      "aftersales_text": null,
+      "variants": [
+        {"color": "Trắng", "price": 188000000, "stock_qty": 6},
+        {"color": "Vàng", "price": 193000000, "stock_qty": 2},
+        {"color": "Hồng", "price": 193000000, "stock_qty": 1},
+        {"color": "Xanh lá", "price": 193000000, "stock_qty": 0}
+      ]
+    },
+    {
+      "name": "VF 3",
+      "trim": "Eco",
+      "warranty_text": "Bảo hành xe 7 năm hoặc 160.000 km; pin 8 năm không giới hạn km",
+      "aftersales_text": "Cứu hộ miễn phí 24/7, sạc lưu động 24/7",
+      "variants": [
+        {"color": "Trắng", "price": 285000000, "stock_qty": 8},
+        {"color": "Xám", "price": 285000000, "stock_qty": 4},
+        {"color": "Vàng", "price": 290000000, "stock_qty": 3},
+        {"color": "Hồng", "price": 290000000, "stock_qty": 2},
+        {"color": "Xanh lá", "price": 290000000, "stock_qty": 1}
+      ]
+    },
+    {
+      "name": "VF 5",
+      "trim": "Tiêu chuẩn",
+      "warranty_text": "Bảo hành xe 7 năm hoặc 160.000 km; pin 8 năm không giới hạn km",
+      "aftersales_text": "Cứu hộ miễn phí 24/7 trong thời gian bảo hành",
+      "variants": [
+        {"color": "Trắng", "price": 496000000, "stock_qty": 0},
+        {"color": "Đen", "price": 496000000, "stock_qty": 5},
+        {"color": "Xám", "price": 496000000, "stock_qty": 7},
+        {"color": "Đỏ", "price": 503000000, "stock_qty": 3},
+        {"color": "Xanh dương", "price": 503000000, "stock_qty": 0}
+      ]
+    },
+    {
+      "name": "VF 6",
+      "trim": "Eco",
+      "warranty_text": "Bảo hành xe 7 năm hoặc 160.000 km; pin 8 năm không giới hạn km",
+      "aftersales_text": "Cứu hộ 24/7, xưởng dịch vụ không ngày nghỉ",
+      "variants": [
+        {"color": "Trắng", "price": 646000000, "stock_qty": 9},
+        {"color": "Đen", "price": 646000000, "stock_qty": 4},
+        {"color": "Xám", "price": 646000000, "stock_qty": 0},
+        {"color": "Bạc", "price": 646000000, "stock_qty": 3},
+        {"color": "Đỏ", "price": 654000000, "stock_qty": 2},
+        {"color": "Xanh dương", "price": 654000000, "stock_qty": 1}
+      ]
+    },
+    {
+      "name": "VF 7",
+      "trim": "Eco",
+      "warranty_text": "Bảo hành xe 10 năm hoặc 200.000 km; pin 10 năm không giới hạn km",
+      "aftersales_text": "Cứu hộ 24/7, xưởng dịch vụ không ngày nghỉ",
+      "variants": [
+        {"color": "Trắng", "price": 740000000, "stock_qty": 6},
+        {"color": "Đen", "price": 740000000, "stock_qty": 5},
+        {"color": "Xám", "price": 740000000, "stock_qty": 3},
+        {"color": "Bạc", "price": 740000000, "stock_qty": 2},
+        {"color": "Đỏ", "price": 748000000, "stock_qty": 0}
+      ]
+    },
+    {
+      "name": "VF 8",
+      "trim": "Eco",
+      "warranty_text": "Bảo hành xe 10 năm hoặc 200.000 km; pin 10 năm không giới hạn km",
+      "aftersales_text": "Cứu hộ 24/7, sửa chữa lưu động, xưởng dịch vụ không ngày nghỉ",
+      "variants": [
+        {"color": "Trắng", "price": 898000000, "stock_qty": 4},
+        {"color": "Đen", "price": 898000000, "stock_qty": 3},
+        {"color": "Xám", "price": 898000000, "stock_qty": 2},
+        {"color": "Bạc", "price": 898000000, "stock_qty": 1},
+        {"color": "Xanh dương", "price": 910000000, "stock_qty": 1}
+      ]
+    },
+    {
+      "name": "VF 9",
+      "trim": "Eco",
+      "warranty_text": "Bảo hành xe 10 năm hoặc 200.000 km; pin 10 năm không giới hạn km",
+      "aftersales_text": "Cứu hộ 24/7, cam kết mua lại",
+      "variants": [
+        {"color": "Trắng", "price": 1348000000, "stock_qty": 2},
+        {"color": "Đen", "price": 1348000000, "stock_qty": 3},
+        {"color": "Xám", "price": 1348000000, "stock_qty": 1},
+        {"color": "Bạc", "price": 1348000000, "stock_qty": 1}
+      ]
+    },
+    {
+      "name": "VF Wild",
+      "trim": "Base",
+      "warranty_text": null,
+      "aftersales_text": null,
+      "variants": [
+        {"color": "Trắng", "price": 950000000, "stock_qty": 2},
+        {"color": "Đen", "price": 950000000, "stock_qty": 2},
+        {"color": "Xám", "price": 950000000, "stock_qty": 1},
+        {"color": "Cam", "price": 962000000, "stock_qty": 1}
+      ]
+    }
+  ],
+  "promotions": [
+    {
+      "title": "Ưu đãi tháng 10 — giảm 4% giá xe (mock)",
+      "body_text": "Giảm 4% giá niêm yết cho khách đặt cọc trong tháng 10/2026. Không áp dụng cùng chương trình thu cũ đổi mới. (mock)",
+      "valid_from": "2026-10-01",
+      "valid_to": "2026-10-31",
+      "applies_to": ["VF 5", "VF 6", "VF 7"]
+    },
+    {
+      "title": "Hỗ trợ lãi suất 8,9% năm đầu (mock)",
+      "body_text": "Khách vay mua xe qua ngân hàng liên kết được cố định lãi suất 8,9%/năm trong 12 tháng đầu, vay tối đa 80% giá trị xe, kỳ hạn tới 8 năm. Từ năm thứ hai lãi thả nổi theo ngân hàng. (mock)",
+      "valid_from": "2026-09-01",
+      "valid_to": "2026-12-31",
+      "applies_to": ["VF 2", "VF 3", "VF 5", "VF 6", "VF 7", "VF 8", "VF 9", "VF Wild"]
+    },
+    {
+      "title": "Tặng bảo hiểm thân vỏ 1 năm (mock)",
+      "body_text": "Tặng 1 năm bảo hiểm thân vỏ cho khách nhận xe trước 30/11/2026. (mock)",
+      "valid_from": "2026-10-01",
+      "valid_to": "2026-11-30",
+      "applies_to": ["VF 8", "VF 9"]
+    },
+    {
+      "title": "Miễn phí sạc tại trạm công cộng (mock)",
+      "body_text": "Miễn phí sạc tại trạm sạc công cộng của hãng tới hết 30/06/2027 cho xe xuất hoá đơn trong năm 2026. (mock)",
+      "valid_from": "2026-07-01",
+      "valid_to": "2026-12-31",
+      "applies_to": ["VF 2", "VF 3", "VF 5", "VF 6", "VF 7", "VF 8", "VF 9", "VF Wild"]
+    },
+    {
+      "title": "Thu cũ đổi mới xe xăng — trợ giá 30 triệu (mock)",
+      "body_text": "Khách bán lại xe xăng đang dùng cho đại lý được trợ giá thêm 30 triệu đồng khi mua xe mới. (mock)",
+      "valid_from": "2026-08-01",
+      "valid_to": "2026-09-30",
+      "applies_to": ["VF 6", "VF 7"]
+    }
+  ]
+}

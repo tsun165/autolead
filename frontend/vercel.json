@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/api/:path*", "destination": "https://c4-app-p102-api.onrender.com/api/:path*" },
+    { "source": "/health", "destination": "https://c4-app-p102-api.onrender.com/health" }
+  ]
+}

@@ -1,0 +1,45 @@
+# Scoring barem v0 (MOCK) — single source of truth for rule-based lead scoring.
+# Numbers are assumptions tuned via cross-check (Gemini, ChatGPT); not validated on
+# real sales data. See docs/decisions/ADR-022.md and docs/spec/open-questions.md.
+# Admin-only: never shown to consultants (ADR-014).
+version: v0
+status: mock
+
+score_range: [0, 100]   # final score is clamped to this range
+llm_adjustment_k: 5     # LLM may adjust within [-k, +k], with a quoted evidence
+tiers:                  # operational thresholds, not purchase probabilities
+  hot: 70               # score >= 70
+  warm: 40              # 40 <= score < 70; below 40 is cold
+
+# Every "unknown" value scores 0 (missing info is not bad info).
+fields:
+  finance:
+    unknown: 0
+    insufficient: -10
+    enough_with_loan: 12
+    enough_cash: 15
+  co_decider:
+    unknown: 0
+    self: 10
+    yes_not_involved: -5
+    yes_involved: 12
+  interested_models:
+    unknown: 0
+    one: 10
+    many: 5
+  milestones:           # completed actions only ("wants to" is not "did")
+    test_drive_done: 25
+    deposit_placed: 30
+    deposit_cancelled: -15  # the deposit milestone is also removed
+  contact:
+    no_answer_consecutive:  # highest matching rule applies
+      - {min: 3, points: -10}
+      - {min: 5, points: -15}
+    rejected: -30
+
+# Days from today to the customer-stated expected purchase date (ADR-019).
+# More than 90 days, or a date already passed: 0.
+urgency_days:
+  - {max: 7, points: 20}
+  - {max: 30, points: 12}
+  - {max: 90, points: 5}

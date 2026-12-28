@@ -1,0 +1,177 @@
+{
+  "leads": [
+    {
+      "key": "L21",
+      "fields": [
+        "Anh tự quyết định việc mua xe, không cần người khác cùng chốt. (ghi chú {d:39})"
+      ],
+      "models": [
+        "Anh đang cân nhắc VF 5 cho nhu cầu xe gia đình. (ghi chú {d:20})",
+        "Trước đó anh cũng quan tâm VF 6, nhưng sau khi xem thêm thì nghiêng về VF 5 hơn. (ghi chú {d:39})"
+      ],
+      "events": [
+        "Anh nghe máy, trao đổi về nhu cầu xe gia đình và phương án tài chính. (ghi chú {d:31})",
+        "Anh nghe máy, nói đang nghiêng về VF 5 và muốn xem kỹ chi phí sử dụng. (ghi chú {d:20})",
+        "Anh đã lái thử VF 5. (ghi chú {d:18})"
+      ],
+      "summary_md": "## Nhu cầu\n- Đang cân nhắc VF 5 cho nhu cầu xe gia đình. (ghi chú {d:20})\n## Sở thích\n- Từ VF 6 chuyển sang nghiêng về VF 5 sau khi tìm hiểu thêm. (ghi chú {d:20})\n## Lưu ý khi tiếp cận\n- Quan tâm lãi suất vay và chi phí bảo dưỡng. (ghi chú {d:31})\n- Đã lái thử VF 5. (ghi chú {d:18})",
+      "transcript": "TVV: Anh đang xem VF 5 đúng không anh?\nKH: Ừ em, anh đang nghiêng VF 5.\nTVV: Trước anh có xem VF 6 nữa đúng không ạ?\nKH: Có, nhưng anh thấy VF 5 hợp nhu cầu hơn.\nTVV: Mình mua chủ yếu phục vụ gia đình hay đi cá nhân anh?\nKH: Gia đình là chính em.\nTVV: Anh đã tính phương án vay chưa ạ?\nKH: Có xem qua rồi, anh quan tâm lãi suất.\nTVV: Còn chi phí bảo dưỡng anh có muốn em gửi bảng tham khảo không?\nKH: Có, cái này anh cũng muốn biết rõ.\nTVV: Anh đã lái thử VF 5 chưa ạ?\nKH: Rồi em, anh lái thử rồi.\nTVV: Cảm nhận xe ổn không anh?\nKH: Khá ổn, đang cân nhắc thêm thôi.\nTVV: Màu xe mình có yêu cầu gì không anh?\nKH: Màu nào cũng được em."
+    },
+    {
+      "key": "L22",
+      "fields": [
+        "Anh có đủ ngân sách nếu vay thêm, đang tính phương án trả góp để mua xe. (ghi chú {d:36})",
+        "Anh dự kiến khoảng 7 tháng nữa mới mua xe, chưa có kế hoạch chốt sớm. (ghi chú {d:37})"
+      ],
+      "models": [
+        "Anh đang quan tâm VF 6 cho nhu cầu sử dụng gia đình. (ghi chú {d:38})"
+      ],
+      "events": [
+        "Anh nghe máy và trao đổi về nhu cầu mua VF 6. (ghi chú {d:37})",
+        "Anh nghe máy, hỏi thêm về phương án vay và chi phí sử dụng. (ghi chú {d:36})",
+        "Anh nghe máy, vẫn giữ VF 6 trong danh sách nhưng chưa có kế hoạch mua sớm. (ghi chú {d:15})",
+        "Đã gọi nhưng anh không nghe máy. (ghi chú {d:0})"
+      ],
+      "summary_md": "## Nhu cầu\n- Quan tâm VF 6 cho nhu cầu xe gia đình, dự kiến mua khoảng 7 tháng nữa. (ghi chú {d:37})\n## Sở thích\n- Đang tập trung tìm hiểu VF 6. (ghi chú {d:38})\n## Lưu ý khi tiếp cận\n- Có ý định vay để đủ ngân sách. (ghi chú {d:36})\n- Quan tâm chi phí bảo dưỡng, pin và bảo hành pin. (ghi chú {d:36})"
+    },
+    {
+      "key": "L23",
+      "fields": [
+        "Anh có đủ ngân sách nếu vay thêm, đang tính phương án trả góp cho phần còn thiếu. (ghi chú {d:16})",
+        "Vợ/chồng có cùng tham gia quyết định nhưng chưa trực tiếp đi xem xe hoặc trao đổi với TVV. (ghi chú {d:14})",
+        "Anh dự kiến khoảng 2 tháng nữa sẽ mua xe. (ghi chú {d:35})"
+      ],
+      "models": [
+        "Anh đang quan tâm VF 5, gần đây ưu tiên mẫu này hơn. (ghi chú {d:2})",
+        "Trước đó anh tìm hiểu VF 6 cho nhu cầu gia đình. (ghi chú {d:16})"
+      ],
+      "events": [
+        "Anh nghe máy và trao đổi về nhu cầu xe gia đình. (ghi chú {d:16})",
+        "Anh nghe máy, nói đang bàn thêm với vợ/chồng trước khi quyết định. (ghi chú {d:14})",
+        "Anh đã lái thử VF 5. (ghi chú {d:13})",
+        "Anh nghe máy, cập nhật rằng hiện đang nghiêng về VF 5. (ghi chú {d:2})"
+      ],
+      "summary_md": "## Nhu cầu\n- Đang cân nhắc xe gia đình, hiện nghiêng về VF 5 và dự kiến mua khoảng 2 tháng nữa. (ghi chú {d:2})\n## Sở thích\n- Đã lái thử VF 5, trước đó từng tìm hiểu VF 6. (ghi chú {d:13})\n## Người ảnh hưởng tới quyết định\n- Vợ/chồng cùng quyết định nhưng chưa trực tiếp tham gia. (ghi chú {d:14})\n## Lưu ý khi tiếp cận\n- Có ý định vay để đủ ngân sách. (ghi chú {d:16})\n- Quan tâm sạc ở chung cư. (ghi chú {d:16})"
+    },
+    {
+      "key": "L24",
+      "fields": [
+        "Bố mẹ đã cùng tham gia xem xét và trao đổi về việc mua xe. (ghi chú {d:19})"
+      ],
+      "models": [
+        "Chị đang quan tâm VF 5, phù hợp nhu cầu xe đầu tiên. (ghi chú {d:19})"
+      ],
+      "events": [
+        "Chị nghe máy và trao đổi về nhu cầu mua xe đầu tiên. (ghi chú {d:23})",
+        "Chị nghe máy, tiếp tục trao đổi về VF 5. (ghi chú {d:20})",
+        "Chị nghe máy, bố mẹ đã cùng tham gia xem xét xe. (ghi chú {d:19})",
+        "Chị nghe máy, vẫn đang cân nhắc trước khi chốt. (ghi chú {d:16})"
+      ],
+      "summary_md": "## Nhu cầu\n- Đang tìm xe đầu tiên, hiện quan tâm VF 5. (ghi chú {d:19})\n## Sở thích\n- Tập trung vào VF 5. (ghi chú {d:19})\n## Người ảnh hưởng tới quyết định\n- Bố mẹ đã cùng tham gia xem xét và trao đổi về xe. (ghi chú {d:19})\n## Lưu ý khi tiếp cận\n- Quan tâm quãng đường về quê. (ghi chú {d:23})"
+    },
+    {
+      "key": "L25",
+      "fields": [
+        "Hiện anh chưa đủ tiền để mua xe theo ngân sách đang có. (ghi chú {d:14})",
+        "Bố mẹ đã cùng tham gia quyết định và đã trao đổi, xem xe với anh. (ghi chú {d:33})"
+      ],
+      "models": [
+        "Anh từng quan tâm VF 3, chủ yếu xem xe nhỏ gọn. (ghi chú {d:33})",
+        "Sau đó anh chuyển sang tìm hiểu VF 5. (ghi chú {d:14})"
+      ],
+      "events": [
+        "Anh nghe máy và trao đổi về nhu cầu mua xe. (ghi chú {d:14})",
+        "Anh đã lái thử VF 3. (ghi chú {d:0})"
+      ],
+      "summary_md": "## Nhu cầu\n- Đang tìm xe đầu tiên, hiện quan tâm VF 5. (ghi chú {d:14})\n## Sở thích\n- Trước đó xem VF 3, sau đó chuyển sang VF 5. (ghi chú {d:14})\n## Người ảnh hưởng tới quyết định\n- Bố mẹ đã cùng tham gia xem xe và trao đổi. (ghi chú {d:33})\n## Lưu ý khi tiếp cận\n- Hiện chưa đủ tiền mua xe. (ghi chú {d:14})\n- Quan tâm màu đang hết hàng và phương án sạc ở chung cư. (ghi chú {d:14})\n- Đã lái thử VF 3. (ghi chú {d:0})"
+    },
+    {
+      "key": "L26",
+      "fields": [
+        "Chị dự kiến khoảng 5 tháng rưỡi nữa mới mua xe, hiện chưa có kế hoạch lấy xe sớm. (ghi chú {d:8})"
+      ],
+      "models": [
+        "Chị đang quan tâm VF 7 cho nhu cầu nâng cấp hoặc làm xe thứ hai. (ghi chú {d:8})"
+      ],
+      "events": [
+        "Chị nghe máy và trao đổi về nhu cầu nâng cấp xe. (ghi chú {d:29})",
+        "Chị nghe máy, tiếp tục hỏi về pin và thời gian giao xe. (ghi chú {d:26})",
+        "Chị nghe máy, vẫn đang tìm hiểu VF 7 nhưng chưa chốt thời gian gần. (ghi chú {d:25})",
+        "Chị nghe máy và cập nhật lại nhu cầu về VF 7. (ghi chú {d:8})"
+      ],
+      "summary_md": "## Nhu cầu\n- Đang quan tâm VF 7 để nâng cấp hoặc làm xe thứ hai, dự kiến mua khoảng 5 tháng rưỡi nữa. (ghi chú {d:8})\n## Sở thích\n- Quan tâm VF 7 và không ưu tiên màu tối. (ghi chú {d:8})\n## Lưu ý khi tiếp cận\n- Quan tâm pin, bảo hành pin và thời gian giao xe. (ghi chú {d:26})"
+    },
+    {
+      "key": "L27",
+      "fields": [
+        "Anh hiện chưa đủ tiền để mua xe theo phương án tài chính đang có. (ghi chú {d:24})",
+        "Anh tự quyết định việc mua xe. (ghi chú {d:15})",
+        "Anh dự kiến khoảng 3 tháng nữa sẽ mua xe. (ghi chú {d:15})"
+      ],
+      "models": [
+        "Anh đang quan tâm VF 6 để phục vụ nhu cầu chạy dịch vụ. (ghi chú {d:15})"
+      ],
+      "events": [
+        "Anh nghe máy và trao đổi về nhu cầu mua xe chạy dịch vụ. (ghi chú {d:16})",
+        "Anh nghe máy, tiếp tục hỏi về VF 6 và phương án sử dụng. (ghi chú {d:15})",
+        "Anh đã lái thử VF 6. (ghi chú {d:15})",
+        "Anh nghe máy, nói vẫn đang cân nhắc thời điểm mua. (ghi chú {d:11})"
+      ],
+      "summary_md": "## Nhu cầu\n- Quan tâm VF 6 để chạy dịch vụ, dự kiến mua khoảng 3 tháng nữa. (ghi chú {d:15})\n## Sở thích\n- Đã lái thử VF 6. (ghi chú {d:15})\n## Lưu ý khi tiếp cận\n- Hiện chưa đủ tiền mua xe. (ghi chú {d:24})\n- Quan tâm quãng đường về quê. (ghi chú {d:16})\n- Không thích màu tối. (ghi chú {d:15})",
+      "transcript": "TVV: Anh Hiếu đang xem VF 6 để chạy dịch vụ đúng không ạ?\nKH: Đúng em, anh đang tính VF 6.\nTVV: Mình dự kiến lấy xe khoảng bao lâu nữa anh?\nKH: Chắc tầm ba tháng nữa.\nTVV: Tài chính mình đã chuẩn bị đủ chưa anh?\nKH: Chưa đủ em, cái này anh còn phải tính.\nTVV: Anh có cần thêm người cùng quyết định không ạ?\nKH: Không, anh tự quyết được.\nTVV: Anh đã lái thử VF 6 rồi đúng không?\nKH: Rồi, anh lái rồi.\nTVV: Cảm giác xe thế nào anh?\nKH: Khá ổn, chạy dịch vụ anh thấy hợp.\nTVV: Anh có băn khoăn gì thêm không?\nKH: Anh quan tâm quãng đường đi được, nhất là lúc về quê.\nTVV: Màu xe mình có yêu cầu gì không anh?\nKH: Màu tối thì anh không thích.\nTVV: Em gửi anh thêm thông tin VF 6 nhé.\nKH: Ừ em, gửi anh xem."
+    },
+    {
+      "key": "L28",
+      "fields": [
+        "Anh có đủ ngân sách nếu vay thêm, đang tính phương án trả góp. (ghi chú {d:17})",
+        "Vợ/chồng đã cùng tham gia quyết định và đã trực tiếp xem xe. (ghi chú {d:24})"
+      ],
+      "models": [
+        "Anh đang quan tâm VF 7 cho nhu cầu xe gia đình. (ghi chú {d:10})"
+      ],
+      "events": [
+        "Anh nghe máy, trao đổi về nhu cầu xe gia đình và so sánh với xe xăng cùng tầm. (ghi chú {d:24})",
+        "Anh nghe máy, hỏi thêm về phương án vay và chi phí sử dụng. (ghi chú {d:17})",
+        "Anh nghe máy, tiếp tục trao đổi về VF 7 và việc sạc ở chung cư. (ghi chú {d:13})",
+        "Anh nghe máy, nói đang cân nhắc thêm trước khi quyết định. (ghi chú {d:10})"
+      ],
+      "summary_md": "## Nhu cầu\n- Đang quan tâm VF 7 cho nhu cầu xe gia đình. (ghi chú {d:10})\n## Sở thích\n- Quan tâm VF 7, không thích màu tối. (ghi chú {d:10})\n## Người ảnh hưởng tới quyết định\n- Vợ/chồng đã cùng tham gia xem xe và quyết định. (ghi chú {d:24})\n## Lưu ý khi tiếp cận\n- Có ý định vay để đủ ngân sách. (ghi chú {d:17})\n- Quan tâm so sánh với xe xăng cùng tầm giá và sạc ở chung cư. (ghi chú {d:24})"
+    },
+    {
+      "key": "L29",
+      "fields": [
+        "Anh đủ tiền mua xe bằng tiền mặt, không cần vay. (ghi chú {d:2})",
+        "Bố mẹ có cùng tham gia quyết định nhưng chưa trực tiếp xem xe hay trao đổi với TVV. (ghi chú {d:7})",
+        "Anh dự kiến khoảng 5 tuần nữa sẽ mua xe. (ghi chú {d:2})"
+      ],
+      "models": [
+        "Anh đang quan tâm VF 5 cho nhu cầu xe đầu tiên. (ghi chú {d:20})"
+      ],
+      "events": [
+        "Anh nghe máy và trao đổi về nhu cầu mua xe đầu tiên. (ghi chú {d:20})",
+        "Anh nghe máy, nói sẽ trao đổi thêm với bố mẹ trước khi quyết định. (ghi chú {d:7})",
+        "Anh nghe máy, tiếp tục trao đổi về VF 5. (ghi chú {d:5})",
+        "Anh đã lái thử VF 5. (ghi chú {d:3})",
+        "Anh nghe máy và cập nhật lại kế hoạch mua xe. (ghi chú {d:2})"
+      ],
+      "summary_md": "## Nhu cầu\n- Đang quan tâm VF 5 cho nhu cầu xe đầu tiên, dự kiến mua khoảng 5 tuần nữa. (ghi chú {d:2})\n## Sở thích\n- Quan tâm VF 5, không có yêu cầu đặc biệt về màu. (ghi chú {d:20})\n## Người ảnh hưởng tới quyết định\n- Bố mẹ cùng quyết định nhưng chưa trực tiếp tham gia. (ghi chú {d:7})\n## Lưu ý khi tiếp cận\n- Mối lo chính là pin và bảo hành pin. (ghi chú {d:20})\n- Anh không đề cập nhu cầu vay, đã xác nhận đủ tiền mặt. (ghi chú {d:2})",
+      "transcript": "TVV: Anh đang xem VF 5 đúng không ạ?\nKH: Vâng em, anh đang xem VF 5.\nTVV: Mình tính lấy xe khoảng khi nào anh?\nKH: Chắc hơn tháng nữa anh lấy.\nTVV: Về tài chính anh có cần vay không?\nKH: Không, anh đủ tiền mặt rồi.\nTVV: Bố mẹ có cùng tham gia quyết định không anh?\nKH: Có, nhưng bố mẹ chưa đi xem cùng anh.\nTVV: Anh có lo gì về xe không ạ?\nKH: Anh quan tâm pin với bảo hành pin.\nTVV: Anh đã lái thử VF 5 chưa?\nKH: Rồi, anh vừa lái thử mấy hôm trước.\nTVV: Cảm giác xe thế nào anh?\nKH: Ổn em, khá hợp nhu cầu.\nTVV: Vậy mình chốt VF 5 luôn không anh?\nKH: Anh muốn chốt luôn, nhưng phải hỏi bố mẹ thêm.\nTVV: Dạ, em gửi lại thông tin để anh trao đổi với bố mẹ nhé.\nKH: Ừ em, gửi anh."
+    },
+    {
+      "key": "L30",
+      "fields": [
+        "Anh đủ tiền mua xe bằng tiền mặt, không cần vay. (ghi chú {d:22})",
+        "Vợ/chồng hoặc con đã cùng tham gia xem xét và trao đổi về việc mua xe. (ghi chú {d:22})"
+      ],
+      "models": [
+        "Anh đang quan tâm VF 9 cho nhu cầu nâng cấp hoặc xe thứ hai. (ghi chú {d:12})",
+        "Anh cũng từng xem VF Wild và cân nhắc thêm phương án này. (ghi chú {d:22})"
+      ],
+      "events": [
+        "Anh nghe máy và trao đổi về nhu cầu nâng cấp xe. (ghi chú {d:12})",
+        "Anh nghe máy, tiếp tục so sánh VF 9 với VF Wild. (ghi chú {d:11})"
+      ],
+      "summary_md": "## Nhu cầu\n- Đang cân nhắc nâng cấp hoặc mua xe thứ hai. (ghi chú {d:12})\n## Sở thích\n- Đang xem VF 9, đồng thời từng cân nhắc VF Wild. (ghi chú {d:22})\n## Người ảnh hưởng tới quyết định\n- Vợ/chồng hoặc con đã cùng tham gia xem xét xe. (ghi chú {d:22})\n## Lưu ý khi tiếp cận\n- Mua bằng tiền mặt, không cần vay. (ghi chú {d:22})\n- Quan tâm so sánh với xe xăng cùng tầm giá và pin, bảo hành pin. (ghi chú {d:12})\n- Không thích màu tối. (ghi chú {d:22})"
+    }
+  ]
+}

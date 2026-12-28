@@ -1,0 +1,188 @@
+{
+  "leads": [
+    {
+      "key": "L01",
+      "fields": [
+        "Bố mẹ cùng quyết, bố đã gọi điện trao đổi trực tiếp với TVV, nghiêng về VF 5."
+      ],
+      "models": [
+        "KH quan tâm VF 3 để đi làm trong phố, thích màu đỏ. KH nói mình tuổi Mão mệnh Thổ nên muốn chọn đỏ cho hợp mệnh.",
+        "Bố KH muốn xem thêm VF 5 vì rộng hơn VF 3, KH đang cân nhắc."
+      ],
+      "events": [
+        "KH đã mua VF 7 bên mình, xe để bố mẹ đi lại là chính.",
+        "KH được người quen giới thiệu quay lại, giờ muốn mua xe riêng đầu tiên cho mình đi làm. Hỏi kỹ xe điện bán lại có mất giá nhiều không.",
+        "KH nghe máy, hỏi chi phí bảo dưỡng định kỳ VF 3 so với xe xăng; đã gửi bảng chi phí qua Zalo.",
+        "Bố KH gọi cùng KH hỏi thêm VF 5, bố muốn xe rộng hơn. Chưa hẹn lịch xem xe."
+      ],
+      "summary_md": "## Nhu cầu\n- Mua xe riêng đầu tiên để đi làm; xe VF 7 mua trước đó để bố mẹ đi (ghi chú {d:145})\n- Đang cân nhắc VF 3 để đi trong phố (ghi chú {d:131})\n- Bố muốn xem thêm VF 5 vì rộng hơn (ghi chú {d:123})\n\n## Sở thích\n- Thích màu đỏ (ghi chú {d:131})\n\n## Người ảnh hưởng tới quyết định\n- Bố mẹ cùng quyết, bố đã gọi điện trao đổi trực tiếp, nghiêng VF 5 (ghi chú {d:123})\n\n## Lưu ý khi tiếp cận\n- Lo xe điện bán lại mất giá (ghi chú {d:145})\n- Quan tâm chi phí bảo dưỡng so với xe xăng, đã gửi bảng chi phí (ghi chú {d:131})\n\n## Lịch sử mua\n- Đã mua VF 7 tại đại lý, xe để bố mẹ đi lại (ghi chú {d:486})",
+      "transcript": null
+    },
+    {
+      "key": "L02",
+      "fields": [
+        "Chị định vay khoảng một nửa giá xe, phần còn lại tự có; hỏi gói lãi ưu đãi năm đầu.",
+        "Chị tự quyết, xe mua cho chị đi lại riêng, không phải hỏi ai.",
+        "Chị chưa vội, tính khoảng gần 6 tháng nữa mới lấy xe, đợi bán xe cũ trước."
+      ],
+      "models": [
+        "Chị nhắn qua Facebook hỏi VF 7, chỉ thích màu xám.",
+        "Tính quãng đường về quê xong, chị chuyển sang hỏi VF 8 vì pin đi được xa hơn."
+      ],
+      "events": [
+        "Gọi lại theo tin nhắn Facebook, chị nghe máy. Quê chị cách khoảng 200km, hỏi VF 7 sạc đầy có đi một mạch về được không.",
+        "Chị nghe máy, trao đổi thủ tục vay và thời gian dự kiến mua.",
+        "Gửi chị bản đồ trạm sạc dọc đường về quê, chị bảo sẽ xem kỹ.",
+        "Gọi tư vấn VF 8, so quãng đường với VF 7; chị nghiêng VF 8, hẹn gửi bảng trả góp qua Zalo.",
+        "Gọi không nghe máy.",
+        "Không bắt máy, đã nhắn Zalo nhắc bảng trả góp.",
+        "Vẫn không liên lạc được, tạm để một thời gian rồi gọi lại."
+      ],
+      "summary_md": "## Nhu cầu\n- Đổi xe cũ, mua xe đi lại riêng; định lấy xe sau khoảng gần 6 tháng kể từ lúc trao đổi, đợi bán xe cũ (ghi chú {d:143})\n- Ban đầu hỏi VF 7, sau nghiêng VF 8 vì pin đi xa hơn (ghi chú {d:139})\n- Vay khoảng một nửa giá xe, quan tâm lãi ưu đãi năm đầu (ghi chú {d:145})\n\n## Sở thích\n- Chỉ thích màu xám (ghi chú {d:146})\n\n## Thói quen liên lạc\n- Hay rảnh nghe máy buổi trưa (transcript {d:139})\n- Có giai đoạn gọi nhiều lần không nghe máy, đã nhắn Zalo (ghi chú {d:135})\n\n## Người ảnh hưởng tới quyết định\n- Tự quyết, không cần hỏi ai (ghi chú {d:145})\n\n## Lưu ý khi tiếp cận\n- Quê cách khoảng 200 km, lo pin không đủ đi một mạch (ghi chú {d:145})\n- Đã gửi bản đồ trạm sạc dọc đường về quê (ghi chú {d:141})\n- Đã hứa gửi bảng trả góp VF 8 qua Zalo (ghi chú {d:139})",
+      "transcript": "TVV: Alo, em chào chị Ngọc ạ, em gọi từ đại lý VinFast, chị có hỏi bên em về VF 7 ấy ạ.\nKH: À ừ, chị đây. Em nói đi.\nTVV: Dạ, lần trước chị bảo quê chị cách tầm hai trăm cây. Em tính lại thì VF 7 đi một chiều thoải mái, nhưng chị muốn đi cho dư dả thì em nghĩ chị xem thêm VF 8 ạ.\nKH: Ờ, thế VF 8 sạc đầy đi được bao nhiêu?\nTVV: Dạ theo công bố thì hơn bốn trăm cây, chạy đường trường thực tế chị cứ trừ hao đi một ít ạ.\nKH: Thế thì được đấy. Chị chỉ sợ đang đi giữa đường hết pin thôi.\nTVV: Dạ dọc đường giờ trạm sạc nhiều rồi chị ạ, em gửi chị bản đồ rồi đấy ạ.\nKH: Ừ chị xem rồi. Mà VF 8 có màu xám không em? Chị chỉ thích màu xám thôi.\nTVV: Dạ có ạ, màu xám bên em vẫn có xe.\nKH: Thế thì chắc chị lấy luôn VF 8 thôi, khỏi VF 7.\nTVV: Dạ vâng, thế em xếp lịch cho chị qua lái thử hay làm thủ tục cọc luôn ạ?\nKH: Thôi chưa, chị nói thế thôi chứ bây giờ chưa lấy đâu. Phải tầm 5–6 tháng nữa, chị bán cái xe cũ đã.\nTVV: Dạ. Còn khoản vay thì chị vẫn tính như lần trước ạ?\nKH: Chị không vay nhiều đâu, tầm một nửa thôi, còn lại chị tự lo.\nTVV: Dạ, năm đầu lãi ưu đãi khoảng 8,9% chị ạ. Em làm bảng trả góp cho VF 8 gửi chị nhé.\nKH: Ừ, gửi qua Zalo cho chị. Việc này chị tự quyết, không phải hỏi ai, cứ gửi chị xem.\nTVV: Dạ vâng. Lần sau em gọi chị giờ nào tiện ạ?\nKH: Em cứ gọi buổi trưa, tầm đấy chị hay rảnh.\nTVV: Dạ em cảm ơn chị, em chào chị ạ."
+    },
+    {
+      "key": "L03",
+      "fields": [
+        "Anh trả tiền mặt toàn bộ, không có nhu cầu vay.",
+        "Anh tự quyết, xe mua thêm cho anh đi lại, không cần bàn với ai.",
+        "Anh hẹn tầm 5 tháng rưỡi nữa mới mua, giờ tìm hiểu trước cho kỹ."
+      ],
+      "models": [
+        "Anh được bạn giới thiệu, quan tâm VF 8 làm xe thứ hai trong nhà; hỏi kỹ chính sách bảo hành pin."
+      ],
+      "events": [
+        "Anh nghe máy, hỏi xe điện dùng vài năm bán lại mất giá bao nhiêu so với xe xăng.",
+        "Gọi lại sau thời gian dài, anh vẫn quan tâm VF 8 và giữ kế hoạch mua như đã hẹn; hỏi thêm pin dùng lâu có bị chai không."
+      ],
+      "summary_md": "## Nhu cầu\n- Mua VF 8 làm xe thứ hai trong nhà, được bạn giới thiệu (ghi chú {d:140})\n- Trả tiền mặt toàn bộ, không vay (ghi chú {d:140})\n- Hẹn mua sau khoảng 5 tháng rưỡi kể từ lúc trao đổi (ghi chú {d:131})\n- Vẫn giữ kế hoạch mua VF 8 (ghi chú {d:4})\n\n## Người ảnh hưởng tới quyết định\n- Tự quyết (ghi chú {d:131})\n\n## Lưu ý khi tiếp cận\n- Quan tâm chính sách bảo hành pin (ghi chú {d:140})\n- Lo pin dùng lâu bị chai (ghi chú {d:4})\n- Lo giá bán lại xe điện so với xe xăng (ghi chú {d:131})",
+      "transcript": null
+    },
+    {
+      "key": "L04",
+      "fields": [
+        "Anh tính vay khoảng 70%, trả trước phần còn lại; hỏi lãi suất ưu đãi năm đầu.",
+        "Anh tự quyết, xe mua để anh tự chạy dịch vụ.",
+        "Anh nói gần 3 tháng nữa sẽ lấy xe, đang thu xếp hồ sơ vay."
+      ],
+      "models": [
+        "Anh hỏi lại VF 6, muốn xe rộng cho khách ngồi thoải mái.",
+        "Anh cũng cân nhắc VF 5 vì giá lăn bánh thấp hơn."
+      ],
+      "events": [
+        "Anh nghe máy, hỏi giá lăn bánh tại Bắc Ninh cho xe chạy dịch vụ; đã gửi bảng giá qua Zalo. Ban ngày anh chở khách, chỉ nghe máy sáng sớm hoặc tối.",
+        "Gọi buổi tối, anh nghe máy, bảo chưa thu xếp xong tiền, để sau tính tiếp.",
+        "Anh chủ động gọi lại, so sánh VF 5 và VF 6 cho chạy dịch vụ, hỏi thủ tục vay."
+      ],
+      "summary_md": "## Nhu cầu\n- Mua xe điện để tự chạy dịch vụ ở Bắc Ninh (transcript {d:134})\n- Đang so VF 6 (rộng cho khách) và VF 5 (giá lăn bánh thấp hơn) (ghi chú {d:9})\n- Dự kiến lấy xe sau gần 3 tháng kể từ lúc trao đổi (ghi chú {d:9})\n- Vay khoảng 70%, quan tâm lãi suất ưu đãi năm đầu (ghi chú {d:9})\n\n## Sở thích\n- Màu nào cũng được (transcript {d:134})\n\n## Thói quen liên lạc\n- Chỉ nghe máy sáng sớm hoặc buổi tối, ban ngày chở khách (ghi chú {d:134})\n\n## Người ảnh hưởng tới quyết định\n- Tự quyết (ghi chú {d:138})\n\n## Lưu ý khi tiếp cận\n- Rất quan tâm giá lăn bánh tại Bắc Ninh, đã gửi bảng giá (ghi chú {d:134})",
+      "transcript": "TVV: Alo, em chào anh Thành, em là tư vấn viên VinFast, anh có bình luận trên TikTok bên em hỏi xe chạy dịch vụ ạ.\nKH: À ừ, đúng rồi. Anh đang tính mua con xe điện chạy dịch vụ.\nTVV: Dạ anh chạy khu vực nào ạ?\nKH: Anh chạy ở Bắc Ninh, thỉnh thoảng có khách lên Hà Nội.\nTVV: Dạ, chạy dịch vụ thì bên em có mấy mẫu anh em hay chạy lắm, em gửi anh thông số từng mẫu nhé.\nKH: Ừ, cái anh quan tâm nhất là giá lăn bánh ấy, ra biển Bắc Ninh hết bao nhiêu tất cả?\nTVV: Dạ, em tính đủ thuế phí, biển số rồi gửi qua Zalo cho anh, mỗi mẫu một bảng ạ.\nKH: Ờ gửi anh. Nói thật là giờ mà giá tốt, có xe sẵn là anh lấy luôn.\nTVV: Dạ thế anh có cần em đặt lịch lái thử cuối tuần không ạ?\nKH: Thôi chưa, để anh xem giá đã. Chắc cũng phải cuối năm, chưa vội đâu.\nTVV: Dạ vâng. Màu thì anh có yêu cầu gì không ạ?\nKH: Màu nào cũng được, chạy dịch vụ thì quan trọng gì màu.\nTVV: Dạ. Việc mua xe thì anh tự quyết hay có bàn với ai trong nhà không ạ?\nKH: Anh tự quyết hết, xe anh chạy mà.\nTVV: Dạ, thế anh tiện nghe máy giờ nào để em gọi ạ?\nKH: Sáng sớm hoặc tối muộn ấy, ban ngày anh đang chở khách không nghe được.\nTVV: Dạ vâng, em gửi bảng giá ngay ạ. Em chào anh.\nKH: Ừ, chào em."
+    },
+    {
+      "key": "L05",
+      "fields": [
+        "Chị hẹn sau Tết mới mua, đợi có xe đúng màu chị muốn."
+      ],
+      "models": [
+        "Chị xem VF 7 ở sự kiện trưng bày xe, để lại số nhờ tư vấn thêm cho xe gia đình."
+      ],
+      "events": [
+        "Gọi tư vấn VF 7, chị chỉ thích màu xanh nhưng màu này đang hết hàng.",
+        "Chị nghe máy, vẫn chờ màu xanh, chưa muốn đổi sang màu khác.",
+        "Nhắn Zalo báo có thêm xe VF 7 về nhưng chưa có màu xanh; chị lo đường về quê ít trạm sạc.",
+        "Chị báo không mua nữa, gia đình đã lấy xe xăng cho tiện đi đường đèo về quê, chờ màu xanh lâu quá."
+      ],
+      "summary_md": "## Nhu cầu\n- Mua xe gia đình, quan tâm VF 7 từ sự kiện trưng bày (ghi chú {d:135})\n- Từng hẹn sau Tết mới mua (ghi chú {d:56})\n- Đã báo không mua nữa, gia đình lấy xe xăng (ghi chú {d:0})\n\n## Sở thích\n- Chỉ thích màu xanh, không ưng màu khác; màu này đang hết hàng (ghi chú {d:124})\n\n## Lưu ý khi tiếp cận\n- Lo quãng đường về quê hơn 250 km đường đèo, ít trạm sạc (transcript {d:56})\n- Lý do không mua: chờ màu xanh lâu và cần xe tiện đi đường đèo về quê (ghi chú {d:0})",
+      "transcript": "TVV: Chào chị Phương, bên em vừa về thêm xe VF 7 ạ, chị còn quan tâm k ạ\nKH: chị vẫn quan tâm em ơi. có màu xanh chưa\nTVV: Dạ màu xanh vẫn chưa về chị ạ, hiện chỉ có trắng với đen thôi ạ\nKH: thế thôi. chị chỉ thích xanh, mấy màu kia ko ưng\nTVV: Dạ em hỏi kho rồi, màu xanh chắc phải vài tháng nữa mới có ạ\nKH: ừ. thật ra chị muốn cọc luôn để giữ suất nhưng màu ko có thì cọc làm gì\nTVV: Dạ chị có thể cọc trước, khi nào xe màu xanh về em báo chị ạ\nKH: thôi để chị tính. chắc sang năm, sau tết chị mới mua\nKH: mà e cho chị hỏi VF 7 đi về quê chị hơn 250km đường đèo có ổn ko\nTVV: Dạ pin VF 7 đủ đi một chiều chị ạ, đường đèo thì hao hơn chút, em gửi chị mấy trạm sạc dọc đường nhé\nKH: ok e gửi đi. đường lên đấy ít trạm lắm chị sợ\nTVV: Dạ em gửi ngay ạ. Khi nào có xe màu xanh em nhắn chị luôn nhé\nKH: ừ có thì báo chị nhé\nTVV: Dạ vâng ạ"
+    },
+    {
+      "key": "L06",
+      "fields": [
+        "Chị định vay khoảng 75%, phần trả trước chị đã để dành được.",
+        "Chị xin lùi lịch nhận xe, khoảng hơn 3 tháng nữa mới lấy vì đang chờ ngân hàng duyệt hồ sơ vay."
+      ],
+      "models": [
+        "Chị quan tâm VF 3 để đi làm trong phố, hỏi sạc ở chung cư thế nào.",
+        "Chị hỏi thêm VF 2 để so giá, màu nào cũng được miễn giá tốt."
+      ],
+      "events": [
+        "Chị nghe máy, hỏi chung cư có cho sạc dưới hầm không, và về quê khoảng 150km thì VF 3 có đủ pin không.",
+        "Chị qua showroom lái thử VF 3, ưng xe nhỏ gọn dễ đỗ.",
+        "Chị đã đặt cọc VF 3, màu chọn theo xe có sẵn.",
+        "Chị nghe máy, xác nhận vẫn giữ cọc VF 3; ban quản lý chung cư đã đồng ý cho lắp sạc."
+      ],
+      "summary_md": "## Nhu cầu\n- Mua xe đầu tiên đi làm trong phố, chọn VF 3 sau khi so với VF 2 (ghi chú {d:79})\n- Đã lái thử và đặt cọc VF 3 (ghi chú {d:69})\n- Vay khoảng 75%, phần trả trước tự có (ghi chú {d:126})\n- Xin lùi nhận xe khoảng hơn 3 tháng kể từ lần gọi gần nhất, chờ ngân hàng duyệt vay (ghi chú {d:0})\n\n## Sở thích\n- Màu nào cũng được, ưu tiên giá tốt (ghi chú {d:79})\n- Ưng VF 3 nhỏ gọn, dễ đỗ (ghi chú {d:75})\n\n## Lưu ý khi tiếp cận\n- Lo sạc ở chung cư; ban quản lý đã đồng ý cho lắp sạc (ghi chú {d:0})\n- Lo quãng đường về quê khoảng 150 km với VF 3 (ghi chú {d:79})",
+      "transcript": null
+    },
+    {
+      "key": "L07",
+      "fields": [
+        "Chị bàn cùng chồng, chồng đã gọi hotline hỏi xe trước, hai vợ chồng cùng chọn."
+      ],
+      "models": [
+        "Anh chị chốt quan tâm VF 7, muốn màu xanh dương nhưng màu này đang chờ hàng."
+      ],
+      "events": [
+        "Gọi lại theo yêu cầu từ hotline, chị nghe máy, cần xe 5 chỗ cho gia đình; chỉ thích màu xanh dương. Nên gọi sau 5 giờ chiều.",
+        "Chị đọc thông tin đã gửi, hỏi thêm thời gian chờ xe màu xanh dương.",
+        "Chị xác nhận anh chị nghiêng VF 7, hẹn cả hai qua lái thử.",
+        "Anh chị qua showroom lái thử VF 7, chồng lái là chính, cả hai đều ưng.",
+        "Chị đã đặt cọc VF 7 màu xanh dương, chấp nhận chờ xe về.",
+        "Báo chị dự kiến thời gian xe màu xanh dương về, chị đồng ý chờ.",
+        "Gọi cập nhật tình trạng xe, chị không nghe máy."
+      ],
+      "summary_md": "## Nhu cầu\n- Xe 5 chỗ cho gia đình có hai con nhỏ (transcript {d:120})\n- Đã lái thử và đặt cọc VF 7 màu xanh dương (ghi chú {d:106})\n\n## Sở thích\n- Chỉ thích màu xanh dương (ghi chú {d:120})\n- Chồng muốn xe chạy êm, gầm cao (transcript {d:120})\n\n## Thói quen liên lạc\n- Giờ hành chính bận, nên gọi sau 5 giờ chiều (ghi chú {d:120})\n\n## Người ảnh hưởng tới quyết định\n- Chồng cùng quyết, đã gọi hotline và đi lái thử cùng (ghi chú {d:113})\n\n## Lưu ý khi tiếp cận\n- Màu xanh dương đang chờ hàng; chị đồng ý chờ, cần cập nhật khi xe về (ghi chú {d:102})",
+      "transcript": "TVV: Alo, em chào chị Hà, em là tư vấn viên VinFast, nhà mình vừa gọi hotline hỏi xe gia đình ấy ạ.\nKH: À đúng rồi em, anh nhà chị gọi đấy, chị bảo anh ấy gọi hỏi trước.\nTVV: Dạ, nhà mình đang tìm xe tầm bao nhiêu chỗ ạ?\nKH: Năm chỗ thôi em, nhà có hai đứa nhỏ, đi lại trong phố với cuối tuần đi chơi.\nTVV: Dạ vâng, tầm đấy thì em gửi chị mấy mẫu SUV năm chỗ để anh chị xem nhé.\nKH: Ừ. Chị nói trước nhé, chị chỉ thích màu xanh dương thôi, nghe bảo màu đấy hay hết hàng lắm hả em?\nTVV: Dạ đúng là màu xanh dương đang ít xe chị ạ, có mẫu phải chờ. Em kiểm tra kho rồi báo chị cụ thể.\nKH: Ừ, kiểm tra giúp chị.\nTVV: Dạ. Việc chọn xe thì chị quyết hay anh nhà mình quyết ạ?\nKH: Chị tự quyết được, nhưng mà anh ấy lái nhiều hơn nên ý anh ấy cũng quan trọng. Anh ấy đang ngồi đây này, bảo là muốn xe chạy êm, gầm cao một tí.\nTVV: Dạ vâng ạ. Thế anh chị muốn qua showroom lái thử khi nào ạ?\nKH: Chị muốn qua lái thử luôn nhưng phải đợi anh ấy sắp xếp, chắc tuần sau.\nTVV: Dạ vâng. Em hỏi thêm là chị tiện nghe máy giờ nào ạ?\nKH: Giờ hành chính chị hay họp, em gọi sau 5 giờ chiều nhé.\nTVV: Dạ em nhớ rồi ạ. Em gửi thông tin qua Zalo cho chị ngay.\nKH: Ừ cảm ơn em.\nTVV: Dạ em chào chị ạ."
+    },
+    {
+      "key": "L08",
+      "fields": [
+        "Chị tính vay khoảng 70% giá xe, trả trước phần còn lại.",
+        "Chị nhắn qua TikTok hỏi xe gia đình, bảo phải bàn với chồng; chồng chưa xem xe hay hỏi gì."
+      ],
+      "models": [],
+      "events": [
+        "Chị nghe máy, hỏi màu đỏ chị thích đang hết thì bao lâu có; chưa chốt mẫu nào."
+      ],
+      "summary_md": "## Nhu cầu\n- Mua xe gia đình, chưa chốt mẫu (ghi chú {d:106})\n- Vay khoảng 70% giá xe (ghi chú {d:106})\n\n## Sở thích\n- Thích màu đỏ, màu này đang hết hàng (ghi chú {d:106})\n\n## Người ảnh hưởng tới quyết định\n- Phải bàn với chồng, chồng chưa xem xe hay trao đổi (ghi chú {d:118})",
+      "transcript": null
+    },
+    {
+      "key": "L09",
+      "fields": [
+        "Anh tự quyết, mua thêm xe cho anh đi lại, không cần hỏi ai.",
+        "Anh nói khoảng 9 tháng nữa, tầm sau Tết mới mua, giờ xem trước."
+      ],
+      "models": [
+        "Anh được người quen giới thiệu, quan tâm VF 9 làm xe thứ hai.",
+        "Anh cũng hỏi VF Wild để chở đồ về quê, hay đi đường xấu."
+      ],
+      "events": [
+        "Gửi báo giá VF 9 và VF Wild qua Zalo; màu anh muốn cho VF Wild đang hết, anh hỏi chi phí bảo dưỡng.",
+        "Anh nghe máy, đã xem bảng chi phí bảo dưỡng, thấy nhẹ hơn xe xăng.",
+        "Anh gọi lại hỏi đợt xe tới có VF Wild màu xanh quân đội không; chưa có lịch về.",
+        "Gọi hỏi thăm, anh vẫn giữ kế hoạch, chờ có màu mới quyết."
+      ],
+      "summary_md": "## Nhu cầu\n- Mua thêm xe, cân nhắc VF 9 và VF Wild (ghi chú {d:113})\n- VF Wild để chở đồ về quê, hay đi đường xấu (ghi chú {d:113})\n- Dự kiến mua sau khoảng 9 tháng kể từ lần đầu trao đổi, tầm sau Tết (ghi chú {d:113})\n\n## Sở thích\n- Ưng VF Wild màu xanh quân đội, màu này đang hết hàng (ghi chú {d:50})\n\n## Thói quen liên lạc\n- Thường chỉ xem tin nhắn buổi tối (transcript {d:63})\n\n## Người ảnh hưởng tới quyết định\n- Tự quyết (ghi chú {d:8})\n\n## Lưu ý khi tiếp cận\n- Quan tâm chi phí bảo dưỡng, đã gửi bảng; thấy nhẹ hơn xe xăng (ghi chú {d:51})\n- Chờ có màu mới quyết (ghi chú {d:8})",
+      "transcript": "TVV: Chào anh Việt, em gửi anh báo giá VF 9 và VF Wild như anh hỏi ạ\nKH: ok e. con wild có màu xanh quân đội chưa e\nTVV: Dạ màu đấy hiện chưa có xe anh ạ, đang chờ đợt sau\nKH: tiếc thế. a ưng màu đấy nhất\nKH: có màu là a lấy wild luôn, khỏi xem vf9\nTVV: Dạ thế anh có muốn đặt cọc giữ suất màu đó không ạ\nKH: chưa e. a hỏi thế thôi. chắc sang năm ra tết a mới mua\nTVV: Dạ vâng ạ. Anh còn hỏi chi phí bảo dưỡng đúng không ạ\nKH: ừ. bảo dưỡng 1 năm hết bao nhiu, a chở đồ về quê đi đường xấu nhiều\nTVV: Dạ xe điện bảo dưỡng nhẹ hơn xe xăng nhiều, chủ yếu kiểm tra phanh, lốp, nước làm mát. Em gửi anh bảng chi phí định kỳ nhé\nKH: ok gửi a. vf9 thì sao, xe to bảo dưỡng chắc đắt\nTVV: Dạ VF 9 nhỉnh hơn chút do lốp to, em ghi rõ trong bảng ạ\nKH: ừ để a xem. tối a mới xem dc điện thoại\nTVV: Dạ vâng, em nhắn tối cho anh ạ"
+    },
+    {
+      "key": "L10",
+      "fields": [
+        "Anh bảo bố mẹ sẽ góp phần trả trước nên phải hỏi ý bố mẹ, bố mẹ chưa đi xem xe.",
+        "Anh định khoảng 4 tháng nữa mua, đợi tích thêm tiền."
+      ],
+      "models": [
+        "Anh quan tâm VF 3 để đi làm, chỉ thích màu vàng."
+      ],
+      "events": [
+        "Anh mua VF 5 bên mình, xe để bố mẹ đi lại.",
+        "Anh nhắn Zalo hỏi mua xe riêng cho mình; kể bố mẹ đều là giáo viên, VF 5 để bố mẹ đi làm. Hỏi lãi suất vay mua xe.",
+        "Anh nghe máy, hỏi VF 3 về quê khoảng 120km có ổn không, hẹn lái thử.",
+        "Anh qua showroom lái thử VF 3, thấy đi phố ổn.",
+        "Anh đã đặt cọc VF 3 màu vàng, hỏi thêm gói vay lãi ưu đãi năm đầu."
+      ],
+      "summary_md": "## Nhu cầu\n- Mua xe riêng đi làm, chọn VF 3 (ghi chú {d:5})\n- Dự kiến mua sau khoảng 4 tháng kể từ lần trao đổi, đợi tích thêm tiền (ghi chú {d:83})\n- Đã lái thử và đặt cọc VF 3 màu vàng (ghi chú {d:1})\n\n## Sở thích\n- Chỉ thích màu vàng (ghi chú {d:5})\n\n## Người ảnh hưởng tới quyết định\n- Bố mẹ góp tiền trả trước, cần hỏi ý; bố mẹ chưa đi xem xe (ghi chú {d:5})\n\n## Lưu ý khi tiếp cận\n- Quan tâm lãi suất vay, gói ưu đãi năm đầu (ghi chú {d:1})\n- Lo quãng đường về quê khoảng 120 km với VF 3 (ghi chú {d:5})\n\n## Lịch sử mua\n- Đã mua VF 5 tại đại lý, xe để bố mẹ đi lại (ghi chú {d:774})",
+      "transcript": null
+    }
+  ]
+}

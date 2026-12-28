@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --c-background: 255 255 255;
+    --c-surface: 249 249 248;
+    --c-border: 234 234 234;
+    --c-muted: 120 119 116;
+    --c-text: 17 17 17;
+  }
+  /* Dark mode: only white <-> black (and the greys) swap. */
+  .dark {
+    --c-background: 17 17 17;
+    --c-surface: 26 26 26;
+    --c-border: 46 46 46;
+    --c-muted: 155 154 151;
+    --c-text: 255 255 255;
+  }
+  body {
+    @apply bg-background text-textMain antialiased;
+    line-height: 1.6;
+  }
+}
+
+/* Custom scrollbar for minimalist look */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background-color: rgb(var(--c-border));
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background-color: rgb(var(--c-muted));
+}

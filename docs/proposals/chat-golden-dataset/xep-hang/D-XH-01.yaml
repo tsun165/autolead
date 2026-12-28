@@ -1,0 +1,87 @@
+# Bộ xếp hạng DEV D-XH-01 — chép từ pilot R1 (soạn 06/10) ngày 07/10. Người chấm A duyệt: đọc lại từng khách (giữ,
+# sửa hay thay), rồi cả hai mới xếp. Là tập dev nên được xem kết quả và bàn nhiều lần.
+#
+# Cách làm (chấm mù, ADR-009):
+#   1. Mỗi người đọc 7 khách ở xep-mu.md (file này đã có thứ tự mô phỏng và thứ tự của người chấm A) và tự xếp "sáng mai nên gọi ai
+#      trước". Làm RIÊNG, không bàn với nhau, không mở barem, không chạy script trước khi điền.
+#   2. Điền đủ 7 mã theo thứ tự gọi trước → gọi sau vào thu_tu.cham_a hoặc thu_tu.cham_b, ví dụ [C, A, ...].
+#   3. Chạy tools/xep_hang.py với đường dẫn file này. Sau khi hai người cùng xem kết quả thì họp chốt thu_tu.chot.
+#
+# Khối tin_hieu là dữ liệu cho script chấm bằng barem, cùng nội dung với mo_ta; người xếp chỉ cần đọc mo_ta.
+# "Cuối năm" (khách E): từ 08/10 coi là cụm mơ hồ, ngay_du_kien để trống — cùng quy ước với T-MH-02: finalize 3.7 cho
+# thấy "cuối năm" hiểu được hai cách (trước 31/12 hay trước Tết âm lịch), ADR-018 chỉ ghi ngày khi cụm khớp đúng một
+# khoảng; trùng đề xuất A4 của người chấm B. PO chốt "cuối năm" = 31/12 thì đổi lại thành 2026-12-31 (E 10 → 15 điểm, thứ tự
+# barem của bộ không đổi).
+# Thứ tự tham khảo theo góc nhìn người bán xe (mô phỏng, 07/10) ở tham-khao-nguoi-trong-nghe.md; không phải nhãn
+# của người chấm A hay người chấm B, muốn giữ chấm mù thì tự xếp xong mới mở.
+#
+# 08/10: để kịp hạn, thu_tu.chot tạm điền bằng thứ tự mô phỏng theo góc nhìn người
+# bán xe và khoá mo_ta. thu_tu.cham_a, thu_tu.cham_b để trống: người chấm A, B chưa xếp; điền thay sẽ thành hai người xếp
+# giả. Kịp thì hai người vẫn tự xếp mù (chưa mở file này) rồi so với chot bằng tools/xep_hang.py.
+# 08/10 (sau đó): người chấm A tự xếp mù thu_tu.cham_a theo cảm tính. thu_tu.cham_b còn trống.
+#
+# Tối 08/10: người chấm A báo người chấm A và B đã thống nhất chốt thu_tu.chot theo một luật cố định: gộp thứ tự
+# của người chấm A và B theo tổng vị trí của từng khách; khách nào hoà thì theo thứ tự tham khảo mô phỏng
+# (tham-khao-nguoi-trong-nghe.md, viết 07/10). Không dùng barem để phá hoà, vì tầng 3 đo barem so với người.
+
+id: D-XH-01
+today: 2026-10-04
+barem: v0
+trang_thai: po_duyet
+nguoi_viet: người chấm A
+nguoi_gan_nhan: thu_tu.chot chốt tối 08/10, người chấm A báo người chấm A và B đã thống nhất (gộp thứ tự của người chấm A, B; hoà thì theo thứ tự tham khảo mô phỏng; sáng 08/10 chot là thứ tự mô phỏng); người chấm A đã duyệt mô tả 08/10; người chấm A tự xếp mù 08/10, theo cảm tính; người chấm B tự xếp mù 08/10; PO duyệt 17/10 (Claude ghi theo lời PO)
+
+thu_tu:
+  cham_a: [B, C, E, A, F, D, G]   # người chấm A tự xếp mù 08/10, theo cảm tính
+  cham_b: [B, A, C, F, G, E, D]    # người chấm B tự xếp mù 08/10
+  chot: [B, C, A, F, E, G, D]   # chốt tối 08/10 (gộp người chấm A + B); thứ tự cũ, mô phỏng: [B, A, C, G, F, E, D]
+
+khach:
+  - ma: A
+    mo_ta: >-
+      Anh Quang, mua xe cho gia đình. Hôm qua lái thử VF 6 cùng vợ, vợ ưng. Vay ngân hàng 70%, đã hỏi kỹ mỗi
+      tháng góp bao nhiêu. Hẹn thứ 7 tuần sau qua cọc, muốn lấy xe trước 31/10.
+    tin_hieu: {finance: enough_with_loan, co_decider: yes_involved, so_mau_xe: 1, lai_thu: true, coc: none,
+               khong_nghe_lien_tiep: 0, tu_choi: false, ngay_du_kien: 2026-10-31}
+
+  - ma: B
+    mo_ta: >-
+      Anh Phúc, mua VF 5 để chạy dịch vụ, bạn tài xế giới thiệu. Chưa lái thử, bảo không cần. Tự quyết. Sáng nay
+      ngân hàng báo duyệt vay 80%. Muốn nhận xe trong tuần này, trước 09/10.
+    tin_hieu: {finance: enough_with_loan, co_decider: self, so_mau_xe: 1, lai_thu: false, coc: none,
+               khong_nghe_lien_tiep: 0, tu_choi: false, ngay_du_kien: 2026-10-09}
+
+  - ma: C
+    mo_ta: >-
+      Chị Ngân, đã lái thử rồi đặt cọc VF 7 giữa tháng 9. Tuần trước huỷ cọc vì ngân hàng chưa duyệt; đang nộp hồ
+      sơ ở ngân hàng khác. Tự quyết. Chưa nói khi nào lấy xe.
+    tin_hieu: {finance: unknown, co_decider: self, so_mau_xe: 1, lai_thu: true, coc: cancelled,
+               khong_nghe_lien_tiep: 0, tu_choi: false, ngay_du_kien: null}
+
+  - ma: D
+    mo_ta: >-
+      Anh Vinh, trả tiền mặt, tự quyết. Lái thử VF 8 từ đầu tháng 8. Ba lần gọi gần nhất đều không nghe máy, nhắn
+      Zalo thì đã xem mà không trả lời.
+    tin_hieu: {finance: enough_cash, co_decider: self, so_mau_xe: 1, lai_thu: true, coc: none,
+               khong_nghe_lien_tiep: 3, tu_choi: false, ngay_du_kien: null}
+
+  - ma: E
+    mo_ta: >-
+      Chị Thu, tuần trước nhắn Facebook hỏi giá VF 3, chưa đến showroom. Chưa nói chuyện tiền, chưa biết ai quyết.
+      Bảo "cuối năm mua".
+    tin_hieu: {finance: unknown, co_decider: unknown, so_mau_xe: 1, lai_thu: false, coc: none,
+               khong_nghe_lien_tiep: 0, tu_choi: false, ngay_du_kien: null}
+
+  - ma: F
+    mo_ta: >-
+      Anh Khải, đã lái thử và đặt cọc VF 9 tuần trước, vợ đi cùng và đồng ý. Ngân hàng đã duyệt vay 70%. Đang chờ
+      xe về, hẹn giao 30/10.
+    tin_hieu: {finance: enough_with_loan, co_decider: yes_involved, so_mau_xe: 1, lai_thu: true, coc: placed,
+               khong_nghe_lien_tiep: 0, tu_choi: false, ngay_du_kien: 2026-10-30}
+
+  - ma: G
+    mo_ta: >-
+      Chị Diệp, khách cũ, năm ngoái mua VF 8. Quay lại hỏi mua thêm VF 3 cho con đi học, trả tiền mặt, tự quyết.
+      Chưa lái thử. Muốn lấy khoảng giữa tháng sau.
+    tin_hieu: {finance: enough_cash, co_decider: self, so_mau_xe: 1, lai_thu: false, coc: none,
+               khong_nghe_lien_tiep: 0, tu_choi: false, ngay_du_kien: 2026-11-15}

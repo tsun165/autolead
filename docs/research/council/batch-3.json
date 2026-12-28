@@ -1,0 +1,845 @@
+{
+ "today": "2026-10-02",
+ "leads": [
+  {
+   "key": "L21",
+   "lead": {
+    "display_name": "Anh Dũng",
+    "salutation": "anh",
+    "province": "Ninh Bình",
+    "status": "active"
+   },
+   "contact": {
+    "phone": "0900000021",
+    "zalo": "0900000021",
+    "messenger": "dũng.l21"
+   },
+   "hidden": false,
+   "persona": {
+    "type": "family",
+    "age_band": "30-39",
+    "purpose": "xe gia đình",
+    "co_decider_who": null,
+    "returning_customer": false,
+    "lead_source": "zalo",
+    "concerns": [
+     "lãi suất vay",
+     "chi phí bảo dưỡng"
+    ],
+    "color_note": "màu nào cũng được",
+    "forbidden_info": null
+   },
+   "created_days_ago": 39,
+   "fields": [
+    {
+     "field": "co_decider",
+     "value": "self",
+     "days_ago": 39,
+     "text": null
+    }
+   ],
+   "models": [
+    {
+     "name": "VF 5",
+     "days_ago": 20,
+     "text": null
+    },
+    {
+     "name": "VF 6",
+     "days_ago": 39,
+     "text": null
+    }
+   ],
+   "events": [
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 31,
+     "model": null,
+     "text": null
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 20,
+     "model": null,
+     "text": null
+    },
+    {
+     "type": "test_drive",
+     "outcome": null,
+     "days_ago": 18,
+     "model": "VF 5",
+     "text": null
+    }
+   ],
+   "summary_md": null,
+   "transcript": {
+    "kind": "zalo",
+    "days_ago": 20,
+    "text": null
+   },
+   "tier": "warm"
+  },
+  {
+   "key": "L22",
+   "lead": {
+    "display_name": "Anh Tùng",
+    "salutation": "anh",
+    "province": "Hà Nội",
+    "status": "active"
+   },
+   "contact": {
+    "phone": "0900000022",
+    "zalo": "0900000022",
+    "messenger": "tùng.l22"
+   },
+   "hidden": false,
+   "persona": {
+    "type": "family",
+    "age_band": "30-39",
+    "purpose": "xe gia đình",
+    "co_decider_who": null,
+    "returning_customer": false,
+    "lead_source": "zalo",
+    "concerns": [
+     "chi phí bảo dưỡng",
+     "pin và bảo hành pin"
+    ],
+    "color_note": "ghét màu tối",
+    "forbidden_info": null
+   },
+   "created_days_ago": 38,
+   "fields": [
+    {
+     "field": "finance",
+     "value": "enough_with_loan",
+     "days_ago": 36,
+     "text": null
+    },
+    {
+     "field": "expected_purchase_date",
+     "value": 212,
+     "days_ago": 37,
+     "text": null
+    }
+   ],
+   "models": [
+    {
+     "name": "VF 6",
+     "days_ago": 38,
+     "text": null
+    }
+   ],
+   "events": [
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 37,
+     "model": null,
+     "text": null
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 36,
+     "model": null,
+     "text": null
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 15,
+     "model": null,
+     "text": null
+    },
+    {
+     "type": "contact",
+     "outcome": "no_answer",
+     "days_ago": 0,
+     "model": null,
+     "text": null
+    }
+   ],
+   "summary_md": null,
+   "transcript": null,
+   "tier": "cold"
+  },
+  {
+   "key": "L23",
+   "lead": {
+    "display_name": "Anh Minh",
+    "salutation": "anh",
+    "province": "Hà Nội",
+    "status": "active"
+   },
+   "contact": {
+    "phone": "0900000023",
+    "zalo": "0900000023",
+    "messenger": null
+   },
+   "hidden": false,
+   "persona": {
+    "type": "family",
+    "age_band": "30-39",
+    "purpose": "xe gia đình",
+    "co_decider_who": "vợ/chồng",
+    "returning_customer": false,
+    "lead_source": "showroom",
+    "concerns": [
+     "sạc ở chung cư"
+    ],
+    "color_note": "thích một màu cụ thể",
+    "forbidden_info": null
+   },
+   "created_days_ago": 35,
+   "fields": [
+    {
+     "field": "finance",
+     "value": "enough_with_loan",
+     "days_ago": 16,
+     "text": null
+    },
+    {
+     "field": "co_decider",
+     "value": "yes_not_involved",
+     "days_ago": 14,
+     "text": null
+    },
+    {
+     "field": "expected_purchase_date",
+     "value": 57,
+     "days_ago": 35,
+     "text": null
+    }
+   ],
+   "models": [
+    {
+     "name": "VF 5",
+     "days_ago": 2,
+     "text": null
+    },
+    {
+     "name": "VF 6",
+     "days_ago": 16,
+     "text": null
+    }
+   ],
+   "events": [
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 16,
+     "model": null,
+     "text": null
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 14,
+     "model": null,
+     "text": null
+    },
+    {
+     "type": "test_drive",
+     "outcome": null,
+     "days_ago": 13,
+     "model": "VF 5",
+     "text": null
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 2,
+     "model": null,
+     "text": null
+    }
+   ],
+   "summary_md": null,
+   "transcript": null,
+   "tier": "warm"
+  },
+  {
+   "key": "L24",
+   "lead": {
+    "display_name": "Chị Linh",
+    "salutation": "chị",
+    "province": "Hà Nội",
+    "status": "active"
+   },
+   "contact": {
+    "phone": "0900000024",
+    "zalo": "0900000024",
+    "messenger": null
+   },
+   "hidden": false,
+   "persona": {
+    "type": "young",
+    "age_band": "25-29",
+    "purpose": "xe đầu tiên",
+    "co_decider_who": "bố mẹ",
+    "returning_customer": false,
+    "lead_source": "zalo",
+    "concerns": [
+     "quãng đường về quê"
+    ],
+    "color_note": null,
+    "forbidden_info": null
+   },
+   "created_days_ago": 33,
+   "fields": [
+    {
+     "field": "co_decider",
+     "value": "yes_involved",
+     "days_ago": 19,
+     "text": null
+    }
+   ],
+   "models": [
+    {
+     "name": "VF 5",
+     "days_ago": 19,
+     "text": null
+    }
+   ],
+   "events": [
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 23,
+     "model": null,
+     "text": null
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 20,
+     "model": null,
+     "text": null
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 19,
+     "model": null,
+     "text": null
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 16,
+     "model": null,
+     "text": null
+    }
+   ],
+   "summary_md": null,
+   "transcript": null,
+   "tier": "cold"
+  },
+  {
+   "key": "L25",
+   "lead": {
+    "display_name": "Anh Tuấn",
+    "salutation": "anh",
+    "province": "Hà Nội",
+    "status": "active"
+   },
+   "contact": {
+    "phone": "0900000025",
+    "zalo": "0900000025",
+    "messenger": "tuấn.l25"
+   },
+   "hidden": false,
+   "persona": {
+    "type": "young",
+    "age_band": "25-29",
+    "purpose": "xe đầu tiên",
+    "co_decider_who": "bố mẹ",
+    "returning_customer": false,
+    "lead_source": "hotline",
+    "concerns": [
+     "màu muốn đang hết hàng",
+     "sạc ở chung cư"
+    ],
+    "color_note": "thích một màu cụ thể",
+    "forbidden_info": null
+   },
+   "created_days_ago": 33,
+   "fields": [
+    {
+     "field": "finance",
+     "value": "insufficient",
+     "days_ago": 14,
+     "text": null
+    },
+    {
+     "field": "co_decider",
+     "value": "yes_involved",
+     "days_ago": 33,
+     "text": null
+    }
+   ],
+   "models": [
+    {
+     "name": "VF 3",
+     "days_ago": 33,
+     "text": null
+    },
+    {
+     "name": "VF 5",
+     "days_ago": 14,
+     "text": null
+    }
+   ],
+   "events": [
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 14,
+     "model": null,
+     "text": null
+    },
+    {
+     "type": "test_drive",
+     "outcome": null,
+     "days_ago": 0,
+     "model": "VF 3",
+     "text": null
+    }
+   ],
+   "summary_md": null,
+   "transcript": null,
+   "tier": "cold"
+  },
+  {
+   "key": "L26",
+   "lead": {
+    "display_name": "Chị Mai",
+    "salutation": "chị",
+    "province": "Hà Nội",
+    "status": "active"
+   },
+   "contact": {
+    "phone": "0900000026",
+    "zalo": null,
+    "messenger": null
+   },
+   "hidden": false,
+   "persona": {
+    "type": "senior",
+    "age_band": "45-60",
+    "purpose": "nâng cấp hoặc xe thứ hai",
+    "co_decider_who": null,
+    "returning_customer": false,
+    "lead_source": "gioi_thieu",
+    "concerns": [
+     "pin và bảo hành pin",
+     "thời gian giao xe"
+    ],
+    "color_note": "ghét màu tối",
+    "forbidden_info": null
+   },
+   "created_days_ago": 30,
+   "fields": [
+    {
+     "field": "expected_purchase_date",
+     "value": 166,
+     "days_ago": 8,
+     "text": null
+    }
+   ],
+   "models": [
+    {
+     "name": "VF 7",
+     "days_ago": 8,
+     "text": null
+    }
+   ],
+   "events": [
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 29,
+     "model": null,
+     "text": null
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 26,
+     "model": null,
+     "text": null
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 25,
+     "model": null,
+     "text": null
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 8,
+     "model": null,
+     "text": null
+    }
+   ],
+   "summary_md": null,
+   "transcript": null,
+   "tier": "cold"
+  },
+  {
+   "key": "L27",
+   "lead": {
+    "display_name": "Anh Hiếu",
+    "salutation": "anh",
+    "province": "Hà Nội",
+    "status": "active"
+   },
+   "contact": {
+    "phone": "0900000027",
+    "zalo": "0900000027",
+    "messenger": null
+   },
+   "hidden": false,
+   "persona": {
+    "type": "service",
+    "age_band": "30-45",
+    "purpose": "chạy dịch vụ",
+    "co_decider_who": null,
+    "returning_customer": false,
+    "lead_source": "facebook",
+    "concerns": [
+     "quãng đường về quê"
+    ],
+    "color_note": "ghét màu tối",
+    "forbidden_info": null
+   },
+   "created_days_ago": 24,
+   "fields": [
+    {
+     "field": "finance",
+     "value": "insufficient",
+     "days_ago": 24,
+     "text": null
+    },
+    {
+     "field": "co_decider",
+     "value": "self",
+     "days_ago": 15,
+     "text": null
+    },
+    {
+     "field": "expected_purchase_date",
+     "value": 75,
+     "days_ago": 15,
+     "text": null
+    }
+   ],
+   "models": [
+    {
+     "name": "VF 6",
+     "days_ago": 15,
+     "text": null
+    }
+   ],
+   "events": [
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 16,
+     "model": null,
+     "text": null
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 15,
+     "model": null,
+     "text": null
+    },
+    {
+     "type": "test_drive",
+     "outcome": null,
+     "days_ago": 15,
+     "model": "VF 6",
+     "text": null
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 11,
+     "model": null,
+     "text": null
+    }
+   ],
+   "summary_md": null,
+   "transcript": {
+    "kind": "call",
+    "days_ago": 16,
+    "text": null
+   },
+   "tier": "warm"
+  },
+  {
+   "key": "L28",
+   "lead": {
+    "display_name": "Anh Phong",
+    "salutation": "anh",
+    "province": "Bắc Ninh",
+    "status": "active"
+   },
+   "contact": {
+    "phone": "0900000028",
+    "zalo": "0900000028",
+    "messenger": "phong.l28"
+   },
+   "hidden": true,
+   "persona": {
+    "type": "family",
+    "age_band": "30-39",
+    "purpose": "xe gia đình",
+    "co_decider_who": "vợ/chồng",
+    "returning_customer": false,
+    "lead_source": "showroom",
+    "concerns": [
+     "so với xe xăng cùng tầm giá",
+     "sạc ở chung cư"
+    ],
+    "color_note": "ghét màu tối",
+    "forbidden_info": null
+   },
+   "created_days_ago": 24,
+   "fields": [
+    {
+     "field": "finance",
+     "value": "enough_with_loan",
+     "days_ago": 17,
+     "text": null
+    },
+    {
+     "field": "co_decider",
+     "value": "yes_involved",
+     "days_ago": 24,
+     "text": null
+    }
+   ],
+   "models": [
+    {
+     "name": "VF 7",
+     "days_ago": 10,
+     "text": null
+    }
+   ],
+   "events": [
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 24,
+     "model": null,
+     "text": null
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 17,
+     "model": null,
+     "text": null
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 13,
+     "model": null,
+     "text": null
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 10,
+     "model": null,
+     "text": null
+    }
+   ],
+   "summary_md": null,
+   "transcript": null,
+   "tier": "cold"
+  },
+  {
+   "key": "L29",
+   "lead": {
+    "display_name": "Anh Hải",
+    "salutation": "anh",
+    "province": "Hà Nội",
+    "status": "active"
+   },
+   "contact": {
+    "phone": "0900000029",
+    "zalo": "0900000029",
+    "messenger": null
+   },
+   "hidden": false,
+   "persona": {
+    "type": "young",
+    "age_band": "25-29",
+    "purpose": "xe đầu tiên",
+    "co_decider_who": "bố mẹ",
+    "returning_customer": false,
+    "lead_source": "zalo",
+    "concerns": [
+     "pin và bảo hành pin"
+    ],
+    "color_note": "màu nào cũng được",
+    "forbidden_info": "nhắc tuổi, mệnh hợp màu"
+   },
+   "created_days_ago": 23,
+   "fields": [
+    {
+     "field": "finance",
+     "value": "enough_cash",
+     "days_ago": 2,
+     "text": null
+    },
+    {
+     "field": "co_decider",
+     "value": "yes_not_involved",
+     "days_ago": 7,
+     "text": null
+    },
+    {
+     "field": "expected_purchase_date",
+     "value": 33,
+     "days_ago": 2,
+     "text": null
+    }
+   ],
+   "models": [
+    {
+     "name": "VF 5",
+     "days_ago": 20,
+     "text": null
+    }
+   ],
+   "events": [
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 20,
+     "model": null,
+     "text": null
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 7,
+     "model": null,
+     "text": null
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 5,
+     "model": null,
+     "text": null
+    },
+    {
+     "type": "test_drive",
+     "outcome": null,
+     "days_ago": 3,
+     "model": "VF 5",
+     "text": null
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 2,
+     "model": null,
+     "text": null
+    }
+   ],
+   "summary_md": null,
+   "transcript": {
+    "kind": "zalo",
+    "days_ago": 20,
+    "text": null
+   },
+   "tier": "warm"
+  },
+  {
+   "key": "L30",
+   "lead": {
+    "display_name": "Anh Trung",
+    "salutation": "anh",
+    "province": "Hà Nội",
+    "status": "active"
+   },
+   "contact": {
+    "phone": "0900000030",
+    "zalo": null,
+    "messenger": null
+   },
+   "hidden": false,
+   "persona": {
+    "type": "senior",
+    "age_band": "45-60",
+    "purpose": "nâng cấp hoặc xe thứ hai",
+    "co_decider_who": "vợ/chồng hoặc con",
+    "returning_customer": false,
+    "lead_source": "gioi_thieu",
+    "concerns": [
+     "so với xe xăng cùng tầm giá",
+     "pin và bảo hành pin"
+    ],
+    "color_note": "ghét màu tối",
+    "forbidden_info": null
+   },
+   "created_days_ago": 22,
+   "fields": [
+    {
+     "field": "finance",
+     "value": "enough_cash",
+     "days_ago": 22,
+     "text": null
+    },
+    {
+     "field": "co_decider",
+     "value": "yes_involved",
+     "days_ago": 22,
+     "text": null
+    }
+   ],
+   "models": [
+    {
+     "name": "VF 9",
+     "days_ago": 12,
+     "text": null
+    },
+    {
+     "name": "VF Wild",
+     "days_ago": 22,
+     "text": null
+    }
+   ],
+   "events": [
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 12,
+     "model": null,
+     "text": null
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 11,
+     "model": null,
+     "text": null
+    }
+   ],
+   "summary_md": null,
+   "transcript": null,
+   "tier": "cold"
+  }
+ ]
+}

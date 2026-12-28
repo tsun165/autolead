@@ -1,0 +1,45 @@
+{
+  "leads": [
+    {
+      "key": "L01",
+      "fields": [
+        "Bố mẹ góp tiền hỗ trợ mua xe và đã cùng lên showroom xem thực tế."
+      ],
+      "models": [
+        "Khách đang ngắm con VF 3 làm xe đi lại đầu tiên.",
+        "Sau khi xem, khách chuyển hướng sang tìm hiểu không gian của chiếc VF 5 và báo chỉ chọn mua đúng một màu yêu thích."
+      ],
+      "events": [
+        "Nhà khách trước đây đã chốt mua một chiếc VF 7.",
+        "Khách bắt máy, trao đổi nhanh, biết được qua người quen giới thiệu.",
+        "Tư vấn chi tiết dòng VF 3, khách lăn tăn khá nhiều về chi phí bảo dưỡng và giá bán lại sau này.",
+        "Khách dẫn bố mẹ qua showroom, dặn kỹ là đừng nhắc chuyện tuổi tác hay tư vấn màu theo phong thủy vì khách không thích."
+      ],
+      "summary_md": "## Nhu cầu\n- Mua chiếc xe đầu tiên (ghi chú {d:131})\n- Quan tâm mẫu VF 3, sau đó đổi hướng sang VF 5 (ghi chú {d:131}, ghi chú {d:123})\n## Sở thích\n- Khách chỉ thích một màu xe duy nhất (ghi chú {d:123})\n## Người ảnh hưởng tới quyết định\n- Bố mẹ hỗ trợ tài chính và đã đi xem xe cùng (ghi chú {d:123})\n## Lưu ý khi tiếp cận\n- Khách rất quan tâm đến chi phí bảo dưỡng và giá bán lại (ghi chú {d:131})\n## Lịch sử mua\n- Gia đình từng mua một chiếc VF 7 (ghi chú {d:486})",
+      "transcript": null
+    },
+    {
+      "key": "L02",
+      "fields": [
+        "Tài chính chị định vay thêm ngân hàng một phần để mua.",
+        "Chị bảo tự quyết định luôn, không cần hỏi ý kiến ai trong nhà.",
+        "Khách báo trong khoảng 1 tháng nữa sẽ chốt lấy xe."
+      ],
+      "models": [
+        "Nhắn tin từ Facebook hỏi giá lăn bánh VF 7.",
+        "Lại đổi ý hỏi giá xe VF 8 xem có cố thêm được không."
+      ],
+      "events": [
+        "Gọi điện tư vấn, chị nghe máy nói chuyện khá thoải mái.",
+        "Khách gọi lại xác nhận thời gian dự kiến mua.",
+        "Giải thích cặn kẽ cho chị về pin vì chị hay lái xe về quê.",
+        "Chị gọi lại hỏi thêm thông tin và giá của bản VF 8.",
+        "Gọi điện nhưng khách không nhấc máy.",
+        "Tiếp tục gọi lại hai cuộc nhưng thuê bao.",
+        "Vẫn không liên lạc được, chắc khách đang bận công việc."
+      ],
+      "summary_md": "## Nhu cầu\n- Mua xe thứ hai để tiện đi lại (transcript {d:145})\n- Quan tâm VF 7, sau đó hỏi thêm dòng VF 8 (ghi chú {d:146}, ghi chú {d:139})\n- Định làm hồ sơ vay ngân hàng một phần (ghi chú {d:145})\n- Dự kiến lấy xe trong vòng 1 tháng tới (ghi chú {d:143})\n## Sở thích\n- Đặc biệt thích lấy xe màu đỏ (transcript {d:145})\n## Thói quen liên lạc\n- Dạo gần đây thường không bắt máy hoặc thuê bao (ghi chú {d:137})\n## Người ảnh hưởng tới quyết định\n- Khách hàng tự quyết định hoàn toàn, không phụ thuộc ai (ghi chú {d:145})\n## Lưu ý khi tiếp cận\n- Khách còn lo lắng về quãng đường chạy về quê và độ tiện lợi của trạm sạc (transcript {d:145})",
+      "transcript": "TVV: Dạ em chào chị Ngọc, em gọi cho mình từ showroom VinFast ạ. Em thấy chị để lại thông tin tìm hiểu chiếc VF 7 trên Facebook.\nKH: Ừ em, chị đang xem chiếc đó.\nTVV: Dạ, nhà mình đang tìm mua xe chạy gia đình hay phục vụ công việc ạ?\nKH: Chị mua thêm chiếc nữa đi lại cho tiện, tự chị quyết thôi, nhà cũng có một chiếc xe xăng rồi.\nTVV: Vâng, thế chị Ngọc tính trả thẳng hay vay ngân hàng ạ? Bên em đang có ưu đãi lãi suất tốt lắm.\nKH: Chị không thích nợ nần đâu, nhưng chắc đợt này vẫn làm hồ sơ vay một chút cho nhẹ tiền.\nTVV: Dạ vay khoảng 8.9% năm đầu chị nhé. Chị tính mua xe màu gì ạ?\nKH: Chị chỉ thích màu đỏ thôi, xem có sẵn xe không.\nTVV: Dạ xe đỏ bên em đang sẵn ạ. Chị định bao giờ lấy xe thế chị?\nKH: Định sang năm mới đổi cơ, mà thấy dạo này xe điện chuộng nên chắc khoảng tháng sau chị múc luôn.\nTVV: Thế thì tiện quá chị, tầm 1 tháng nữa là đẹp. Mua xe điện đi phố thì thích, mà chị có hay đi xa không?\nKH: Chị lo mỗi cái quãng đường về quê thôi, không biết sạc dọc đường có tiện không.\nTVV: Chị yên tâm, trạm sạc giờ phủ khắp các cao tốc và quốc lộ rồi chị ạ.\nKH: Ừ, để chị nghiên cứu thêm xem sao nhé."
+    }
+  ]
+}

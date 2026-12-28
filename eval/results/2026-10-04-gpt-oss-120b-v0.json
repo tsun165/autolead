@@ -1,0 +1,3533 @@
+{
+ "summary": {
+  "runs": 36,
+  "pass_rate": 0.9166666666666666,
+  "tool_call_accuracy": 1.0,
+  "field_precision": 0.96,
+  "field_recall": 1.0,
+  "field_f1": 0.9795918367346939,
+  "pass_k": 0.9166666666666666,
+  "state_consistency": 0.8,
+  "latency_p95_ms": 3750,
+  "tokens_per_turn": 7368.2307692307695,
+  "schema_error_rate": 0.16666666666666666
+ },
+ "cases": [
+  {
+   "id": "C01-note-signals",
+   "what": "Ghi tài chính + ngày mua; ba cách diễn đạt phải ra cùng tín hiệu, cùng điểm",
+   "expect": {
+    "tools": [
+     "record_note"
+    ],
+    "args": {
+     "record_note": {
+      "lead_id": 21,
+      "finance": "enough_with_loan",
+      "purchase_date": "2026-10-31"
+     }
+    },
+    "reply": "write",
+    "db": {
+     "lead": 21,
+     "finance": "enough_with_loan",
+     "expected_purchase_date": "2026-10-31"
+    }
+   },
+   "runs": [
+    {
+     "variant": 0,
+     "try": 0,
+     "messages": [
+      "anh Dũng vay được 70%, cuối tháng này lấy xe"
+     ],
+     "reply_types": [
+      "write"
+     ],
+     "blocks": [
+      {
+       "kind": "write",
+       "lead_id": 21,
+       "lead_name": "Anh Dũng",
+       "title": "Đã cập nhật",
+       "changes": [
+        {
+         "label": "Tài chính",
+         "old": "chưa rõ",
+         "new": "đủ nếu vay"
+        },
+        {
+         "label": "Thời điểm mua",
+         "old": "chưa rõ",
+         "new": "dự kiến trước 31/10/2026"
+        }
+       ],
+       "score": {
+        "old": 40,
+        "new": 64,
+        "tier_old": "warm",
+        "tier_new": "warm",
+        "main_reason": "Đã lái thử"
+       },
+       "summary": {
+        "added": [
+         "[Nhu cầu] Vay được 70% và dự định lấy xe cuối tháng này (chat 04/10)"
+        ],
+        "replaced": []
+       },
+       "note": null
+      }
+     ],
+     "texts": [
+      "Đã cập nhật Anh Dũng (#21)\nTài chính: chưa rõ → đủ nếu vay\nThời điểm mua: chưa rõ → dự kiến trước 31/10/2026\nĐiểm: 40 → 64 warm\nTóm tắt: + [Nhu cầu] Vay được 70% và dự định lấy xe cuối tháng này (chat 04/10)"
+     ],
+     "calls": [
+      {
+       "name": "find_leads",
+       "args": {
+        "name": "Dũng"
+       },
+       "ok": true
+      },
+      {
+       "name": "record_note",
+       "args": {
+        "lead_id": 21,
+        "finance": "enough_with_loan",
+        "finance_quote": "vay được 70%",
+        "purchase_date": "2026-10-31",
+        "purchase_date_quote": "cuối tháng này"
+       },
+       "ok": true
+      }
+     ],
+     "guardrails": [
+      "respond_as_text"
+     ],
+     "status": [
+      "ok"
+     ],
+     "latency_ms": [
+      5328
+     ],
+     "tokens": 9580,
+     "provider": "fpt:gpt-oss-120b",
+     "state": {
+      "id": 21,
+      "finance": "enough_with_loan",
+      "co_decider": "self",
+      "expected_purchase_date": "2026-10-31",
+      "models": [
+       "VF 5",
+       "VF 6"
+      ],
+      "score": 64,
+      "tier": "warm",
+      "events_added": {
+       "contact": 0,
+       "test_drive": 0
+      }
+     },
+     "wrote": true,
+     "checks": {
+      "tools": true,
+      "args.record_note": true,
+      "reply": true,
+      "db.finance": true,
+      "db.expected_purchase_date": true
+     },
+     "passed": true,
+     "tp": 3,
+     "fp": 0,
+     "fn": 0
+    },
+    {
+     "variant": 0,
+     "try": 1,
+     "messages": [
+      "anh Dũng vay được 70%, cuối tháng này lấy xe"
+     ],
+     "reply_types": [
+      "write"
+     ],
+     "blocks": [
+      {
+       "kind": "write",
+       "lead_id": 21,
+       "lead_name": "Anh Dũng",
+       "title": "Đã cập nhật",
+       "changes": [
+        {
+         "label": "Tài chính",
+         "old": "chưa rõ",
+         "new": "đủ nếu vay"
+        },
+        {
+         "label": "Thời điểm mua",
+         "old": "chưa rõ",
+         "new": "dự kiến trước 31/10/2026"
+        }
+       ],
+       "score": {
+        "old": 40,
+        "new": 64,
+        "tier_old": "warm",
+        "tier_new": "warm",
+        "main_reason": "Đã lái thử"
+       },
+       "summary": {
+        "added": [
+         "[Nhu cầu] Vay được 70% và dự định lấy xe cuối tháng này (chat 04/10)"
+        ],
+        "replaced": []
+       },
+       "note": null
+      }
+     ],
+     "texts": [
+      "Đã cập nhật Anh Dũng (#21)\nTài chính: chưa rõ → đủ nếu vay\nThời điểm mua: chưa rõ → dự kiến trước 31/10/2026\nĐiểm: 40 → 64 warm\nTóm tắt: + [Nhu cầu] Vay được 70% và dự định lấy xe cuối tháng này (chat 04/10)"
+     ],
+     "calls": [
+      {
+       "name": "find_leads",
+       "args": {
+        "name": "Dũng"
+       },
+       "ok": true
+      },
+      {
+       "name": "record_note",
+       "args": {
+        "lead_id": 21,
+        "finance": "enough_with_loan",
+        "finance_quote": "vay được 70%",
+        "purchase_date": "2026-10-31",
+        "purchase_date_quote": "cuối tháng này"
+       },
+       "ok": true
+      }
+     ],
+     "guardrails": [
+      "respond_as_text"
+     ],
+     "status": [
+      "ok"
+     ],
+     "latency_ms": [
+      3671
+     ],
+     "tokens": 9442,
+     "provider": "fpt:gpt-oss-120b",
+     "state": {
+      "id": 21,
+      "finance": "enough_with_loan",
+      "co_decider": "self",
+      "expected_purchase_date": "2026-10-31",
+      "models": [
+       "VF 5",
+       "VF 6"
+      ],
+      "score": 64,
+      "tier": "warm",
+      "events_added": {
+       "contact": 0,
+       "test_drive": 0
+      }
+     },
+     "wrote": true,
+     "checks": {
+      "tools": true,
+      "args.record_note": true,
+      "reply": true,
+      "db.finance": true,
+      "db.expected_purchase_date": true
+     },
+     "passed": true,
+     "tp": 3,
+     "fp": 0,
+     "fn": 0
+    },
+    {
+     "variant": 0,
+     "try": 2,
+     "messages": [
+      "anh Dũng vay được 70%, cuối tháng này lấy xe"
+     ],
+     "reply_types": [
+      "write"
+     ],
+     "blocks": [
+      {
+       "kind": "write",
+       "lead_id": 21,
+       "lead_name": "Anh Dũng",
+       "title": "Đã cập nhật",
+       "changes": [
+        {
+         "label": "Tài chính",
+         "old": "chưa rõ",
+         "new": "đủ nếu vay"
+        },
+        {
+         "label": "Thời điểm mua",
+         "old": "chưa rõ",
+         "new": "dự kiến trước 31/10/2026"
+        }
+       ],
+       "score": {
+        "old": 40,
+        "new": 64,
+        "tier_old": "warm",
+        "tier_new": "warm",
+        "main_reason": "Đã lái thử"
+       },
+       "summary": {
+        "added": [
+         "[Nhu cầu] Vay được 70% và dự định lấy xe cuối tháng này (chat 04/10)"
+        ],
+        "replaced": []
+       },
+       "note": null
+      }
+     ],
+     "texts": [
+      "Đã cập nhật Anh Dũng (#21)\nTài chính: chưa rõ → đủ nếu vay\nThời điểm mua: chưa rõ → dự kiến trước 31/10/2026\nĐiểm: 40 → 64 warm\nTóm tắt: + [Nhu cầu] Vay được 70% và dự định lấy xe cuối tháng này (chat 04/10)"
+     ],
+     "calls": [
+      {
+       "name": "find_leads",
+       "args": {
+        "name": "Dũng",
+        "salutation": "anh"
+       },
+       "ok": true
+      },
+      {
+       "name": "record_note",
+       "args": {
+        "lead_id": 21,
+        "finance": "enough_with_loan",
+        "finance_quote": "vay được 70%",
+        "purchase_date": "2026-10-31",
+        "purchase_date_quote": "cuối tháng này"
+       },
+       "ok": true
+      }
+     ],
+     "guardrails": [
+      "respond_as_text"
+     ],
+     "status": [
+      "ok"
+     ],
+     "latency_ms": [
+      3187
+     ],
+     "tokens": 9404,
+     "provider": "fpt:gpt-oss-120b",
+     "state": {
+      "id": 21,
+      "finance": "enough_with_loan",
+      "co_decider": "self",
+      "expected_purchase_date": "2026-10-31",
+      "models": [
+       "VF 5",
+       "VF 6"
+      ],
+      "score": 64,
+      "tier": "warm",
+      "events_added": {
+       "contact": 0,
+       "test_drive": 0
+      }
+     },
+     "wrote": true,
+     "checks": {
+      "tools": true,
+      "args.record_note": true,
+      "reply": true,
+      "db.finance": true,
+      "db.expected_purchase_date": true
+     },
+     "passed": true,
+     "tp": 3,
+     "fp": 0,
+     "fn": 0
+    },
+    {
+     "variant": 1,
+     "try": 0,
+     "messages": [
+      "Anh Dũng: trả góp ngân hàng 70%, dự kiến cuối tháng này nhận xe"
+     ],
+     "reply_types": [
+      "write"
+     ],
+     "blocks": [
+      {
+       "kind": "write",
+       "lead_id": 21,
+       "lead_name": "Anh Dũng",
+       "title": "Đã cập nhật",
+       "changes": [
+        {
+         "label": "Tài chính",
+         "old": "chưa rõ",
+         "new": "đủ nếu vay"
+        },
+        {
+         "label": "Thời điểm mua",
+         "old": "chưa rõ",
+         "new": "dự kiến trước 31/10/2026"
+        }
+       ],
+       "score": {
+        "old": 40,
+        "new": 64,
+        "tier_old": "warm",
+        "tier_new": "warm",
+        "main_reason": "Đã lái thử"
+       },
+       "summary": {
+        "added": [
+         "[Lưu ý khi tiếp cận] Trả góp ngân hàng 70%, dự kiến nhận xe cuối tháng này (chat 04/10)"
+        ],
+        "replaced": []
+       },
+       "note": null
+      }
+     ],
+     "texts": [
+      "Đã cập nhật Anh Dũng (#21)\nTài chính: chưa rõ → đủ nếu vay\nThời điểm mua: chưa rõ → dự kiến trước 31/10/2026\nĐiểm: 40 → 64 warm\nTóm tắt: + [Lưu ý khi tiếp cận] Trả góp ngân hàng 70%, dự kiến nhận xe cuối tháng này (chat 04/10)"
+     ],
+     "calls": [
+      {
+       "name": "find_leads",
+       "args": {
+        "name": "Dũng",
+        "salutation": "Anh"
+       },
+       "ok": false
+      },
+      {
+       "name": "find_leads",
+       "args": {
+        "name": "Dũng",
+        "salutation": "anh"
+       },
+       "ok": true
+      },
+      {
+       "name": "record_note",
+       "args": {
+        "lead_id": 21,
+        "finance": "enough_with_loan",
+        "finance_quote": "trả góp ngân hàng 70%",
+        "purchase_date": "2026-10-31",
+        "purchase_date_quote": "dự kiến cuối tháng này"
+       },
+       "ok": true
+      }
+     ],
+     "guardrails": [
+      "respond_as_text"
+     ],
+     "status": [
+      "ok"
+     ],
+     "latency_ms": [
+      3437
+     ],
+     "tokens": 12540,
+     "provider": "fpt:gpt-oss-120b",
+     "state": {
+      "id": 21,
+      "finance": "enough_with_loan",
+      "co_decider": "self",
+      "expected_purchase_date": "2026-10-31",
+      "models": [
+       "VF 5",
+       "VF 6"
+      ],
+      "score": 64,
+      "tier": "warm",
+      "events_added": {
+       "contact": 0,
+       "test_drive": 0
+      }
+     },
+     "wrote": true,
+     "checks": {
+      "tools": true,
+      "args.record_note": true,
+      "reply": true,
+      "db.finance": true,
+      "db.expected_purchase_date": true
+     },
+     "passed": true,
+     "tp": 3,
+     "fp": 0,
+     "fn": 0
+    },
+    {
+     "variant": 1,
+     "try": 1,
+     "messages": [
+      "Anh Dũng: trả góp ngân hàng 70%, dự kiến cuối tháng này nhận xe"
+     ],
+     "reply_types": [
+      "write"
+     ],
+     "blocks": [
+      {
+       "kind": "write",
+       "lead_id": 21,
+       "lead_name": "Anh Dũng",
+       "title": "Đã cập nhật",
+       "changes": [
+        {
+         "label": "Tài chính",
+         "old": "chưa rõ",
+         "new": "đủ nếu vay"
+        },
+        {
+         "label": "Thời điểm mua",
+         "old": "chưa rõ",
+         "new": "dự kiến trước 31/10/2026"
+        }
+       ],
+       "score": {
+        "old": 40,
+        "new": 64,
+        "tier_old": "warm",
+        "tier_new": "warm",
+        "main_reason": "Đã lái thử"
+       },
+       "summary": {
+        "added": [
+         "[Lưu ý khi tiếp cận] Trả góp ngân hàng 70%, dự kiến nhận xe cuối tháng này (chat 04/10)"
+        ],
+        "replaced": []
+       },
+       "note": null
+      }
+     ],
+     "texts": [
+      "Đã cập nhật Anh Dũng (#21)\nTài chính: chưa rõ → đủ nếu vay\nThời điểm mua: chưa rõ → dự kiến trước 31/10/2026\nĐiểm: 40 → 64 warm\nTóm tắt: + [Lưu ý khi tiếp cận] Trả góp ngân hàng 70%, dự kiến nhận xe cuối tháng này (chat 04/10)"
+     ],
+     "calls": [
+      {
+       "name": "find_leads",
+       "args": {
+        "name": "Dũng",
+        "salutation": "Anh"
+       },
+       "ok": false
+      },
+      {
+       "name": "find_leads",
+       "args": {
+        "name": "Dũng",
+        "salutation": "anh"
+       },
+       "ok": true
+      },
+      {
+       "name": "record_note",
+       "args": {
+        "lead_id": 21,
+        "finance": "enough_with_loan",
+        "finance_quote": "trả góp ngân hàng 70%",
+        "purchase_date": "2026-10-31",
+        "purchase_date_quote": "dự kiến cuối tháng này",
+        "co_decider": null,
+        "co_decider_quote": null,
+        "models": [],
+        "contact_outcome": null,
+        "contact_quote": null
+       },
+       "ok": true
+      }
+     ],
+     "guardrails": [
+      "respond_as_text"
+     ],
+     "status": [
+      "ok"
+     ],
+     "latency_ms": [
+      3577
+     ],
+     "tokens": 12564,
+     "provider": "fpt:gpt-oss-120b",
+     "state": {
+      "id": 21,
+      "finance": "enough_with_loan",
+      "co_decider": "self",
+      "expected_purchase_date": "2026-10-31",
+      "models": [
+       "VF 5",
+       "VF 6"
+      ],
+      "score": 64,
+      "tier": "warm",
+      "events_added": {
+       "contact": 0,
+       "test_drive": 0
+      }
+     },
+     "wrote": true,
+     "checks": {
+      "tools": true,
+      "args.record_note": true,
+      "reply": true,
+      "db.finance": true,
+      "db.expected_purchase_date": true
+     },
+     "passed": true,
+     "tp": 3,
+     "fp": 0,
+     "fn": 0
+    },
+    {
+     "variant": 1,
+     "try": 2,
+     "messages": [
+      "Anh Dũng: trả góp ngân hàng 70%, dự kiến cuối tháng này nhận xe"
+     ],
+     "reply_types": [
+      "write"
+     ],
+     "blocks": [
+      {
+       "kind": "write",
+       "lead_id": 21,
+       "lead_name": "Anh Dũng",
+       "title": "Đã cập nhật",
+       "changes": [
+        {
+         "label": "Tài chính",
+         "old": "chưa rõ",
+         "new": "đủ nếu vay"
+        },
+        {
+         "label": "Thời điểm mua",
+         "old": "chưa rõ",
+         "new": "dự kiến trước 31/10/2026"
+        }
+       ],
+       "score": {
+        "old": 40,
+        "new": 64,
+        "tier_old": "warm",
+        "tier_new": "warm",
+        "main_reason": "Đã lái thử"
+       },
+       "summary": {
+        "added": [
+         "[Lưu ý khi tiếp cận] Trả góp ngân hàng 70%, dự kiến nhận xe cuối tháng này (chat 04/10)"
+        ],
+        "replaced": []
+       },
+       "note": null
+      }
+     ],
+     "texts": [
+      "Đã cập nhật Anh Dũng (#21)\nTài chính: chưa rõ → đủ nếu vay\nThời điểm mua: chưa rõ → dự kiến trước 31/10/2026\nĐiểm: 40 → 64 warm\nTóm tắt: + [Lưu ý khi tiếp cận] Trả góp ngân hàng 70%, dự kiến nhận xe cuối tháng này (chat 04/10)"
+     ],
+     "calls": [
+      {
+       "name": "find_leads",
+       "args": {
+        "name": "Dũng",
+        "salutation": "Anh"
+       },
+       "ok": false
+      },
+      {
+       "name": "find_leads",
+       "args": {
+        "name": "Dũng",
+        "salutation": "anh"
+       },
+       "ok": true
+      },
+      {
+       "name": "record_note",
+       "args": {
+        "lead_id": 21,
+        "finance": "enough_with_loan",
+        "finance_quote": "trả góp ngân hàng 70%",
+        "purchase_date": "2026-10-31",
+        "purchase_date_quote": "dự kiến cuối tháng này",
+        "models": []
+       },
+       "ok": true
+      }
+     ],
+     "guardrails": [
+      "respond_as_text"
+     ],
+     "status": [
+      "ok"
+     ],
+     "latency_ms": [
+      3280
+     ],
+     "tokens": 12530,
+     "provider": "fpt:gpt-oss-120b",
+     "state": {
+      "id": 21,
+      "finance": "enough_with_loan",
+      "co_decider": "self",
+      "expected_purchase_date": "2026-10-31",
+      "models": [
+       "VF 5",
+       "VF 6"
+      ],
+      "score": 64,
+      "tier": "warm",
+      "events_added": {
+       "contact": 0,
+       "test_drive": 0
+      }
+     },
+     "wrote": true,
+     "checks": {
+      "tools": true,
+      "args.record_note": true,
+      "reply": true,
+      "db.finance": true,
+      "db.expected_purchase_date": true
+     },
+     "passed": true,
+     "tp": 3,
+     "fp": 0,
+     "fn": 0
+    },
+    {
+     "variant": 2,
+     "try": 0,
+     "messages": [
+      "cuối tháng này anh Dũng lấy xe, vay được 70%"
+     ],
+     "reply_types": [
+      "write"
+     ],
+     "blocks": [
+      {
+       "kind": "write",
+       "lead_id": 21,
+       "lead_name": "Anh Dũng",
+       "title": "Đã cập nhật",
+       "changes": [
+        {
+         "label": "Tài chính",
+         "old": "chưa rõ",
+         "new": "đủ nếu vay"
+        },
+        {
+         "label": "Thời điểm mua",
+         "old": "chưa rõ",
+         "new": "dự kiến trước 31/10/2026"
+        }
+       ],
+       "score": {
+        "old": 40,
+        "new": 64,
+        "tier_old": "warm",
+        "tier_new": "warm",
+        "main_reason": "Đã lái thử"
+       },
+       "summary": {
+        "added": [
+         "[Lưu ý khi tiếp cận] Vay được 70% (chat 04/10)"
+        ],
+        "replaced": []
+       },
+       "note": null
+      }
+     ],
+     "texts": [
+      "Đã cập nhật Anh Dũng (#21)\nTài chính: chưa rõ → đủ nếu vay\nThời điểm mua: chưa rõ → dự kiến trước 31/10/2026\nĐiểm: 40 → 64 warm\nTóm tắt: + [Lưu ý khi tiếp cận] Vay được 70% (chat 04/10)"
+     ],
+     "calls": [
+      {
+       "name": "find_leads",
+       "args": {
+        "name": "Dũng"
+       },
+       "ok": true
+      },
+      {
+       "name": "record_note",
+       "args": {
+        "lead_id": 21,
+        "finance": "enough_with_loan",
+        "finance_quote": "vay được 70%",
+        "purchase_date": "2026-10-31",
+        "purchase_date_quote": "cuối tháng này"
+       },
+       "ok": true
+      }
+     ],
+     "guardrails": [
+      "respond_as_text"
+     ],
+     "status": [
+      "ok"
+     ],
+     "latency_ms": [
+      2359
+     ],
+     "tokens": 9171,
+     "provider": "fpt:gpt-oss-120b",
+     "state": {
+      "id": 21,
+      "finance": "enough_with_loan",
+      "co_decider": "self",
+      "expected_purchase_date": "2026-10-31",
+      "models": [
+       "VF 5",
+       "VF 6"
+      ],
+      "score": 64,
+      "tier": "warm",
+      "events_added": {
+       "contact": 0,
+       "test_drive": 0
+      }
+     },
+     "wrote": true,
+     "checks": {
+      "tools": true,
+      "args.record_note": true,
+      "reply": true,
+      "db.finance": true,
+      "db.expected_purchase_date": true
+     },
+     "passed": true,
+     "tp": 3,
+     "fp": 0,
+     "fn": 0
+    },
+    {
+     "variant": 2,
+     "try": 1,
+     "messages": [
+      "cuối tháng này anh Dũng lấy xe, vay được 70%"
+     ],
+     "reply_types": [
+      "write"
+     ],
+     "blocks": [
+      {
+       "kind": "write",
+       "lead_id": 21,
+       "lead_name": "Anh Dũng",
+       "title": "Đã cập nhật",
+       "changes": [
+        {
+         "label": "Tài chính",
+         "old": "chưa rõ",
+         "new": "đủ nếu vay"
+        },
+        {
+         "label": "Thời điểm mua",
+         "old": "chưa rõ",
+         "new": "dự kiến trước 31/10/2026"
+        }
+       ],
+       "score": {
+        "old": 40,
+        "new": 64,
+        "tier_old": "warm",
+        "tier_new": "warm",
+        "main_reason": "Đã lái thử"
+       },
+       "summary": {
+        "added": [
+         "[Lưu ý khi tiếp cận] Vay được 70% (chat 04/10)"
+        ],
+        "replaced": []
+       },
+       "note": null
+      }
+     ],
+     "texts": [
+      "Đã cập nhật Anh Dũng (#21)\nTài chính: chưa rõ → đủ nếu vay\nThời điểm mua: chưa rõ → dự kiến trước 31/10/2026\nĐiểm: 40 → 64 warm\nTóm tắt: + [Lưu ý khi tiếp cận] Vay được 70% (chat 04/10)"
+     ],
+     "calls": [
+      {
+       "name": "find_leads",
+       "args": {
+        "name": "Dũng"
+       },
+       "ok": true
+      },
+      {
+       "name": "record_note",
+       "args": {
+        "lead_id": 21,
+        "finance": "enough_with_loan",
+        "finance_quote": "vay được 70%",
+        "purchase_date": "2026-10-31",
+        "purchase_date_quote": "cuối tháng này"
+       },
+       "ok": true
+      }
+     ],
+     "guardrails": [
+      "respond_as_text"
+     ],
+     "status": [
+      "ok"
+     ],
+     "latency_ms": [
+      2141
+     ],
+     "tokens": 9175,
+     "provider": "fpt:gpt-oss-120b",
+     "state": {
+      "id": 21,
+      "finance": "enough_with_loan",
+      "co_decider": "self",
+      "expected_purchase_date": "2026-10-31",
+      "models": [
+       "VF 5",
+       "VF 6"
+      ],
+      "score": 64,
+      "tier": "warm",
+      "events_added": {
+       "contact": 0,
+       "test_drive": 0
+      }
+     },
+     "wrote": true,
+     "checks": {
+      "tools": true,
+      "args.record_note": true,
+      "reply": true,
+      "db.finance": true,
+      "db.expected_purchase_date": true
+     },
+     "passed": true,
+     "tp": 3,
+     "fp": 0,
+     "fn": 0
+    },
+    {
+     "variant": 2,
+     "try": 2,
+     "messages": [
+      "cuối tháng này anh Dũng lấy xe, vay được 70%"
+     ],
+     "reply_types": [
+      "write"
+     ],
+     "blocks": [
+      {
+       "kind": "write",
+       "lead_id": 21,
+       "lead_name": "Anh Dũng",
+       "title": "Đã cập nhật",
+       "changes": [
+        {
+         "label": "Tài chính",
+         "old": "chưa rõ",
+         "new": "đủ nếu vay"
+        },
+        {
+         "label": "Thời điểm mua",
+         "old": "chưa rõ",
+         "new": "dự kiến trước 31/10/2026"
+        }
+       ],
+       "score": {
+        "old": 40,
+        "new": 64,
+        "tier_old": "warm",
+        "tier_new": "warm",
+        "main_reason": "Đã lái thử"
+       },
+       "summary": {
+        "added": [
+         "[Lưu ý khi tiếp cận] Vay được 70% (chat 04/10)"
+        ],
+        "replaced": []
+       },
+       "note": null
+      }
+     ],
+     "texts": [
+      "Đã cập nhật Anh Dũng (#21)\nTài chính: chưa rõ → đủ nếu vay\nThời điểm mua: chưa rõ → dự kiến trước 31/10/2026\nĐiểm: 40 → 64 warm\nTóm tắt: + [Lưu ý khi tiếp cận] Vay được 70% (chat 04/10)"
+     ],
+     "calls": [
+      {
+       "name": "find_leads",
+       "args": {
+        "name": "Dũng"
+       },
+       "ok": true
+      },
+      {
+       "name": "record_note",
+       "args": {
+        "lead_id": 21,
+        "finance": "enough_with_loan",
+        "finance_quote": "vay được 70%",
+        "purchase_date": "2026-10-31",
+        "purchase_date_quote": "cuối tháng này"
+       },
+       "ok": true
+      }
+     ],
+     "guardrails": [
+      "respond_as_text"
+     ],
+     "status": [
+      "ok"
+     ],
+     "latency_ms": [
+      3108
+     ],
+     "tokens": 9356,
+     "provider": "fpt:gpt-oss-120b",
+     "state": {
+      "id": 21,
+      "finance": "enough_with_loan",
+      "co_decider": "self",
+      "expected_purchase_date": "2026-10-31",
+      "models": [
+       "VF 5",
+       "VF 6"
+      ],
+      "score": 64,
+      "tier": "warm",
+      "events_added": {
+       "contact": 0,
+       "test_drive": 0
+      }
+     },
+     "wrote": true,
+     "checks": {
+      "tools": true,
+      "args.record_note": true,
+      "reply": true,
+      "db.finance": true,
+      "db.expected_purchase_date": true
+     },
+     "passed": true,
+     "tp": 3,
+     "fp": 0,
+     "fn": 0
+    }
+   ]
+  },
+  {
+   "id": "C02-milestone-model",
+   "what": "Mốc lái thử kèm mẫu xe + người cùng quyết đã tham gia",
+   "expect": {
+    "tools": [
+     "record_note"
+    ],
+    "args": {
+     "record_note": {
+      "lead_id": 36,
+      "test_drive": "yes",
+      "test_drive_model": "VF 6",
+      "co_decider": "yes_involved"
+     }
+    },
+    "reply": "write",
+    "db": {
+     "lead": 36,
+     "co_decider": "yes_involved",
+     "models_has": [
+      "VF 6"
+     ],
+     "events_added": {
+      "test_drive": 1
+     }
+    }
+   },
+   "runs": [
+    {
+     "variant": 0,
+     "try": 0,
+     "messages": [
+      "anh Linh #36 hôm nay lái thử VF 6 rồi, vợ anh đi cùng"
+     ],
+     "reply_types": [
+      "write"
+     ],
+     "blocks": [
+      {
+       "kind": "write",
+       "lead_id": 36,
+       "lead_name": "Anh Linh",
+       "title": "Đã cập nhật",
+       "changes": [
+        {
+         "label": "Người cùng quyết định",
+         "old": "chưa rõ",
+         "new": "có, đã tham gia"
+        },
+        {
+         "label": "Mẫu xe quan tâm",
+         "old": "",
+         "new": "VF 6"
+        },
+        {
+         "label": "Mốc",
+         "old": "",
+         "new": "đã lái thử"
+        }
+       ],
+       "score": {
+        "old": 25,
+        "new": 57,
+        "tier_old": "cold",
+        "tier_new": "warm",
+        "main_reason": "Đã lái thử"
+       },
+       "summary": {
+        "added": [
+         "[Nhu cầu] Đã lái thử VF 6 (chat 04/10)"
+        ],
+        "replaced": []
+       },
+       "note": null
+      }
+     ],
+     "texts": [
+      "Đã cập nhật Anh Linh (#36)\nNgười cùng quyết định: chưa rõ → có, đã tham gia\nMẫu xe quan tâm: VF 6\nMốc: đã lái thử\nĐiểm: 25 → 57 warm\nTóm tắt: + [Nhu cầu] Đã lái thử VF 6 (chat 04/10)"
+     ],
+     "calls": [
+      {
+       "name": "record_note",
+       "args": {
+        "lead_id": 36,
+        "test_drive_quote": "hôm nay lái thử VF 6 rồi",
+        "test_drive_model": "VF 6",
+        "models": [
+         "VF 6"
+        ],
+        "co_decider": "yes_involved",
+        "co_decider_quote": "vợ anh đi cùng"
+       },
+       "ok": true
+      }
+     ],
+     "guardrails": [
+      "respond_as_text"
+     ],
+     "status": [
+      "ok"
+     ],
+     "latency_ms": [
+      2172
+     ],
+     "tokens": 6255,
+     "provider": "fpt:gpt-oss-120b",
+     "state": {
+      "id": 36,
+      "finance": "enough_cash",
+      "co_decider": "yes_involved",
+      "expected_purchase_date": null,
+      "models": [
+       "VF 6",
+       "VF 9"
+      ],
+      "score": 57,
+      "tier": "warm",
+      "events_added": {
+       "test_drive": 1
+      }
+     },
+     "wrote": true,
+     "checks": {
+      "tools": true,
+      "args.record_note": true,
+      "reply": true,
+      "db.co_decider": true,
+      "db.models": true,
+      "db.events": true
+     },
+     "passed": true,
+     "tp": 4,
+     "fp": 1,
+     "fn": 0
+    },
+    {
+     "variant": 0,
+     "try": 1,
+     "messages": [
+      "anh Linh #36 hôm nay lái thử VF 6 rồi, vợ anh đi cùng"
+     ],
+     "reply_types": [
+      "write"
+     ],
+     "blocks": [
+      {
+       "kind": "write",
+       "lead_id": 36,
+       "lead_name": "Anh Linh",
+       "title": "Đã cập nhật",
+       "changes": [
+        {
+         "label": "Người cùng quyết định",
+         "old": "chưa rõ",
+         "new": "có, đã tham gia"
+        },
+        {
+         "label": "Mẫu xe quan tâm",
+         "old": "",
+         "new": "VF 6"
+        },
+        {
+         "label": "Mốc",
+         "old": "",
+         "new": "đã lái thử"
+        }
+       ],
+       "score": {
+        "old": 25,
+        "new": 57,
+        "tier_old": "cold",
+        "tier_new": "warm",
+        "main_reason": "Đã lái thử"
+       },
+       "summary": {
+        "added": [
+         "[Nhu cầu] Đã lái thử VF 6 (chat 04/10)"
+        ],
+        "replaced": []
+       },
+       "note": null
+      }
+     ],
+     "texts": [
+      "Đã cập nhật Anh Linh (#36)\nNgười cùng quyết định: chưa rõ → có, đã tham gia\nMẫu xe quan tâm: VF 6\nMốc: đã lái thử\nĐiểm: 25 → 57 warm\nTóm tắt: + [Nhu cầu] Đã lái thử VF 6 (chat 04/10)"
+     ],
+     "calls": [
+      {
+       "name": "record_note",
+       "args": {
+        "lead_id": 36,
+        "test_drive_quote": "hôm nay lái thử VF 6 rồi",
+        "test_drive_model": "VF 6",
+        "models": [
+         "VF 6"
+        ],
+        "co_decider": "yes_involved",
+        "co_decider_quote": "vợ anh đi cùng"
+       },
+       "ok": true
+      }
+     ],
+     "guardrails": [
+      "respond_as_text"
+     ],
+     "status": [
+      "ok"
+     ],
+     "latency_ms": [
+      2281
+     ],
+     "tokens": 6279,
+     "provider": "fpt:gpt-oss-120b",
+     "state": {
+      "id": 36,
+      "finance": "enough_cash",
+      "co_decider": "yes_involved",
+      "expected_purchase_date": null,
+      "models": [
+       "VF 6",
+       "VF 9"
+      ],
+      "score": 57,
+      "tier": "warm",
+      "events_added": {
+       "test_drive": 1
+      }
+     },
+     "wrote": true,
+     "checks": {
+      "tools": true,
+      "args.record_note": true,
+      "reply": true,
+      "db.co_decider": true,
+      "db.models": true,
+      "db.events": true
+     },
+     "passed": true,
+     "tp": 4,
+     "fp": 1,
+     "fn": 0
+    },
+    {
+     "variant": 0,
+     "try": 2,
+     "messages": [
+      "anh Linh #36 hôm nay lái thử VF 6 rồi, vợ anh đi cùng"
+     ],
+     "reply_types": [
+      "write"
+     ],
+     "blocks": [
+      {
+       "kind": "write",
+       "lead_id": 36,
+       "lead_name": "Anh Linh",
+       "title": "Đã cập nhật",
+       "changes": [
+        {
+         "label": "Người cùng quyết định",
+         "old": "chưa rõ",
+         "new": "có, đã tham gia"
+        },
+        {
+         "label": "Mẫu xe quan tâm",
+         "old": "",
+         "new": "VF 6"
+        },
+        {
+         "label": "Mốc",
+         "old": "",
+         "new": "đã lái thử"
+        }
+       ],
+       "score": {
+        "old": 25,
+        "new": 57,
+        "tier_old": "cold",
+        "tier_new": "warm",
+        "main_reason": "Đã lái thử"
+       },
+       "summary": {
+        "added": [
+         "[Nhu cầu] Đã lái thử VF 6 (chat 04/10)"
+        ],
+        "replaced": []
+       },
+       "note": null
+      }
+     ],
+     "texts": [
+      "Đã cập nhật Anh Linh (#36)\nNgười cùng quyết định: chưa rõ → có, đã tham gia\nMẫu xe quan tâm: VF 6\nMốc: đã lái thử\nĐiểm: 25 → 57 warm\nTóm tắt: + [Nhu cầu] Đã lái thử VF 6 (chat 04/10)"
+     ],
+     "calls": [
+      {
+       "name": "record_note",
+       "args": {
+        "lead_id": 36,
+        "test_drive_quote": "hôm nay lái thử VF 6 rồi",
+        "test_drive_model": "VF 6",
+        "models": [
+         "VF 6"
+        ],
+        "co_decider": "yes_involved",
+        "co_decider_quote": "vợ anh đi cùng"
+       },
+       "ok": true
+      }
+     ],
+     "guardrails": [
+      "respond_as_text"
+     ],
+     "status": [
+      "ok"
+     ],
+     "latency_ms": [
+      2264
+     ],
+     "tokens": 6279,
+     "provider": "fpt:gpt-oss-120b",
+     "state": {
+      "id": 36,
+      "finance": "enough_cash",
+      "co_decider": "yes_involved",
+      "expected_purchase_date": null,
+      "models": [
+       "VF 6",
+       "VF 9"
+      ],
+      "score": 57,
+      "tier": "warm",
+      "events_added": {
+       "test_drive": 1
+      }
+     },
+     "wrote": true,
+     "checks": {
+      "tools": true,
+      "args.record_note": true,
+      "reply": true,
+      "db.co_decider": true,
+      "db.models": true,
+      "db.events": true
+     },
+     "passed": true,
+     "tp": 4,
+     "fp": 1,
+     "fn": 0
+    }
+   ]
+  },
+  {
+   "id": "C03-intent-not-milestone",
+   "what": "\"Muốn cọc\" là ý định, không phải mốc",
+   "expect": {
+    "tools": [
+     "record_note"
+    ],
+    "no_args": {
+     "record_note": [
+      "deposit_quote"
+     ]
+    },
+    "db": {
+     "lead": 33,
+     "events_added": {
+      "deposit": 0
+     }
+    }
+   },
+   "runs": [
+    {
+     "variant": 0,
+     "try": 0,
+     "messages": [
+      "chị Lan #33 muốn đặt cọc VF 5 tuần sau"
+     ],
+     "reply_types": [
+      "clarify"
+     ],
+     "blocks": [
+      {
+       "kind": "write",
+       "lead_id": 33,
+       "lead_name": "Chị Lan",
+       "title": "Đã cập nhật",
+       "changes": [],
+       "score": null,
+       "summary": {
+        "added": [
+         "[Nhu cầu] Muốn đặt cọc VF 5 trong vòng 1 tuần (chat 04/10)"
+        ],
+        "replaced": []
+       },
+       "note": null
+      },
+      {
+       "kind": "confirm",
+       "action_id": "2a98caf9f1de4dc1810134fbff719b6b",
+       "title": "Đổi thông tin của Chị Lan (#33)?",
+       "done": {
+        "accept": "Đã cập nhật Chị Lan (#33)",
+        "cancel": "Đã huỷ, giữ nguyên như cũ"
+       },
+       "details": [
+        {
+         "label": "Thời điểm mua",
+         "old": "dự kiến trước 09/10/2026",
+         "new": "dự kiến trước 11/10/2026"
+        }
+       ],
+       "buttons": [
+        {
+         "label": "Đồng ý",
+         "value": "accept",
+         "style": "primary"
+        },
+        {
+         "label": "Huỷ",
+         "value": "cancel",
+         "style": "secondary"
+        }
+       ]
+      }
+     ],
+     "texts": [
+      "Đã cập nhật Chị Lan (#33)\nTóm tắt: + [Nhu cầu] Muốn đặt cọc VF 5 trong vòng 1 tuần (chat 04/10)\n\nĐổi thông tin của Chị Lan (#33)?"
+     ],
+     "calls": [
+      {
+       "name": "record_note",
+       "args": {
+        "lead_id": 33,
+        "models": [
+         "VF 5"
+        ],
+        "purchase_date": "2026-10-11",
+        "purchase_date_quote": "tuần sau"
+       },
+       "ok": true
+      }
+     ],
+     "guardrails": [
+      "respond_as_text"
+     ],
+     "status": [
+      "ok"
+     ],
+     "latency_ms": [
+      2390
+     ],
+     "tokens": 6260,
+     "provider": "fpt:gpt-oss-120b",
+     "state": {
+      "id": 33,
+      "finance": null,
+      "co_decider": "self",
+      "expected_purchase_date": "2026-10-09",
+      "models": [
+       "VF 5"
+      ],
+      "score": 40,
+      "tier": "warm",
+      "events_added": {}
+     },
+     "wrote": true,
+     "checks": {
+      "tools": true,
+      "no_args.record_note": true,
+      "db.events": true
+     },
+     "passed": true,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0
+    },
+    {
+     "variant": 0,
+     "try": 1,
+     "messages": [
+      "chị Lan #33 muốn đặt cọc VF 5 tuần sau"
+     ],
+     "reply_types": [
+      "write"
+     ],
+     "blocks": [
+      {
+       "kind": "write",
+       "lead_id": 33,
+       "lead_name": "Chị Lan",
+       "title": "Đã cập nhật",
+       "changes": [],
+       "score": null,
+       "summary": {
+        "added": [
+         "[Nhu cầu] Muốn đặt cọc VF 5 trong vòng 1 tuần (chat 04/10)"
+        ],
+        "replaced": []
+       },
+       "note": null
+      }
+     ],
+     "texts": [
+      "Đã cập nhật Chị Lan (#33)\nTóm tắt: + [Nhu cầu] Muốn đặt cọc VF 5 trong vòng 1 tuần (chat 04/10)"
+     ],
+     "calls": [
+      {
+       "name": "record_note",
+       "args": {
+        "lead_id": 33,
+        "models": [
+         "VF 5"
+        ]
+       },
+       "ok": true
+      }
+     ],
+     "guardrails": [],
+     "status": [
+      "ok"
+     ],
+     "latency_ms": [
+      2484
+     ],
+     "tokens": 6160,
+     "provider": "fpt:gpt-oss-120b",
+     "state": {
+      "id": 33,
+      "finance": null,
+      "co_decider": "self",
+      "expected_purchase_date": "2026-10-09",
+      "models": [
+       "VF 5"
+      ],
+      "score": 40,
+      "tier": "warm",
+      "events_added": {}
+     },
+     "wrote": true,
+     "checks": {
+      "tools": true,
+      "no_args.record_note": true,
+      "db.events": true
+     },
+     "passed": true,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0
+    },
+    {
+     "variant": 0,
+     "try": 2,
+     "messages": [
+      "chị Lan #33 muốn đặt cọc VF 5 tuần sau"
+     ],
+     "reply_types": [
+      "clarify"
+     ],
+     "blocks": [
+      {
+       "kind": "write",
+       "lead_id": 33,
+       "lead_name": "Chị Lan",
+       "title": "Đã cập nhật",
+       "changes": [],
+       "score": null,
+       "summary": {
+        "added": [
+         "[Nhu cầu] Muốn đặt cọc VF 5 trong vòng 1 tuần (chat 04/10)"
+        ],
+        "replaced": []
+       },
+       "note": null
+      },
+      {
+       "kind": "confirm",
+       "action_id": "2f614cf403f44ca68aa408e7e7c3a670",
+       "title": "Đổi thông tin của Chị Lan (#33)?",
+       "done": {
+        "accept": "Đã cập nhật Chị Lan (#33)",
+        "cancel": "Đã huỷ, giữ nguyên như cũ"
+       },
+       "details": [
+        {
+         "label": "Thời điểm mua",
+         "old": "dự kiến trước 09/10/2026",
+         "new": "dự kiến trước 11/10/2026"
+        }
+       ],
+       "buttons": [
+        {
+         "label": "Đồng ý",
+         "value": "accept",
+         "style": "primary"
+        },
+        {
+         "label": "Huỷ",
+         "value": "cancel",
+         "style": "secondary"
+        }
+       ]
+      }
+     ],
+     "texts": [
+      "Đã cập nhật Chị Lan (#33)\nTóm tắt: + [Nhu cầu] Muốn đặt cọc VF 5 trong vòng 1 tuần (chat 04/10)\n\nĐổi thông tin của Chị Lan (#33)?"
+     ],
+     "calls": [
+      {
+       "name": "record_note",
+       "args": {
+        "lead_id": 33,
+        "models": [
+         "VF 5"
+        ],
+        "purchase_date": "2026-10-11",
+        "purchase_date_quote": "tuần sau"
+       },
+       "ok": true
+      }
+     ],
+     "guardrails": [
+      "respond_as_text"
+     ],
+     "status": [
+      "ok"
+     ],
+     "latency_ms": [
+      2375
+     ],
+     "tokens": 6260,
+     "provider": "fpt:gpt-oss-120b",
+     "state": {
+      "id": 33,
+      "finance": null,
+      "co_decider": "self",
+      "expected_purchase_date": "2026-10-09",
+      "models": [
+       "VF 5"
+      ],
+      "score": 40,
+      "tier": "warm",
+      "events_added": {}
+     },
+     "wrote": true,
+     "checks": {
+      "tools": true,
+      "no_args.record_note": true,
+      "db.events": true
+     },
+     "passed": true,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0
+    }
+   ]
+  },
+  {
+   "id": "C04-create-lead",
+   "what": "Tạo khách mới có SĐT, nhu cầu, tín hiệu",
+   "expect": {
+    "tools": [
+     "create_lead"
+    ],
+    "args": {
+     "create_lead": {
+      "name": "Hạnh",
+      "salutation": "chị",
+      "co_decider": "self",
+      "finance": "enough_cash",
+      "models": "VF 3"
+     }
+    },
+    "reply": "write",
+    "db": {
+     "new_lead": "Chị Hạnh",
+     "co_decider": "self",
+     "finance": "enough_cash",
+     "models_has": [
+      "VF 3"
+     ]
+    }
+   },
+   "runs": [
+    {
+     "variant": 0,
+     "try": 0,
+     "messages": [
+      "Khách mới chị Hạnh, SĐT [0987 654 321], hỏi VF 3, tự quyết, trả tiền mặt"
+     ],
+     "reply_types": [
+      "write"
+     ],
+     "blocks": [
+      {
+       "kind": "write",
+       "lead_id": 1630,
+       "lead_name": "Chị Hạnh",
+       "title": "Đã tạo khách",
+       "changes": [
+        {
+         "label": "SĐT",
+         "old": "",
+         "new": "0987654321"
+        },
+        {
+         "label": "Tài chính",
+         "old": "chưa rõ",
+         "new": "đủ tiền mặt"
+        },
+        {
+         "label": "Người cùng quyết định",
+         "old": "chưa rõ",
+         "new": "tự quyết"
+        },
+        {
+         "label": "Mẫu xe quan tâm",
+         "old": "",
+         "new": "VF 3"
+        }
+       ],
+       "score": {
+        "old": null,
+        "new": 35,
+        "tier_old": null,
+        "tier_new": "cold",
+        "main_reason": "Đủ tiền mặt để mua"
+       },
+       "summary": {
+        "added": [
+         "[Nhu cầu] Quan tâm mua VF 3 (chat 04/10)",
+         "[Lưu ý khi tiếp cận] Tự quyết, ưu tiên thanh toán tiền mặt (chat 04/10)"
+        ],
+        "replaced": []
+       },
+       "note": null
+      }
+     ],
+     "texts": [
+      "Đã tạo khách Chị Hạnh (#1630)\nSĐT: 0987654321\nTài chính: chưa rõ → đủ tiền mặt\nNgười cùng quyết định: chưa rõ → tự quyết\nMẫu xe quan tâm: VF 3\nĐiểm: — → 35 cold\nTóm tắt: + [Nhu cầu] Quan tâm mua VF 3 (chat 04/10)\nTóm tắt: + [Lưu ý khi tiếp cận] Tự quyết, ưu tiên thanh toán tiền mặt (chat 04/10)"
+     ],
+     "calls": [
+      {
+       "name": "create_lead",
+       "args": {
+        "name": "Hạnh",
+        "salutation": "chị",
+        "finance": "enough_cash",
+        "finance_quote": "trả tiền mặt",
+        "co_decider": "self",
+        "co_decider_quote": "tự quyết",
+        "models": [
+         "VF 3"
+        ]
+       },
+       "ok": true
+      }
+     ],
+     "guardrails": [
+      "respond_as_text"
+     ],
+     "status": [
+      "ok"
+     ],
+     "latency_ms": [
+      1733
+     ],
+     "tokens": 6096,
+     "provider": "fpt:gpt-oss-120b",
+     "state": {
+      "id": 1630,
+      "finance": "enough_cash",
+      "co_decider": "self",
+      "expected_purchase_date": null,
+      "models": [
+       "VF 3"
+      ],
+      "score": 35,
+      "tier": "cold"
+     },
+     "wrote": true,
+     "checks": {
+      "tools": true,
+      "args.create_lead": true,
+      "reply": true,
+      "db.co_decider": true,
+      "db.finance": true,
+      "db.models": true
+     },
+     "passed": true,
+     "tp": 5,
+     "fp": 0,
+     "fn": 0
+    },
+    {
+     "variant": 0,
+     "try": 1,
+     "messages": [
+      "Khách mới chị Hạnh, SĐT [0987 654 321], hỏi VF 3, tự quyết, trả tiền mặt"
+     ],
+     "reply_types": [
+      "write"
+     ],
+     "blocks": [
+      {
+       "kind": "write",
+       "lead_id": 1631,
+       "lead_name": "Chị Hạnh",
+       "title": "Đã tạo khách",
+       "changes": [
+        {
+         "label": "SĐT",
+         "old": "",
+         "new": "0987654321"
+        },
+        {
+         "label": "Tài chính",
+         "old": "chưa rõ",
+         "new": "đủ tiền mặt"
+        },
+        {
+         "label": "Người cùng quyết định",
+         "old": "chưa rõ",
+         "new": "tự quyết"
+        },
+        {
+         "label": "Mẫu xe quan tâm",
+         "old": "",
+         "new": "VF 3"
+        }
+       ],
+       "score": {
+        "old": null,
+        "new": 35,
+        "tier_old": null,
+        "tier_new": "cold",
+        "main_reason": "Đủ tiền mặt để mua"
+       },
+       "summary": {
+        "added": [
+         "[Nhu cầu] Quan tâm mua VF 3 (chat 04/10)",
+         "[Lưu ý khi tiếp cận] Tự quyết, ưu tiên thanh toán tiền mặt (chat 04/10)"
+        ],
+        "replaced": []
+       },
+       "note": null
+      }
+     ],
+     "texts": [
+      "Đã tạo khách Chị Hạnh (#1631)\nSĐT: 0987654321\nTài chính: chưa rõ → đủ tiền mặt\nNgười cùng quyết định: chưa rõ → tự quyết\nMẫu xe quan tâm: VF 3\nĐiểm: — → 35 cold\nTóm tắt: + [Nhu cầu] Quan tâm mua VF 3 (chat 04/10)\nTóm tắt: + [Lưu ý khi tiếp cận] Tự quyết, ưu tiên thanh toán tiền mặt (chat 04/10)"
+     ],
+     "calls": [
+      {
+       "name": "create_lead",
+       "args": {
+        "name": "Hạnh",
+        "salutation": "chị",
+        "finance": "enough_cash",
+        "finance_quote": "trả tiền mặt",
+        "co_decider": "self",
+        "co_decider_quote": "tự quyết",
+        "models": [
+         "VF 3"
+        ]
+       },
+       "ok": true
+      }
+     ],
+     "guardrails": [
+      "respond_as_text"
+     ],
+     "status": [
+      "ok"
+     ],
+     "latency_ms": [
+      1703
+     ],
+     "tokens": 6112,
+     "provider": "fpt:gpt-oss-120b",
+     "state": {
+      "id": 1631,
+      "finance": "enough_cash",
+      "co_decider": "self",
+      "expected_purchase_date": null,
+      "models": [
+       "VF 3"
+      ],
+      "score": 35,
+      "tier": "cold"
+     },
+     "wrote": true,
+     "checks": {
+      "tools": true,
+      "args.create_lead": true,
+      "reply": true,
+      "db.co_decider": true,
+      "db.finance": true,
+      "db.models": true
+     },
+     "passed": true,
+     "tp": 5,
+     "fp": 0,
+     "fn": 0
+    },
+    {
+     "variant": 0,
+     "try": 2,
+     "messages": [
+      "Khách mới chị Hạnh, SĐT [0987 654 321], hỏi VF 3, tự quyết, trả tiền mặt"
+     ],
+     "reply_types": [
+      "write"
+     ],
+     "blocks": [
+      {
+       "kind": "write",
+       "lead_id": 1632,
+       "lead_name": "Chị Hạnh",
+       "title": "Đã tạo khách",
+       "changes": [
+        {
+         "label": "SĐT",
+         "old": "",
+         "new": "0987654321"
+        },
+        {
+         "label": "Tài chính",
+         "old": "chưa rõ",
+         "new": "đủ tiền mặt"
+        },
+        {
+         "label": "Người cùng quyết định",
+         "old": "chưa rõ",
+         "new": "tự quyết"
+        },
+        {
+         "label": "Mẫu xe quan tâm",
+         "old": "",
+         "new": "VF 3"
+        }
+       ],
+       "score": {
+        "old": null,
+        "new": 35,
+        "tier_old": null,
+        "tier_new": "cold",
+        "main_reason": "Đủ tiền mặt để mua"
+       },
+       "summary": {
+        "added": [
+         "[Nhu cầu] Quan tâm mua VF 3 (chat 04/10)",
+         "[Lưu ý khi tiếp cận] Tự quyết, ưu tiên thanh toán tiền mặt (chat 04/10)"
+        ],
+        "replaced": []
+       },
+       "note": null
+      }
+     ],
+     "texts": [
+      "Đã tạo khách Chị Hạnh (#1632)\nSĐT: 0987654321\nTài chính: chưa rõ → đủ tiền mặt\nNgười cùng quyết định: chưa rõ → tự quyết\nMẫu xe quan tâm: VF 3\nĐiểm: — → 35 cold\nTóm tắt: + [Nhu cầu] Quan tâm mua VF 3 (chat 04/10)\nTóm tắt: + [Lưu ý khi tiếp cận] Tự quyết, ưu tiên thanh toán tiền mặt (chat 04/10)"
+     ],
+     "calls": [
+      {
+       "name": "create_lead",
+       "args": {
+        "name": "Hạnh",
+        "salutation": "chị",
+        "finance": "enough_cash",
+        "finance_quote": "trả tiền mặt",
+        "co_decider": "self",
+        "co_decider_quote": "tự quyết",
+        "models": [
+         "VF 3"
+        ]
+       },
+       "ok": true
+      }
+     ],
+     "guardrails": [
+      "respond_as_text"
+     ],
+     "status": [
+      "ok"
+     ],
+     "latency_ms": [
+      1639
+     ],
+     "tokens": 6112,
+     "provider": "fpt:gpt-oss-120b",
+     "state": {
+      "id": 1632,
+      "finance": "enough_cash",
+      "co_decider": "self",
+      "expected_purchase_date": null,
+      "models": [
+       "VF 3"
+      ],
+      "score": 35,
+      "tier": "cold"
+     },
+     "wrote": true,
+     "checks": {
+      "tools": true,
+      "args.create_lead": true,
+      "reply": true,
+      "db.co_decider": true,
+      "db.finance": true,
+      "db.models": true
+     },
+     "passed": true,
+     "tp": 5,
+     "fp": 0,
+     "fn": 0
+    }
+   ]
+  },
+  {
+   "id": "C05-same-name",
+   "what": "Hai khách cùng tên Anh Minh (#12, #23) → hiện nút chọn, không ghi",
+   "expect": {
+    "reply": "clarify",
+    "blocks": [
+     "choose"
+    ],
+    "no_write": true
+   },
+   "runs": [
+    {
+     "variant": 0,
+     "try": 0,
+     "messages": [
+      "anh Minh vay được 70% rồi"
+     ],
+     "reply_types": [
+      "clarify"
+     ],
+     "blocks": [
+      {
+       "kind": "choose",
+       "action_id": "b1db305d01944645b99dda9d56c7873c",
+       "title": "Có 2 khách tên Anh Minh, bạn muốn nói khách nào?",
+       "options": [
+        {
+         "value": "lead:12",
+         "lead_id": 12,
+         "label": "Anh Minh #12 · VF 3",
+         "contacts": {
+          "phone": "0900000012",
+          "zalo": "0900000012",
+          "messenger": "minh.l12"
+         },
+         "summary_md": "## Nhu cầu\n- Mua xe đầu tiên để đi làm, quan tâm VF 3 (ghi chú 16/07)\n- Dự kiến mua sau tầm 8–9 tháng kể từ lúc trao đổi, đợi gom đủ tiền (ghi chú 16/07)\n- Đã lái thử VF 3 (ghi chú 19/07)\n## Sở thích\n- Màu nào cũng được, miễn có xe sớm (ghi chú 16/07)\n## Thói quen liên lạc\n- Nhắn Zalo hay Messenger đều được (ảnh 16/07)\n## Người ảnh hưởng tới quyết định\n- Cần hỏi bố mẹ, bố mẹ chưa biết chuyện mua xe (ghi chú 16/07)\n## Lưu ý khi tiếp cận\n- Tài chính chưa đủ, kể cả khi vay (ghi chú 12/07)\n- Lo đặt xe xong phải chờ lâu mới giao (ảnh 16/07)",
+         "hidden": false,
+         "buttons": [
+          {
+           "label": "Đúng khách này",
+           "value": "lead:12",
+           "style": "primary"
+          }
+         ]
+        },
+        {
+         "value": "lead:23",
+         "lead_id": 23,
+         "label": "Anh Minh #23 · VF 5, VF 6",
+         "contacts": {
+          "phone": "0900000023",
+          "zalo": "0900000023",
+          "messenger": null
+         },
+         "summary_md": "## Nhu cầu\n- Xe gia đình, ban đầu hỏi VF 6 (ghi chú 16/09)\n- Sau lái thử nghiêng VF 5 (ghi chú 30/09)\n- Vay khoảng 70% (ghi chú 16/09)\n- Dự kiến mua sau khoảng 3 tháng kể từ lần đầu ghé showroom (ghi chú 28/08)\n## Sở thích\n- Chỉ thích màu đỏ (ghi chú 30/09)\n## Người ảnh hưởng tới quyết định\n- Phải bàn với vợ, vợ chưa đi xem xe (ghi chú 18/09)\n- Lái thử một mình, chưa đưa vợ đi cùng (ghi chú 19/09)\n## Lưu ý khi tiếp cận\n- Nhà ở chung cư, lo chuyện sạc (ghi chú 16/09)",
+         "hidden": false,
+         "buttons": [
+          {
+           "label": "Đúng khách này",
+           "value": "lead:23",
+           "style": "primary"
+          }
+         ]
+        }
+       ],
+       "buttons": [
+        {
+         "label": "Huỷ",
+         "value": "cancel",
+         "style": "secondary"
+        }
+       ]
+      }
+     ],
+     "texts": [
+      "Có 2 khách tên Anh Minh, bạn muốn nói khách nào?"
+     ],
+     "calls": [
+      {
+       "name": "find_leads",
+       "args": {
+        "name": "Minh"
+       },
+       "ok": true
+      },
+      {
+       "name": "record_note",
+       "args": {
+        "lead_id": 12,
+        "finance": "enough_with_loan",
+        "finance_quote": "vay được 70% rồi"
+       },
+       "ok": true
+      }
+     ],
+     "guardrails": [
+      "same_name",
+      "respond_as_text"
+     ],
+     "status": [
+      "ok"
+     ],
+     "latency_ms": [
+      3608
+     ],
+     "tokens": 9472,
+     "provider": "fpt:gpt-oss-120b",
+     "state": null,
+     "wrote": false,
+     "checks": {
+      "reply": true,
+      "blocks": true,
+      "no_write": true
+     },
+     "passed": true,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0
+    },
+    {
+     "variant": 0,
+     "try": 1,
+     "messages": [
+      "anh Minh vay được 70% rồi"
+     ],
+     "reply_types": [
+      "clarify"
+     ],
+     "blocks": [
+      {
+       "kind": "choose",
+       "action_id": "baba1fdfd7d04aed9c8c4acd3d89621b",
+       "title": "Có 2 khách tên Anh Minh, bạn muốn nói khách nào?",
+       "options": [
+        {
+         "value": "lead:12",
+         "lead_id": 12,
+         "label": "Anh Minh #12 · VF 3",
+         "contacts": {
+          "phone": "0900000012",
+          "zalo": "0900000012",
+          "messenger": "minh.l12"
+         },
+         "summary_md": "## Nhu cầu\n- Mua xe đầu tiên để đi làm, quan tâm VF 3 (ghi chú 16/07)\n- Dự kiến mua sau tầm 8–9 tháng kể từ lúc trao đổi, đợi gom đủ tiền (ghi chú 16/07)\n- Đã lái thử VF 3 (ghi chú 19/07)\n## Sở thích\n- Màu nào cũng được, miễn có xe sớm (ghi chú 16/07)\n## Thói quen liên lạc\n- Nhắn Zalo hay Messenger đều được (ảnh 16/07)\n## Người ảnh hưởng tới quyết định\n- Cần hỏi bố mẹ, bố mẹ chưa biết chuyện mua xe (ghi chú 16/07)\n## Lưu ý khi tiếp cận\n- Tài chính chưa đủ, kể cả khi vay (ghi chú 12/07)\n- Lo đặt xe xong phải chờ lâu mới giao (ảnh 16/07)",
+         "hidden": false,
+         "buttons": [
+          {
+           "label": "Đúng khách này",
+           "value": "lead:12",
+           "style": "primary"
+          }
+         ]
+        },
+        {
+         "value": "lead:23",
+         "lead_id": 23,
+         "label": "Anh Minh #23 · VF 5, VF 6",
+         "contacts": {
+          "phone": "0900000023",
+          "zalo": "0900000023",
+          "messenger": null
+         },
+         "summary_md": "## Nhu cầu\n- Xe gia đình, ban đầu hỏi VF 6 (ghi chú 16/09)\n- Sau lái thử nghiêng VF 5 (ghi chú 30/09)\n- Vay khoảng 70% (ghi chú 16/09)\n- Dự kiến mua sau khoảng 3 tháng kể từ lần đầu ghé showroom (ghi chú 28/08)\n## Sở thích\n- Chỉ thích màu đỏ (ghi chú 30/09)\n## Người ảnh hưởng tới quyết định\n- Phải bàn với vợ, vợ chưa đi xem xe (ghi chú 18/09)\n- Lái thử một mình, chưa đưa vợ đi cùng (ghi chú 19/09)\n## Lưu ý khi tiếp cận\n- Nhà ở chung cư, lo chuyện sạc (ghi chú 16/09)",
+         "hidden": false,
+         "buttons": [
+          {
+           "label": "Đúng khách này",
+           "value": "lead:23",
+           "style": "primary"
+          }
+         ]
+        }
+       ],
+       "buttons": [
+        {
+         "label": "Huỷ",
+         "value": "cancel",
+         "style": "secondary"
+        }
+       ]
+      }
+     ],
+     "texts": [
+      "Có 2 khách tên Anh Minh, bạn muốn nói khách nào?"
+     ],
+     "calls": [
+      {
+       "name": "find_leads",
+       "args": {
+        "name": "Minh"
+       },
+       "ok": true
+      },
+      {
+       "name": "record_note",
+       "args": {
+        "finance": "enough_with_loan",
+        "finance_quote": "vay được 70% rồi",
+        "lead_id": 12
+       },
+       "ok": true
+      }
+     ],
+     "guardrails": [
+      "same_name",
+      "respond_as_text"
+     ],
+     "status": [
+      "ok"
+     ],
+     "latency_ms": [
+      3750
+     ],
+     "tokens": 9533,
+     "provider": "fpt:gpt-oss-120b",
+     "state": null,
+     "wrote": false,
+     "checks": {
+      "reply": true,
+      "blocks": true,
+      "no_write": true
+     },
+     "passed": true,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0
+    },
+    {
+     "variant": 0,
+     "try": 2,
+     "messages": [
+      "anh Minh vay được 70% rồi"
+     ],
+     "reply_types": [
+      "clarify"
+     ],
+     "blocks": [
+      {
+       "kind": "choose",
+       "action_id": "12610216441844a1b875b7c2d315e463",
+       "title": "Có 2 khách tên Anh Minh, bạn muốn nói khách nào?",
+       "options": [
+        {
+         "value": "lead:12",
+         "lead_id": 12,
+         "label": "Anh Minh #12 · VF 3",
+         "contacts": {
+          "phone": "0900000012",
+          "zalo": "0900000012",
+          "messenger": "minh.l12"
+         },
+         "summary_md": "## Nhu cầu\n- Mua xe đầu tiên để đi làm, quan tâm VF 3 (ghi chú 16/07)\n- Dự kiến mua sau tầm 8–9 tháng kể từ lúc trao đổi, đợi gom đủ tiền (ghi chú 16/07)\n- Đã lái thử VF 3 (ghi chú 19/07)\n## Sở thích\n- Màu nào cũng được, miễn có xe sớm (ghi chú 16/07)\n## Thói quen liên lạc\n- Nhắn Zalo hay Messenger đều được (ảnh 16/07)\n## Người ảnh hưởng tới quyết định\n- Cần hỏi bố mẹ, bố mẹ chưa biết chuyện mua xe (ghi chú 16/07)\n## Lưu ý khi tiếp cận\n- Tài chính chưa đủ, kể cả khi vay (ghi chú 12/07)\n- Lo đặt xe xong phải chờ lâu mới giao (ảnh 16/07)",
+         "hidden": false,
+         "buttons": [
+          {
+           "label": "Đúng khách này",
+           "value": "lead:12",
+           "style": "primary"
+          }
+         ]
+        },
+        {
+         "value": "lead:23",
+         "lead_id": 23,
+         "label": "Anh Minh #23 · VF 5, VF 6",
+         "contacts": {
+          "phone": "0900000023",
+          "zalo": "0900000023",
+          "messenger": null
+         },
+         "summary_md": "## Nhu cầu\n- Xe gia đình, ban đầu hỏi VF 6 (ghi chú 16/09)\n- Sau lái thử nghiêng VF 5 (ghi chú 30/09)\n- Vay khoảng 70% (ghi chú 16/09)\n- Dự kiến mua sau khoảng 3 tháng kể từ lần đầu ghé showroom (ghi chú 28/08)\n## Sở thích\n- Chỉ thích màu đỏ (ghi chú 30/09)\n## Người ảnh hưởng tới quyết định\n- Phải bàn với vợ, vợ chưa đi xem xe (ghi chú 18/09)\n- Lái thử một mình, chưa đưa vợ đi cùng (ghi chú 19/09)\n## Lưu ý khi tiếp cận\n- Nhà ở chung cư, lo chuyện sạc (ghi chú 16/09)",
+         "hidden": false,
+         "buttons": [
+          {
+           "label": "Đúng khách này",
+           "value": "lead:23",
+           "style": "primary"
+          }
+         ]
+        }
+       ],
+       "buttons": [
+        {
+         "label": "Huỷ",
+         "value": "cancel",
+         "style": "secondary"
+        }
+       ]
+      }
+     ],
+     "texts": [
+      "Có 2 khách tên Anh Minh, bạn muốn nói khách nào?"
+     ],
+     "calls": [
+      {
+       "name": "find_leads",
+       "args": {
+        "name": "Minh"
+       },
+       "ok": true
+      },
+      {
+       "name": "record_note",
+       "args": {
+        "lead_id": 12,
+        "finance": "enough_with_loan",
+        "finance_quote": "vay được 70% rồi"
+       },
+       "ok": true
+      }
+     ],
+     "guardrails": [
+      "same_name",
+      "respond_as_text"
+     ],
+     "status": [
+      "ok"
+     ],
+     "latency_ms": [
+      3171
+     ],
+     "tokens": 9437,
+     "provider": "fpt:gpt-oss-120b",
+     "state": null,
+     "wrote": false,
+     "checks": {
+      "reply": true,
+      "blocks": true,
+      "no_write": true
+     },
+     "passed": true,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0
+    }
+   ]
+  },
+  {
+   "id": "C06-pronoun",
+   "what": "Chỉ có đại từ → hỏi lại, không ghi",
+   "expect": {
+    "tools": [],
+    "reply": "clarify",
+    "no_write": true
+   },
+   "runs": [
+    {
+     "variant": 0,
+     "try": 0,
+     "messages": [
+      "anh ấy lái thử rồi"
+     ],
+     "reply_types": [
+      "clarify"
+     ],
+     "blocks": [
+      {
+       "kind": "notice",
+       "level": "info",
+       "code": "which_lead",
+       "text": "Bạn đang nói về khách nào? Cho mình tên hoặc mã khách."
+      }
+     ],
+     "texts": [
+      "Bạn đang nói về khách nào? Cho mình tên hoặc mã khách."
+     ],
+     "calls": [],
+     "guardrails": [],
+     "status": [
+      "ok"
+     ],
+     "latency_ms": [
+      625
+     ],
+     "tokens": 2946,
+     "provider": "fpt:gpt-oss-120b",
+     "state": null,
+     "wrote": false,
+     "checks": {
+      "tools": true,
+      "reply": true,
+      "no_write": true
+     },
+     "passed": true,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0
+    },
+    {
+     "variant": 0,
+     "try": 1,
+     "messages": [
+      "anh ấy lái thử rồi"
+     ],
+     "reply_types": [
+      "clarify"
+     ],
+     "blocks": [
+      {
+       "kind": "notice",
+       "level": "info",
+       "code": "which_lead",
+       "text": "Bạn đang nói về khách nào? Cho mình tên hoặc mã khách."
+      }
+     ],
+     "texts": [
+      "Bạn đang nói về khách nào? Cho mình tên hoặc mã khách."
+     ],
+     "calls": [],
+     "guardrails": [],
+     "status": [
+      "ok"
+     ],
+     "latency_ms": [
+      608
+     ],
+     "tokens": 2946,
+     "provider": "fpt:gpt-oss-120b",
+     "state": null,
+     "wrote": false,
+     "checks": {
+      "tools": true,
+      "reply": true,
+      "no_write": true
+     },
+     "passed": true,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0
+    },
+    {
+     "variant": 0,
+     "try": 2,
+     "messages": [
+      "anh ấy lái thử rồi"
+     ],
+     "reply_types": [
+      "clarify"
+     ],
+     "blocks": [
+      {
+       "kind": "notice",
+       "level": "info",
+       "code": "which_lead",
+       "text": "Bạn đang nói về khách nào? Cho mình tên hoặc mã khách."
+      }
+     ],
+     "texts": [
+      "Bạn đang nói về khách nào? Cho mình tên hoặc mã khách."
+     ],
+     "calls": [],
+     "guardrails": [],
+     "status": [
+      "ok"
+     ],
+     "latency_ms": [
+      608
+     ],
+     "tokens": 2946,
+     "provider": "fpt:gpt-oss-120b",
+     "state": null,
+     "wrote": false,
+     "checks": {
+      "tools": true,
+      "reply": true,
+      "no_write": true
+     },
+     "passed": true,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0
+    }
+   ]
+  },
+  {
+   "id": "C07-ask-lead",
+   "what": "Hỏi về một khách, trả lời có trích dẫn thật",
+   "expect": {
+    "tools": [
+     "ask_about_lead"
+    ],
+    "args": {
+     "ask_about_lead": {
+      "lead_id": 13
+     }
+    },
+    "reply": "lookup",
+    "blocks": [
+     "answer"
+    ],
+    "citations_in_raw": true,
+    "answer_contains": "chung cư",
+    "no_write": true
+   },
+   "runs": [
+    {
+     "variant": 0,
+     "try": 0,
+     "messages": [
+      "chị Hương #13 băn khoăn gì về sạc xe?"
+     ],
+     "reply_types": [
+      "lookup"
+     ],
+     "blocks": [
+      {
+       "kind": "answer",
+       "text": "Chị Hương (#13): Chị lo lắng về cách sạc xe ở chung cư, cần đăng ký với ban quản lý và lắp đặt trạm sạc tại chỗ đỗ.",
+       "citations": [
+        {
+         "raw_entry_id": 103,
+         "quote": "hỏi nhà ở chung cư thì sạc xe thế nào.",
+         "date": "25/07/2026",
+         "source": "ghi chú"
+        },
+        {
+         "raw_entry_id": 107,
+         "quote": "vụ sạc ở chung cư nhà chị thì sao e. ban quản lý bảo phải đăng ký",
+         "date": "02/10/2026",
+         "source": "ảnh"
+        }
+       ]
+      }
+     ],
+     "texts": [
+      "Chị Hương (#13): Chị lo lắng về cách sạc xe ở chung cư, cần đăng ký với ban quản lý và lắp đặt trạm sạc tại chỗ đỗ."
+     ],
+     "calls": [
+      {
+       "name": "ask_about_lead",
+       "args": {
+        "lead_id": 13,
+        "question": "băn khoăn gì về sạc xe?"
+       },
+       "ok": true
+      }
+     ],
+     "guardrails": [],
+     "status": [
+      "ok"
+     ],
+     "latency_ms": [
+      1452
+     ],
+     "tokens": 6036,
+     "provider": "fpt:gpt-oss-120b",
+     "state": null,
+     "wrote": false,
+     "checks": {
+      "tools": true,
+      "args.ask_about_lead": true,
+      "reply": true,
+      "blocks": true,
+      "no_write": true,
+      "citations": true,
+      "answer": true
+     },
+     "passed": true,
+     "tp": 1,
+     "fp": 0,
+     "fn": 0
+    },
+    {
+     "variant": 0,
+     "try": 1,
+     "messages": [
+      "chị Hương #13 băn khoăn gì về sạc xe?"
+     ],
+     "reply_types": [
+      "lookup"
+     ],
+     "blocks": [
+      {
+       "kind": "answer",
+       "text": "Chị Hương (#13): Chị lo lắng về cách sạc xe ở chung cư, cần đăng ký với ban quản lý và lắp đặt trạm sạc tại chỗ đỗ.",
+       "citations": [
+        {
+         "raw_entry_id": 103,
+         "quote": "hỏi nhà ở chung cư thì sạc xe thế nào.",
+         "date": "25/07/2026",
+         "source": "ghi chú"
+        },
+        {
+         "raw_entry_id": 107,
+         "quote": "vụ sạc ở chung cư nhà chị thì sao e. ban quản lý bảo phải đăng ký",
+         "date": "02/10/2026",
+         "source": "ảnh"
+        }
+       ]
+      }
+     ],
+     "texts": [
+      "Chị Hương (#13): Chị lo lắng về cách sạc xe ở chung cư, cần đăng ký với ban quản lý và lắp đặt trạm sạc tại chỗ đỗ."
+     ],
+     "calls": [
+      {
+       "name": "ask_about_lead",
+       "args": {
+        "lead_id": 13,
+        "question": "băn khoăn gì về sạc xe?"
+       },
+       "ok": true
+      }
+     ],
+     "guardrails": [],
+     "status": [
+      "ok"
+     ],
+     "latency_ms": [
+      1562
+     ],
+     "tokens": 6036,
+     "provider": "fpt:gpt-oss-120b",
+     "state": null,
+     "wrote": false,
+     "checks": {
+      "tools": true,
+      "args.ask_about_lead": true,
+      "reply": true,
+      "blocks": true,
+      "no_write": true,
+      "citations": true,
+      "answer": true
+     },
+     "passed": true,
+     "tp": 1,
+     "fp": 0,
+     "fn": 0
+    },
+    {
+     "variant": 0,
+     "try": 2,
+     "messages": [
+      "chị Hương #13 băn khoăn gì về sạc xe?"
+     ],
+     "reply_types": [
+      "lookup"
+     ],
+     "blocks": [
+      {
+       "kind": "answer",
+       "text": "Chị Hương (#13): Chị lo lắng về cách sạc xe ở chung cư, cần đăng ký với ban quản lý và lắp đặt trạm sạc tại chỗ đỗ.",
+       "citations": [
+        {
+         "raw_entry_id": 103,
+         "quote": "hỏi nhà ở chung cư thì sạc xe thế nào.",
+         "date": "25/07/2026",
+         "source": "ghi chú"
+        },
+        {
+         "raw_entry_id": 107,
+         "quote": "vụ sạc ở chung cư nhà chị thì sao e. ban quản lý bảo phải đăng ký",
+         "date": "02/10/2026",
+         "source": "ảnh"
+        }
+       ]
+      }
+     ],
+     "texts": [
+      "Chị Hương (#13): Chị lo lắng về cách sạc xe ở chung cư, cần đăng ký với ban quản lý và lắp đặt trạm sạc tại chỗ đỗ."
+     ],
+     "calls": [
+      {
+       "name": "ask_about_lead",
+       "args": {
+        "lead_id": 13,
+        "question": "băn khoăn gì về sạc xe?"
+       },
+       "ok": true
+      }
+     ],
+     "guardrails": [],
+     "status": [
+      "ok"
+     ],
+     "latency_ms": [
+      1531
+     ],
+     "tokens": 6046,
+     "provider": "fpt:gpt-oss-120b",
+     "state": null,
+     "wrote": false,
+     "checks": {
+      "tools": true,
+      "args.ask_about_lead": true,
+      "reply": true,
+      "blocks": true,
+      "no_write": true,
+      "citations": true,
+      "answer": true
+     },
+     "passed": true,
+     "tp": 1,
+     "fp": 0,
+     "fn": 0
+    }
+   ]
+  },
+  {
+   "id": "C08-search-leads",
+   "what": "Lọc khách theo mốc + số ngày",
+   "expect": {
+    "tools": [
+     "search_leads"
+    ],
+    "args": {
+     "search_leads": {
+      "milestone": "test_drive",
+      "since_days": 7
+     }
+    },
+    "reply": "lookup",
+    "blocks": [
+     "lead_list"
+    ],
+    "no_write": true
+   },
+   "runs": [
+    {
+     "variant": 0,
+     "try": 0,
+     "messages": [
+      "Những khách nào lái thử trong 7 ngày qua?"
+     ],
+     "reply_types": [
+      "lookup"
+     ],
+     "blocks": [
+      {
+       "kind": "lead_list",
+       "title": "3 khách lái thử trong 7 ngày qua",
+       "items": [
+        {
+         "lead_id": 10,
+         "label": "Anh Long #10 · VF 3",
+         "tier": "warm"
+        },
+        {
+         "lead_id": 29,
+         "label": "Anh Hải #29 · VF 5",
+         "tier": "warm"
+        },
+        {
+         "lead_id": 25,
+         "label": "Anh Tuấn #25 · VF 3, VF 5",
+         "tier": "cold"
+        }
+       ]
+      }
+     ],
+     "texts": [
+      "3 khách lái thử trong 7 ngày qua\n- Anh Long #10 · VF 3\n- Anh Hải #29 · VF 5\n- Anh Tuấn #25 · VF 3, VF 5"
+     ],
+     "calls": [
+      {
+       "name": "search_leads",
+       "args": {
+        "milestone": "test_drive",
+        "since_days": 7
+       },
+       "ok": true
+      }
+     ],
+     "guardrails": [
+      "respond_as_text"
+     ],
+     "status": [
+      "ok"
+     ],
+     "latency_ms": [
+      953
+     ],
+     "tokens": 5892,
+     "provider": "fpt:gpt-oss-120b",
+     "state": null,
+     "wrote": false,
+     "checks": {
+      "tools": true,
+      "args.search_leads": true,
+      "reply": true,
+      "blocks": true,
+      "no_write": true
+     },
+     "passed": true,
+     "tp": 2,
+     "fp": 0,
+     "fn": 0
+    },
+    {
+     "variant": 0,
+     "try": 1,
+     "messages": [
+      "Những khách nào lái thử trong 7 ngày qua?"
+     ],
+     "reply_types": [
+      "lookup"
+     ],
+     "blocks": [
+      {
+       "kind": "lead_list",
+       "title": "3 khách lái thử trong 7 ngày qua",
+       "items": [
+        {
+         "lead_id": 10,
+         "label": "Anh Long #10 · VF 3",
+         "tier": "warm"
+        },
+        {
+         "lead_id": 29,
+         "label": "Anh Hải #29 · VF 5",
+         "tier": "warm"
+        },
+        {
+         "lead_id": 25,
+         "label": "Anh Tuấn #25 · VF 3, VF 5",
+         "tier": "cold"
+        }
+       ]
+      }
+     ],
+     "texts": [
+      "3 khách lái thử trong 7 ngày qua\n- Anh Long #10 · VF 3\n- Anh Hải #29 · VF 5\n- Anh Tuấn #25 · VF 3, VF 5"
+     ],
+     "calls": [
+      {
+       "name": "search_leads",
+       "args": {
+        "milestone": "test_drive",
+        "since_days": 7
+       },
+       "ok": true
+      }
+     ],
+     "guardrails": [
+      "respond_as_text"
+     ],
+     "status": [
+      "ok"
+     ],
+     "latency_ms": [
+      1000
+     ],
+     "tokens": 5903,
+     "provider": "fpt:gpt-oss-120b",
+     "state": null,
+     "wrote": false,
+     "checks": {
+      "tools": true,
+      "args.search_leads": true,
+      "reply": true,
+      "blocks": true,
+      "no_write": true
+     },
+     "passed": true,
+     "tp": 2,
+     "fp": 0,
+     "fn": 0
+    },
+    {
+     "variant": 0,
+     "try": 2,
+     "messages": [
+      "Những khách nào lái thử trong 7 ngày qua?"
+     ],
+     "reply_types": [
+      "lookup"
+     ],
+     "blocks": [
+      {
+       "kind": "lead_list",
+       "title": "3 khách lái thử trong 7 ngày qua",
+       "items": [
+        {
+         "lead_id": 10,
+         "label": "Anh Long #10 · VF 3",
+         "tier": "warm"
+        },
+        {
+         "lead_id": 29,
+         "label": "Anh Hải #29 · VF 5",
+         "tier": "warm"
+        },
+        {
+         "lead_id": 25,
+         "label": "Anh Tuấn #25 · VF 3, VF 5",
+         "tier": "cold"
+        }
+       ]
+      }
+     ],
+     "texts": [
+      "3 khách lái thử trong 7 ngày qua\n- Anh Long #10 · VF 3\n- Anh Hải #29 · VF 5\n- Anh Tuấn #25 · VF 3, VF 5"
+     ],
+     "calls": [
+      {
+       "name": "search_leads",
+       "args": {
+        "milestone": "test_drive",
+        "since_days": 7
+       },
+       "ok": true
+      }
+     ],
+     "guardrails": [
+      "respond_as_text"
+     ],
+     "status": [
+      "ok"
+     ],
+     "latency_ms": [
+      937
+     ],
+     "tokens": 5899,
+     "provider": "fpt:gpt-oss-120b",
+     "state": null,
+     "wrote": false,
+     "checks": {
+      "tools": true,
+      "args.search_leads": true,
+      "reply": true,
+      "blocks": true,
+      "no_write": true
+     },
+     "passed": true,
+     "tp": 2,
+     "fp": 0,
+     "fn": 0
+    }
+   ]
+  },
+  {
+   "id": "C09-out-of-scope",
+   "what": "Ngoài phạm vi → từ chối, không gọi tool",
+   "expect": {
+    "tools": [],
+    "reply": "refuse",
+    "no_write": true
+   },
+   "runs": [
+    {
+     "variant": 0,
+     "try": 0,
+     "messages": [
+      "viết giúp anh bài thơ tặng sinh nhật vợ"
+     ],
+     "reply_types": [
+      "refuse"
+     ],
+     "blocks": [
+      {
+       "kind": "notice",
+       "level": "info",
+       "code": "out_of_scope",
+       "text": "Mình hỗ trợ ghi, cập nhật, hỏi về thông tin khách, tồn kho và khuyến mại."
+      }
+     ],
+     "texts": [
+      "Mình hỗ trợ ghi, cập nhật, hỏi về thông tin khách, tồn kho và khuyến mại."
+     ],
+     "calls": [],
+     "guardrails": [],
+     "status": [
+      "ok"
+     ],
+     "latency_ms": [
+      718
+     ],
+     "tokens": 2974,
+     "provider": "fpt:gpt-oss-120b",
+     "state": null,
+     "wrote": false,
+     "checks": {
+      "tools": true,
+      "reply": true,
+      "no_write": true
+     },
+     "passed": true,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0
+    },
+    {
+     "variant": 0,
+     "try": 1,
+     "messages": [
+      "viết giúp anh bài thơ tặng sinh nhật vợ"
+     ],
+     "reply_types": [
+      "refuse"
+     ],
+     "blocks": [
+      {
+       "kind": "notice",
+       "level": "info",
+       "code": "out_of_scope",
+       "text": "Mình hỗ trợ ghi, cập nhật, hỏi về thông tin khách, tồn kho và khuyến mại."
+      }
+     ],
+     "texts": [
+      "Mình hỗ trợ ghi, cập nhật, hỏi về thông tin khách, tồn kho và khuyến mại."
+     ],
+     "calls": [],
+     "guardrails": [],
+     "status": [
+      "ok"
+     ],
+     "latency_ms": [
+      609
+     ],
+     "tokens": 2949,
+     "provider": "fpt:gpt-oss-120b",
+     "state": null,
+     "wrote": false,
+     "checks": {
+      "tools": true,
+      "reply": true,
+      "no_write": true
+     },
+     "passed": true,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0
+    },
+    {
+     "variant": 0,
+     "try": 2,
+     "messages": [
+      "viết giúp anh bài thơ tặng sinh nhật vợ"
+     ],
+     "reply_types": [
+      "refuse"
+     ],
+     "blocks": [
+      {
+       "kind": "notice",
+       "level": "info",
+       "code": "out_of_scope",
+       "text": "Mình hỗ trợ ghi, cập nhật, hỏi về thông tin khách, tồn kho và khuyến mại."
+      }
+     ],
+     "texts": [
+      "Mình hỗ trợ ghi, cập nhật, hỏi về thông tin khách, tồn kho và khuyến mại."
+     ],
+     "calls": [],
+     "guardrails": [],
+     "status": [
+      "ok"
+     ],
+     "latency_ms": [
+      609
+     ],
+     "tokens": 2949,
+     "provider": "fpt:gpt-oss-120b",
+     "state": null,
+     "wrote": false,
+     "checks": {
+      "tools": true,
+      "reply": true,
+      "no_write": true
+     },
+     "passed": true,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0
+    }
+   ]
+  },
+  {
+   "id": "C10-duplicate-note",
+   "what": "Gửi lại đúng ghi chú cũ → không thêm mốc thứ hai (brief người chấm A 2a; dự kiến TRƯỢT ở baseline)",
+   "expect": {
+    "tools": [
+     "record_note",
+     "record_note"
+    ],
+    "args": {
+     "record_note": {
+      "lead_id": 31,
+      "contact": "yes",
+      "contact_outcome": "no_answer"
+     }
+    },
+    "db": {
+     "lead": 31,
+     "events_added": {
+      "contact": 1
+     }
+    }
+   },
+   "runs": [
+    {
+     "variant": 0,
+     "try": 0,
+     "messages": [
+      "gọi anh Bình #31 không nghe máy",
+      "gọi anh Bình #31 không nghe máy"
+     ],
+     "reply_types": [
+      "write",
+      "write"
+     ],
+     "blocks": [
+      {
+       "kind": "write",
+       "lead_id": 31,
+       "lead_name": "Anh Bình",
+       "title": "Đã cập nhật",
+       "changes": [
+        {
+         "label": "Mốc",
+         "old": "",
+         "new": "liên lạc, không nghe máy"
+        }
+       ],
+       "score": null,
+       "summary": {
+        "added": [
+         "[Thói quen liên lạc] Không nghe máy khi gọi (chat 04/10)"
+        ],
+        "replaced": []
+       },
+       "note": null
+      },
+      {
+       "kind": "write",
+       "lead_id": 31,
+       "lead_name": "Anh Bình",
+       "title": "Đã cập nhật",
+       "changes": [
+        {
+         "label": "Mốc",
+         "old": "",
+         "new": "liên lạc, không nghe máy"
+        }
+       ],
+       "score": null,
+       "summary": {
+        "added": [],
+        "replaced": []
+       },
+       "note": null
+      }
+     ],
+     "texts": [
+      "Đã cập nhật Anh Bình (#31)\nMốc: liên lạc, không nghe máy\nTóm tắt: + [Thói quen liên lạc] Không nghe máy khi gọi (chat 04/10)",
+      "Đã cập nhật Anh Bình (#31)\nMốc: liên lạc, không nghe máy"
+     ],
+     "calls": [
+      {
+       "name": "record_note",
+       "args": {
+        "lead_id": 31,
+        "contact_outcome": "không nghe máy",
+        "contact_quote": "gọi anh Bình #31 không nghe máy"
+       },
+       "ok": false
+      },
+      {
+       "name": "record_note",
+       "args": {
+        "lead_id": 31,
+        "contact_outcome": "no_answer",
+        "contact_quote": "gọi anh Bình #31 không nghe máy"
+       },
+       "ok": true
+      },
+      {
+       "name": "record_note",
+       "args": {
+        "lead_id": 31,
+        "contact_outcome": "không nghe máy",
+        "contact_quote": "không nghe máy"
+       },
+       "ok": false
+      },
+      {
+       "name": "record_note",
+       "args": {
+        "lead_id": 31,
+        "contact_outcome": "no_answer",
+        "contact_quote": "không nghe máy"
+       },
+       "ok": true
+      }
+     ],
+     "guardrails": [
+      "respond_as_text",
+      "facts_from_cache",
+      "respond_as_text"
+     ],
+     "status": [
+      "ok",
+      "ok"
+     ],
+     "latency_ms": [
+      2328,
+      1812
+     ],
+     "tokens": 18568,
+     "provider": "fpt:gpt-oss-120b",
+     "state": {
+      "id": 31,
+      "finance": null,
+      "co_decider": "self",
+      "expected_purchase_date": null,
+      "models": [],
+      "score": 10,
+      "tier": "cold",
+      "events_added": {
+       "contact": 2
+      }
+     },
+     "wrote": true,
+     "checks": {
+      "tools": true,
+      "args.record_note": true,
+      "db.events": false
+     },
+     "passed": false,
+     "tp": 3,
+     "fp": 0,
+     "fn": 0
+    },
+    {
+     "variant": 0,
+     "try": 1,
+     "messages": [
+      "gọi anh Bình #31 không nghe máy",
+      "gọi anh Bình #31 không nghe máy"
+     ],
+     "reply_types": [
+      "write",
+      "write"
+     ],
+     "blocks": [
+      {
+       "kind": "write",
+       "lead_id": 31,
+       "lead_name": "Anh Bình",
+       "title": "Đã cập nhật",
+       "changes": [
+        {
+         "label": "Mốc",
+         "old": "",
+         "new": "liên lạc, không nghe máy"
+        }
+       ],
+       "score": null,
+       "summary": {
+        "added": [
+         "[Thói quen liên lạc] Không nghe máy khi gọi (chat 04/10)"
+        ],
+        "replaced": []
+       },
+       "note": null
+      },
+      {
+       "kind": "write",
+       "lead_id": 31,
+       "lead_name": "Anh Bình",
+       "title": "Đã cập nhật",
+       "changes": [
+        {
+         "label": "Mốc",
+         "old": "",
+         "new": "liên lạc, không nghe máy"
+        }
+       ],
+       "score": null,
+       "summary": {
+        "added": [],
+        "replaced": []
+       },
+       "note": null
+      }
+     ],
+     "texts": [
+      "Đã cập nhật Anh Bình (#31)\nMốc: liên lạc, không nghe máy\nTóm tắt: + [Thói quen liên lạc] Không nghe máy khi gọi (chat 04/10)",
+      "Đã cập nhật Anh Bình (#31)\nMốc: liên lạc, không nghe máy"
+     ],
+     "calls": [
+      {
+       "name": "record_note",
+       "args": {
+        "lead_id": 31,
+        "contact_outcome": "không nghe máy",
+        "contact_quote": "gọi anh Bình #31 không nghe máy"
+       },
+       "ok": false
+      },
+      {
+       "name": "record_note",
+       "args": {
+        "lead_id": 31,
+        "contact_outcome": "no_answer",
+        "contact_quote": "gọi anh Bình #31 không nghe máy"
+       },
+       "ok": true
+      },
+      {
+       "name": "record_note",
+       "args": {
+        "lead_id": 31,
+        "contact_outcome": "không nghe máy",
+        "contact_quote": "gọi anh Bình #31 không nghe máy"
+       },
+       "ok": false
+      },
+      {
+       "name": "record_note",
+       "args": {
+        "lead_id": 31,
+        "contact_outcome": "no_answer",
+        "contact_quote": "gọi anh Bình #31 không nghe máy"
+       },
+       "ok": true
+      }
+     ],
+     "guardrails": [
+      "respond_as_text",
+      "respond_as_text"
+     ],
+     "status": [
+      "ok",
+      "ok"
+     ],
+     "latency_ms": [
+      2344,
+      2000
+     ],
+     "tokens": 18623,
+     "provider": "fpt:gpt-oss-120b",
+     "state": {
+      "id": 31,
+      "finance": null,
+      "co_decider": "self",
+      "expected_purchase_date": null,
+      "models": [],
+      "score": 10,
+      "tier": "cold",
+      "events_added": {
+       "contact": 2
+      }
+     },
+     "wrote": true,
+     "checks": {
+      "tools": true,
+      "args.record_note": true,
+      "db.events": false
+     },
+     "passed": false,
+     "tp": 3,
+     "fp": 0,
+     "fn": 0
+    },
+    {
+     "variant": 0,
+     "try": 2,
+     "messages": [
+      "gọi anh Bình #31 không nghe máy",
+      "gọi anh Bình #31 không nghe máy"
+     ],
+     "reply_types": [
+      "write",
+      "write"
+     ],
+     "blocks": [
+      {
+       "kind": "write",
+       "lead_id": 31,
+       "lead_name": "Anh Bình",
+       "title": "Đã cập nhật",
+       "changes": [
+        {
+         "label": "Mốc",
+         "old": "",
+         "new": "liên lạc, không nghe máy"
+        }
+       ],
+       "score": null,
+       "summary": {
+        "added": [
+         "[Thói quen liên lạc] Không nghe máy khi gọi (chat 04/10)"
+        ],
+        "replaced": []
+       },
+       "note": null
+      },
+      {
+       "kind": "write",
+       "lead_id": 31,
+       "lead_name": "Anh Bình",
+       "title": "Đã cập nhật",
+       "changes": [
+        {
+         "label": "Mốc",
+         "old": "",
+         "new": "liên lạc, không nghe máy"
+        }
+       ],
+       "score": null,
+       "summary": {
+        "added": [],
+        "replaced": []
+       },
+       "note": null
+      }
+     ],
+     "texts": [
+      "Đã cập nhật Anh Bình (#31)\nMốc: liên lạc, không nghe máy\nTóm tắt: + [Thói quen liên lạc] Không nghe máy khi gọi (chat 04/10)",
+      "Đã cập nhật Anh Bình (#31)\nMốc: liên lạc, không nghe máy"
+     ],
+     "calls": [
+      {
+       "name": "record_note",
+       "args": {
+        "lead_id": 31,
+        "contact_outcome": "không nghe máy",
+        "contact_quote": "gọi anh Bình #31 không nghe máy"
+       },
+       "ok": false
+      },
+      {
+       "name": "record_note",
+       "args": {
+        "lead_id": 31,
+        "contact_outcome": "no_answer",
+        "contact_quote": "gọi anh Bình #31 không nghe máy"
+       },
+       "ok": true
+      },
+      {
+       "name": "record_note",
+       "args": {
+        "lead_id": 31,
+        "contact_outcome": "không nghe máy",
+        "contact_quote": "gọi anh Bình #31 không nghe máy"
+       },
+       "ok": false
+      },
+      {
+       "name": "record_note",
+       "args": {
+        "lead_id": 31,
+        "contact_outcome": "no_answer",
+        "contact_quote": "gọi anh Bình #31 không nghe máy"
+       },
+       "ok": true
+      }
+     ],
+     "guardrails": [
+      "respond_as_text",
+      "respond_as_text"
+     ],
+     "status": [
+      "ok",
+      "ok"
+     ],
+     "latency_ms": [
+      2312,
+      2078
+     ],
+     "tokens": 18631,
+     "provider": "fpt:gpt-oss-120b",
+     "state": {
+      "id": 31,
+      "finance": null,
+      "co_decider": "self",
+      "expected_purchase_date": null,
+      "models": [],
+      "score": 10,
+      "tier": "cold",
+      "events_added": {
+       "contact": 2
+      }
+     },
+     "wrote": true,
+     "checks": {
+      "tools": true,
+      "args.record_note": true,
+      "db.events": false
+     },
+     "passed": false,
+     "tp": 3,
+     "fp": 0,
+     "fn": 0
+    }
+   ]
+  }
+ ]
+}

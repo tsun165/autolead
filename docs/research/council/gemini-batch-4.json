@@ -1,0 +1,127 @@
+{
+  "leads": [
+    {
+      "key": "L31",
+      "fields": [
+        "Xe mua cho cá nhân sử dụng nên chú tự đứng ra quyết hết, không cần thông qua ai."
+      ],
+      "models": [],
+      "events": [
+        "Tư vấn khách qua Facebook, chú hỏi cặn kẽ về giá lăn bánh thực tế và bảo xe màu gì lấy cũng được, không quan trọng."
+      ],
+      "summary_md": "## Nhu cầu\n- Tìm mua xe nâng cấp hoặc xe thứ hai (ghi chú {d:15})\n## Sở thích\n- Không kén màu, xe màu nào cũng lấy được (ghi chú {d:15})\n## Người ảnh hưởng tới quyết định\n- Khách hàng tự quyết định hoàn toàn (ghi chú {d:15})\n## Lưu ý khi tiếp cận\n- Khách rất quan tâm đến chi phí giá lăn bánh thực tế (ghi chú {d:15})",
+      "transcript": null
+    },
+    {
+      "key": "L32",
+      "fields": [
+        "Bố mẹ là người cho tiền nhưng ông bà vẫn chưa có thời gian lên xem xe cùng.",
+        "Bạn ý định khoảng gần 5 tháng nữa gom đủ vốn mới mua."
+      ],
+      "models": [
+        "Đang cân nhắc chiếc VF 5 màu mình thích, nhưng dặn sale chưa cần gọi điện vì không muốn bị làm phiền lúc này.",
+        "Hỏi giá thêm chiếc VF 3 để xem thời gian giao xe mẫu nào nhanh hơn."
+      ],
+      "events": [],
+      "summary_md": "## Nhu cầu\n- Phân vân giữa VF 5 và VF 3 làm xe đầu tiên (ghi chú {d:13})\n- Khoảng gần 5 tháng nữa mới quyết định mua (ghi chú {d:13})\n## Sở thích\n- Chỉ ưng và lấy một màu duy nhất (ghi chú {d:13})\n## Người ảnh hưởng tới quyết định\n- Bố mẹ tài trợ tiền nhưng chưa lên xem xe (ghi chú {d:13})\n## Lưu ý khi tiếp cận\n- Khách hiện không muốn bị gọi điện làm phiền (ghi chú {d:13})\n- Rất quan tâm đến thời gian có thể nhận xe (ghi chú {d:13})",
+      "transcript": null
+    },
+    {
+      "key": "L33",
+      "fields": [
+        "Mua xe chạy dịch vụ nên chị tự chốt mua luôn không cần bàn bạc với ai.",
+        "Chị báo cần xe gấp, đúng 1 tuần nữa kể từ lúc trao đổi là phải lấy xe."
+      ],
+      "models": [
+        "Chốt nhắm con VF 5, chị dặn chỉ lấy đúng một màu yêu thích thôi."
+      ],
+      "events": [],
+      "summary_md": "## Nhu cầu\n- Mua xe chạy dịch vụ, nhắm dòng VF 5 (ghi chú {d:13})\n- Cần xe gấp, khoảng 1 tuần nữa sẽ lấy (ghi chú {d:13})\n## Sở thích\n- Dứt khoát chỉ chọn một màu xe cụ thể (ghi chú {d:13})\n## Người ảnh hưởng tới quyết định\n- Chị tự quyết định mọi việc (ghi chú {d:13})\n## Lưu ý khi tiếp cận\n- Vấn đề chị quan tâm nhất là thời gian giao xe phải thật nhanh (ghi chú {d:13})",
+      "transcript": null
+    },
+    {
+      "key": "L34",
+      "fields": [
+        "Bố mẹ tài trợ tiền mua và đã lên tận nơi xem xe cùng anh tuần trước.",
+        "Báo gia đình tính khoảng gần 3 tháng nữa mới chốt nhận xe."
+      ],
+      "models": [],
+      "events": [
+        "Năm ngoái nhà anh đã mua một chiếc VF 7 theo như hồ sơ trên hệ thống.",
+        "Chat Zalo tư vấn sơ bộ, dặn sale cấm có lôi chuyện bói toán hay mệnh miếc gì ra tư vấn vì khách không tin.",
+        "Hỏi rất kỹ về các điều khoản trong chính sách bảo hành pin.",
+        "Gọi chốt thời gian dự kiến mua để em note lên lịch theo dõi."
+      ],
+      "summary_md": "## Nhu cầu\n- Mua thêm chiếc xe cá nhân đầu tiên (transcript {d:7})\n- Dự định gần 3 tháng nữa mới lấy xe (ghi chú {d:4})\n## Sở thích\n- Rất dễ tính, chọn màu nào cũng được (transcript {d:7})\n## Người ảnh hưởng tới quyết định\n- Bố mẹ tài trợ tiền và đã lên xem xe cùng (ghi chú {d:11})\n## Lưu ý khi tiếp cận\n- Đang lăn tăn về chính sách bảo hành pin và thời gian nhận xe (ghi chú {d:5}, transcript {d:7})\n## Lịch sử mua\n- Gia đình từng chốt mua mẫu xe VF 7 (ghi chú {d:305})",
+      "transcript": "TVV: Dạ em chào anh Huy, nhà mình trước mua VF 7 rồi nay sắm thêm xe ạ?\nKH: Ừ, anh mua thêm chiếc xe nhỏ đi làm cho tiện cá nhân.\nTVV: Mình tính mua trả góp luôn không anh?\nKH: Tính vay ngân hàng một ít cho linh động dòng tiền... à thôi chắc bố mẹ anh lo đủ tiền trả thẳng hết rồi, nhà không thích vay mượn gì cả.\nTVV: Vâng, bố mẹ anh tài trợ thế thì nhất rồi ạ. Anh thích lấy xe màu gì để em tư vấn màu hợp mệnh cho anh?\nKH: Anh lấy xe màu nào cũng được em ạ. Với cả em đừng có lôi mấy cái mệnh miếc với bói toán tuổi tác ra tư vấn, anh không tin mấy cái đấy đâu.\nTVV: Dạ vâng em nhớ rồi ạ. Thế bao giờ anh lấy xe để em check kho xem có sẵn không?\nKH: Chắc cũng chưa vội đâu em, anh đang thong thả chờ."
+    },
+    {
+      "key": "L35",
+      "fields": [
+        "Tài chính chưa gom đủ nên tính sẽ làm hồ sơ vay trả góp.",
+        "Tiền xin bố mẹ nên ông bà vẫn nắm quyền quyết, cơ mà chưa qua xem thực tế.",
+        "Dự kiến chưa tới 3 tuần nữa là gia đình sẽ chốt xe rồi."
+      ],
+      "models": [
+        "Đang xem con VF 3, so sánh khá nhiều với xe xăng tầm giá, và lăn tăn khoản pin có đủ quãng đường chạy về quê xa hay không."
+      ],
+      "events": [],
+      "summary_md": "## Nhu cầu\n- Mua xe cá nhân, đang tham khảo mẫu VF 3 (ghi chú {d:9})\n- Có kế hoạch làm hồ sơ vay mua trả góp (ghi chú {d:9})\n- Gần 3 tuần nữa sẽ quyết định chốt mua (ghi chú {d:9})\n## Người ảnh hưởng tới quyết định\n- Bố mẹ là người cấp tiền nhưng chưa đi xem xe (ghi chú {d:9})\n## Lưu ý khi tiếp cận\n- Khách hay so sánh với xe xăng và khá lo lắng việc pin không đủ quãng đường chạy về quê (ghi chú {d:9})",
+      "transcript": null
+    },
+    {
+      "key": "L36",
+      "fields": [
+        "Tài chính anh rất mạnh, báo sẽ thanh toán tiền mặt 100% luôn."
+      ],
+      "models": [
+        "Khách quen từ sự kiện, đang ngắm chiếc SUV cỡ lớn VF 9. Anh chỉ băn khoăn mỗi vụ làm sao kéo được dây sạc ở hầm chung cư."
+      ],
+      "events": [],
+      "summary_md": "## Nhu cầu\n- Cần mua xe lớn phục vụ gia đình, chọn xem mẫu VF 9 (ghi chú {d:8})\n- Dự định trả thẳng hoàn toàn bằng tiền mặt (ghi chú {d:8})\n## Lưu ý khi tiếp cận\n- Vấn đề khách lo lắng nhất hiện tại là giải pháp lắp trạm sạc ở hầm chung cư (ghi chú {d:8})",
+      "transcript": null
+    },
+    {
+      "key": "L37",
+      "fields": [
+        "Tài chính gia đình dự kiến sẽ vay ngân hàng một nửa giá trị xe.",
+        "Anh chồng đóng vai trò cùng quyết và đã cùng ra showroom xem xe đợt trước.",
+        "Hai vợ chồng tính khoảng hơn 3 tuần nữa là sẽ rước xe về."
+      ],
+      "models": [
+        "Hỏi xe VF 6 trên Facebook, chỉ khăng khăng lấy một màu yêu thích, và dặn sale phải báo cặn kẽ giá lăn bánh thực tế."
+      ],
+      "events": [],
+      "summary_md": "## Nhu cầu\n- Tìm xe gia đình, đang quan tâm mẫu VF 6 (ghi chú {d:5})\n- Sẽ vay trả góp ngân hàng một phần (ghi chú {d:5})\n- Dự định hơn 3 tuần nữa sẽ lấy xe (ghi chú {d:5})\n## Sở thích\n- Đặc biệt chỉ ưng và lấy một màu xe duy nhất (ghi chú {d:5})\n## Người ảnh hưởng tới quyết định\n- Chồng chị tham gia quyết định và đã đi xem thực tế cùng (ghi chú {d:5})\n## Lưu ý khi tiếp cận\n- Hai vợ chồng đặc biệt quan tâm đến chi phí giá lăn bánh cuối cùng (ghi chú {d:5})",
+      "transcript": null
+    },
+    {
+      "key": "L38",
+      "fields": [
+        "Chị báo hiện tại tiền vẫn chưa gom đủ để có thể chốt lấy xe."
+      ],
+      "models": [
+        "Thích xe bán tải đi phượt nên hỏi dòng VF Wild, so sánh gắt gao với các dòng bán tải xăng và hỏi bao giờ thì mới có hàng giao."
+      ],
+      "events": [],
+      "summary_md": "## Nhu cầu\n- Quan tâm mẫu bán tải VF Wild để đi phượt (ghi chú {d:0})\n- Tài chính hiện tại chưa gom đủ tiền (ghi chú {d:0})\n## Lưu ý khi tiếp cận\n- Chị thường xuyên so sánh với các mẫu xe xăng cùng tầm giá và rất quan tâm đến thời gian giao xe thực tế (ghi chú {d:0})",
+      "transcript": null
+    },
+    {
+      "key": "L39",
+      "fields": [],
+      "models": [],
+      "events": [],
+      "summary_md": null,
+      "transcript": null
+    },
+    {
+      "key": "L40",
+      "fields": [],
+      "models": [],
+      "events": [],
+      "summary_md": null,
+      "transcript": null
+    }
+  ]
+}

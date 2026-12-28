@@ -1,0 +1,47 @@
+version: "3.8"
+
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    environment:
+      # Inside Docker the database host is the "db" service, not localhost.
+      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-p102}:${POSTGRES_PASSWORD:-p102dev}@db:5432/${POSTGRES_DB:-p102}
+    depends_on:
+      db:
+        condition: service_healthy
+    volumes:
+      - ./data:/app/data
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+  db:
+    # Official Docker Hub image via Google mirror (Docker Hub is unreachable from some VN networks).
+    image: mirror.gcr.io/library/postgres:16-alpine
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-p102}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-p102dev}
+      POSTGRES_DB: ${POSTGRES_DB:-p102}
+    ports:
+      # Host 5433: a native Windows Postgres may already hold 5432.
+      - "5433:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER:-p102} -d $${POSTGRES_DB:-p102}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  pgdata:

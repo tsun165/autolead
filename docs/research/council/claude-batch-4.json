@@ -1,0 +1,127 @@
+{
+  "leads": [
+    {
+      "key": "L31",
+      "fields": [
+        "Anh tự quyết, mua thêm xe cho anh đi lại, không cần hỏi ai."
+      ],
+      "models": [],
+      "events": [
+        "Anh nhắn Facebook rồi nghe máy, muốn đổi xe nhưng chưa chọn mẫu; hỏi giá lăn bánh ở Bắc Ninh, màu nào cũng được."
+      ],
+      "summary_md": "## Nhu cầu\n- Đổi xe, chưa chọn mẫu (ghi chú {d:15})\n\n## Sở thích\n- Màu nào cũng được (ghi chú {d:15})\n\n## Người ảnh hưởng tới quyết định\n- Tự quyết (ghi chú {d:15})\n\n## Lưu ý khi tiếp cận\n- Quan tâm giá lăn bánh tại Bắc Ninh (ghi chú {d:15})",
+      "transcript": null
+    },
+    {
+      "key": "L32",
+      "fields": [
+        "Anh nhắn Facebook, bảo phải hỏi bố mẹ, bố mẹ chưa xem xe hay hỏi gì.",
+        "Anh nói khoảng 5 tháng nữa mới mua, dặn đừng gọi, khi nào cần anh sẽ tự nhắn."
+      ],
+      "models": [
+        "Anh hỏi VF 5, thích màu xanh dương, hỏi đặt bao lâu thì có xe.",
+        "Anh cũng xem VF 3 để so giá."
+      ],
+      "events": [],
+      "summary_md": "## Nhu cầu\n- Mua xe đầu tiên, đang so VF 5 và VF 3 (ghi chú {d:13})\n- Dự kiến mua sau khoảng 5 tháng kể từ lúc trao đổi (ghi chú {d:13})\n\n## Sở thích\n- Thích màu xanh dương (ghi chú {d:13})\n\n## Thói quen liên lạc\n- Không muốn bị gọi, khi cần sẽ tự nhắn (ghi chú {d:13})\n\n## Người ảnh hưởng tới quyết định\n- Phải hỏi bố mẹ, bố mẹ chưa xem xe (ghi chú {d:13})\n\n## Lưu ý khi tiếp cận\n- Quan tâm thời gian giao xe (ghi chú {d:13})",
+      "transcript": null
+    },
+    {
+      "key": "L33",
+      "fields": [
+        "Chị tự quyết, xe chị mua để chạy dịch vụ.",
+        "Chị cần có xe trong khoảng 3 tuần nữa để kịp chạy."
+      ],
+      "models": [
+        "Chị nhắn TikTok hỏi VF 5 để chạy dịch vụ, chỉ lấy màu trắng; hỏi đặt bao lâu thì giao."
+      ],
+      "events": [],
+      "summary_md": "## Nhu cầu\n- Mua VF 5 để chạy dịch vụ (ghi chú {d:13})\n- Cần có xe trong khoảng 3 tuần kể từ lúc trao đổi (ghi chú {d:13})\n\n## Sở thích\n- Chỉ lấy màu trắng (ghi chú {d:13})\n\n## Người ảnh hưởng tới quyết định\n- Tự quyết (ghi chú {d:13})\n\n## Lưu ý khi tiếp cận\n- Quan tâm thời gian giao xe (ghi chú {d:13})",
+      "transcript": null
+    },
+    {
+      "key": "L34",
+      "fields": [
+        "Bố anh đã gọi hỏi trước mấy mẫu xe nhỏ cho anh, bố mẹ cùng quyết.",
+        "Anh nói khoảng 3 tháng nữa mới lấy xe."
+      ],
+      "models": [],
+      "events": [
+        "Nhà anh mua VF 7 bên mình, xe gia đình.",
+        "Anh nhắn Zalo hỏi mua thêm xe nhỏ để đi làm, hỏi bảo hành pin và thời gian giao xe; màu nào cũng được.",
+        "Anh nghe máy, đang xem thông tin mấy mẫu xe nhỏ đã gửi.",
+        "Anh nghe máy, chưa chọn mẫu, hẹn bàn thêm với bố."
+      ],
+      "summary_md": "## Nhu cầu\n- Mua thêm xe nhỏ gọn để đi làm, chưa chọn mẫu (ghi chú {d:7})\n- Dự kiến lấy xe sau khoảng 3 tháng kể từ lúc trao đổi (ghi chú {d:4})\n\n## Sở thích\n- Màu nào cũng được (ghi chú {d:7})\n\n## Người ảnh hưởng tới quyết định\n- Bố mẹ cùng quyết, bố đã gọi hỏi mấy mẫu xe nhỏ (ghi chú {d:11})\n- Hẹn bàn thêm với bố trước khi chọn mẫu (ghi chú {d:4})\n\n## Lưu ý khi tiếp cận\n- Quan tâm bảo hành pin, lo phải thay pin sau vài năm (transcript {d:7})\n- Quan tâm thời gian giao xe (ghi chú {d:7})\n\n## Lịch sử mua\n- Gia đình đã mua VF 7 tại đại lý (ghi chú {d:305})",
+      "transcript": "KH: e ơi a Huy đây, nhà a mua VF 7 bên e năm ngoái đấy\nTVV: Dạ em chào anh Huy, em nhớ ạ. Xe nhà mình chạy ổn không anh\nKH: ổn e. giờ a tính mua thêm xe nhỏ cho a đi làm\nTVV: Dạ vâng, anh cần xe nhỏ gọn đi phố hay cần rộng chút ạ\nKH: nhỏ gọn thôi. pin bảo hành bao lâu e, đi 5 năm có phải thay ko\nTVV: Dạ pin bảo hành dài hạn, trong thời hạn mà dung lượng giảm dưới ngưỡng thì được thay ạ, em gửi anh chính sách chi tiết\nKH: ok. đặt thì bao lâu có xe e\nTVV: Dạ tuỳ mẫu và màu, thường 2-3 tuần anh ạ\nKH: màu thì a ko kén. bố a bảo a tuổi Thìn mệnh Kim nên lấy màu trắng cho hợp, a thì màu gì cũng dc\nTVV: Dạ vâng ạ\nKH: xe này a tự mua thôi, nhưng bố a cứ đòi xem cùng, bố a gọi e hỏi rồi đấy\nTVV: Dạ đúng ạ, chú có gọi em hỏi mấy mẫu xe nhỏ ạ\nKH: ừ. chắc cuối năm a mới lấy, e gửi a mấy mẫu xe nhỏ để a xem trước\nTVV: Dạ em gửi ngay ạ"
+    },
+    {
+      "key": "L35",
+      "fields": [
+        "Chị định vay khoảng 70%, trả trước phần còn lại.",
+        "Chị phải hỏi ý bố mẹ, bố mẹ ở quê chưa xem xe.",
+        "Chị nói khoảng 1 tháng nữa sẽ mua."
+      ],
+      "models": [
+        "Chị nhắn Facebook hỏi VF 3, so với xe xăng cùng tầm giá; quê cách khoảng 120km, hỏi VF 3 đi về có đủ pin không."
+      ],
+      "events": [],
+      "summary_md": "## Nhu cầu\n- Mua xe đầu tiên, quan tâm VF 3 (ghi chú {d:9})\n- Vay khoảng 70% (ghi chú {d:9})\n- Dự kiến mua sau khoảng 1 tháng kể từ lúc trao đổi (ghi chú {d:9})\n\n## Người ảnh hưởng tới quyết định\n- Phải hỏi ý bố mẹ, bố mẹ ở quê chưa xem xe (ghi chú {d:9})\n\n## Lưu ý khi tiếp cận\n- Đang so VF 3 với xe xăng cùng tầm giá (ghi chú {d:9})\n- Quê cách khoảng 120 km, lo pin không đủ đi về (ghi chú {d:9})",
+      "transcript": null
+    },
+    {
+      "key": "L36",
+      "fields": [
+        "Anh trả tiền mặt, không vay."
+      ],
+      "models": [
+        "Anh xem VF 9 ở sự kiện trưng bày, để lại số; nhà ở chung cư nên hỏi chuyện sạc."
+      ],
+      "events": [],
+      "summary_md": "## Nhu cầu\n- Quan tâm VF 9, gặp ở sự kiện trưng bày (ghi chú {d:8})\n- Trả tiền mặt, không vay (ghi chú {d:8})\n\n## Lưu ý khi tiếp cận\n- Nhà ở chung cư, lo chuyện sạc (ghi chú {d:8})",
+      "transcript": null
+    },
+    {
+      "key": "L37",
+      "fields": [
+        "Anh chị định vay khoảng 60%, phần còn lại có sẵn.",
+        "Chồng chị cùng gọi hỏi giá lăn bánh, hai vợ chồng cùng quyết.",
+        "Chị nói gần 1 tháng nữa sẽ lấy xe."
+      ],
+      "models": [
+        "Chị nhắn Facebook hỏi VF 6, thích màu đỏ; hỏi giá lăn bánh tại Hà Nội."
+      ],
+      "events": [],
+      "summary_md": "## Nhu cầu\n- Xe gia đình, quan tâm VF 6 (ghi chú {d:5})\n- Vay khoảng 60% (ghi chú {d:5})\n- Dự kiến lấy xe sau gần 1 tháng kể từ lúc trao đổi (ghi chú {d:5})\n\n## Sở thích\n- Thích màu đỏ (ghi chú {d:5})\n\n## Người ảnh hưởng tới quyết định\n- Chồng cùng quyết, đã gọi hỏi giá lăn bánh (ghi chú {d:5})\n\n## Lưu ý khi tiếp cận\n- Quan tâm giá lăn bánh tại Hà Nội (ghi chú {d:5})",
+      "transcript": null
+    },
+    {
+      "key": "L38",
+      "fields": [
+        "Chị chưa đủ tiền, kể cả vay thì phần trả trước vẫn thiếu."
+      ],
+      "models": [
+        "Chị nhắn TikTok hỏi VF Wild để chở hàng công trình, so với bán tải xăng cùng tầm giá; hỏi đặt bao lâu thì có xe."
+      ],
+      "events": [],
+      "summary_md": "## Nhu cầu\n- Bán tải VF Wild để chở hàng công trình (ghi chú {d:0})\n\n## Lưu ý khi tiếp cận\n- Tài chính chưa đủ, kể cả khi vay (ghi chú {d:0})\n- Đang so với bán tải xăng cùng tầm giá (ghi chú {d:0})\n- Quan tâm thời gian giao xe (ghi chú {d:0})",
+      "transcript": null
+    },
+    {
+      "key": "L39",
+      "fields": [],
+      "models": [],
+      "events": [],
+      "summary_md": null,
+      "transcript": null
+    },
+    {
+      "key": "L40",
+      "fields": [],
+      "models": [],
+      "events": [],
+      "summary_md": null,
+      "transcript": null
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+# Bộ xếp hạng TEST T-XH-01 — BẢN NHÁP soạn 07/10, người chấm A phụ trách duyệt. Tầng 3: barem có xếp thứ tự khách
+# giống người xếp không. Chấm bằng tools/xep_hang.py, không qua agent, không gọi LLM.
+#
+# Bộ này kiểm 3 giả thuyết ở finalize.md mục "Giả thuyết để bộ xếp hạng kiểm", mỗi giả thuyết một cặp khách giống nhau,
+# chỉ khác yếu tố đó (khoá kiem):
+#   - A–B: độ mới của sự kiện (lái thử hôm qua so với ba tuần trước).
+#   - C–D: lý do huỷ cọc (gỡ được so với khó gỡ).
+#   - E–F: cách khách hỏi han (hỏi kỹ thủ tục, ngày giao, tiền góp so với chỉ hỏi giá).
+#   - G: khách nguội để làm mốc cuối.
+#
+# Xếp chéo để giữ chấm mù: người duyệt bộ này đã biết giả thuyết, nên mỗi người xếp bộ của NGƯỜI KIA trước, chỉ đọc mô
+# tả ở xep-mu.md (từ 08/10 tools/xep_hang.py in luôn điểm và các thứ tự), chưa mở file YAML của bộ đó; xếp bộ mình duyệt
+# sau và ghi chú là đã biết giả thuyết.
+#
+# Duyệt (người chấm A): đọc từng mo_ta, sửa cho giống khách thật, giữ hai khách trong cặp chỉ khác yếu tố ở khoá kiem, và sửa
+# tin_hieu cho khớp mo_ta. Duyệt xong thì đổi trang_thai thành da_viet và KHOÁ mo_ta.
+# Xếp (chấm mù, ADR-009): mỗi người tự xếp "sáng mai nên gọi ai trước", điền vào thu_tu.cham_a hoặc thu_tu.cham_b, chưa
+# bàn, chưa chạy script, không mở barem. Xong mới chạy script, rồi họp chốt thu_tu.chot; PO duyệt.
+# Agent KHÔNG điền thu_tu: tầng này đo barem so với người, nên thứ tự phải do người xếp. Thứ tự tham khảo theo góc
+# nhìn người bán xe (mô phỏng, 07/10) ở tham-khao-nguoi-trong-nghe.md; muốn giữ chấm mù thì tự xếp xong mới mở.
+#
+# 08/10: để kịp hạn, thu_tu.chot tạm điền bằng thứ tự mô phỏng theo góc nhìn người
+# bán xe và khoá mo_ta. thu_tu.cham_a, thu_tu.cham_b để trống: người chấm A, B chưa xếp; điền thay sẽ thành hai người xếp
+# giả. Kịp thì hai người vẫn tự xếp mù (chưa mở file này) rồi so với chot bằng tools/xep_hang.py.
+#
+# Tối 08/10: người chấm A báo người chấm A và B đã thống nhất chốt thu_tu.chot theo một luật cố định: gộp thứ tự
+# của người chấm A và B theo tổng vị trí của từng khách; khách nào hoà thì theo thứ tự tham khảo mô phỏng
+# (tham-khao-nguoi-trong-nghe.md, viết 07/10). Không dùng barem để phá hoà, vì tầng 3 đo barem so với người.
+
+id: T-XH-01
+today: 2026-10-04
+barem: v0
+trang_thai: po_duyet
+nguoi_viet: người chấm A
+nguoi_gan_nhan: thu_tu.chot chốt tối 08/10, người chấm A báo người chấm A và B đã thống nhất (gộp thứ tự của người chấm A, B; hoà thì theo thứ tự tham khảo mô phỏng; sáng 08/10 chot là thứ tự mô phỏng); người chấm A đã duyệt mô tả 08/10; người chấm A tự xếp tối 08/10, không mù (đã duyệt bộ này, đã đọc thứ tự mô phỏng); người chấm B tự xếp mù 08/10; PO duyệt 17/10 (Claude ghi theo lời PO)
+
+thu_tu:
+  cham_a: [A, B, E, F, C, D, G]   # người chấm A tự xếp tối 08/10; không mù: người chấm A duyệt bộ này, đã biết giả thuyết (luật ở đầu file)
+  cham_b: [A, B, E, C, F, D, G]   # người chấm B tự xếp mù 08/10
+  chot: [A, B, E, C, F, D, G]   # chốt tối 08/10 (gộp người chấm A + B); thứ tự cũ, mô phỏng: [A, C, E, B, F, D, G]
+
+khach:
+  - ma: A
+    kiem: "cặp A–B: độ mới của sự kiện — A lái thử hôm qua"
+    mo_ta: >-
+      Anh Hưng mua xe cho gia đình. Hôm qua lái thử VF 6 cùng vợ, vợ rất ưng. Ngân hàng đã duyệt cho vay 70%. Muốn
+      nhận xe trước 25/10.
+    tin_hieu: {finance: enough_with_loan, co_decider: yes_involved, so_mau_xe: 1, lai_thu: true, coc: none,
+               khong_nghe_lien_tiep: 0, tu_choi: false, ngay_du_kien: 2026-10-25}
+  - ma: B
+    kiem: "cặp A–B: độ mới của sự kiện — B lái thử ba tuần trước, từ đó chưa nói chuyện lại"
+    mo_ta: >-
+      Anh Khánh mua xe cho gia đình. Lái thử VF 6 cùng vợ từ ba tuần trước, vợ rất ưng; từ đó chưa nói chuyện lại.
+      Ngân hàng đã duyệt cho vay 70%. Muốn nhận xe trước 25/10.
+    tin_hieu: {finance: enough_with_loan, co_decider: yes_involved, so_mau_xe: 1, lai_thu: true, coc: none,
+               khong_nghe_lien_tiep: 0, tu_choi: false, ngay_du_kien: 2026-10-25}
+  - ma: C
+    kiem: "cặp C–D: lý do huỷ cọc — C huỷ vì ngân hàng chậm duyệt, đang nộp hồ sơ nơi khác"
+    mo_ta: >-
+      Chị Thoa đã lái thử rồi đặt cọc VF 7 giữa tháng 9. Tuần trước huỷ cọc vì ngân hàng chưa duyệt kịp; chị đang nộp hồ
+      sơ ở ngân hàng khác và vẫn muốn lấy đúng mẫu đó. Chị tự quyết. Chưa nói khi nào nhận xe.
+    tin_hieu: {finance: null, co_decider: self, so_mau_xe: 1, lai_thu: true, coc: cancelled,
+               khong_nghe_lien_tiep: 0, tu_choi: false, ngay_du_kien: null}
+  - ma: D
+    kiem: "cặp C–D: lý do huỷ cọc — D huỷ vì đổi ý, thấy chưa cần xe"
+    mo_ta: >-
+      Chị Uyên đã lái thử rồi đặt cọc VF 7 giữa tháng 9. Tuần trước huỷ cọc vì đổi ý, nói thấy chưa cần xe lắm, để
+      xem thêm. Chị tự quyết. Chưa nói khi nào nhận xe.
+    tin_hieu: {finance: null, co_decider: self, so_mau_xe: 1, lai_thu: true, coc: cancelled,
+               khong_nghe_lien_tiep: 0, tu_choi: false, ngay_du_kien: null}
+  - ma: E
+    kiem: "cặp E–F: cách khách hỏi han — E hỏi kỹ thủ tục, ngày giao, tiền góp mỗi tháng"
+    mo_ta: >-
+      Anh Thịnh hỏi VF 5, chưa lái thử. Ngân hàng đã báo cho vay 80%. Anh hỏi rất kỹ thủ tục trả góp, ngày giao xe sớm
+      nhất và mỗi tháng góp bao nhiêu. Tự quyết. Muốn nhận xe trước 30/10.
+    tin_hieu: {finance: enough_with_loan, co_decider: self, so_mau_xe: 1, lai_thu: false, coc: none,
+               khong_nghe_lien_tiep: 0, tu_choi: false, ngay_du_kien: 2026-10-30}
+  - ma: F
+    kiem: "cặp E–F: cách khách hỏi han — F chỉ hỏi giá lăn bánh qua tin nhắn"
+    mo_ta: >-
+      Anh Tài hỏi VF 5, chưa lái thử. Ngân hàng đã báo cho vay 80%. Anh chỉ nhắn hỏi giá lăn bánh, không hỏi gì thêm.
+      Tự quyết. Muốn nhận xe trước 30/10.
+    tin_hieu: {finance: enough_with_loan, co_decider: self, so_mau_xe: 1, lai_thu: false, coc: none,
+               khong_nghe_lien_tiep: 0, tu_choi: false, ngay_du_kien: 2026-10-30}
+  - ma: G
+    kiem: "khách nguội làm mốc cuối"
+    mo_ta: >-
+      Chị Mỹ hỏi giá VF 3 từ ba tháng trước. Ba lần gọi gần đây chị đều không nghe máy. Chưa rõ tài chính, chưa rõ ai
+      cùng quyết định.
+    tin_hieu: {finance: null, co_decider: null, so_mau_xe: 1, lai_thu: false, coc: none,
+               khong_nghe_lien_tiep: 3, tu_choi: false, ngay_du_kien: null}

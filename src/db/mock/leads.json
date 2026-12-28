@@ -1,0 +1,3604 @@
+{
+ "leads": [
+  {
+   "key": "L01",
+   "lead": {
+    "display_name": "Anh Nam",
+    "salutation": "anh",
+    "province": "Hà Nội",
+    "status": "active"
+   },
+   "contact": {
+    "phone": "0900000001",
+    "zalo": "0900000001",
+    "messenger": null
+   },
+   "hidden": false,
+   "persona": {
+    "type": "young",
+    "age_band": "25-29",
+    "purpose": "xe đầu tiên",
+    "co_decider_who": "bố mẹ",
+    "returning_customer": true,
+    "lead_source": "gioi_thieu",
+    "concerns": [
+     "giá bán lại",
+     "chi phí bảo dưỡng"
+    ],
+    "color_note": "thích một màu cụ thể",
+    "forbidden_info": "nhắc tuổi, mệnh hợp màu"
+   },
+   "created_days_ago": 146,
+   "fields": [
+    {
+     "field": "co_decider",
+     "value": "yes_involved",
+     "days_ago": 123,
+     "text": "Bố mẹ cùng quyết, bố đã gọi điện trao đổi trực tiếp với TVV, nghiêng về VF 5."
+    }
+   ],
+   "models": [
+    {
+     "name": "VF 3",
+     "days_ago": 131,
+     "text": "KH quan tâm VF 3 để đi làm trong phố, thích màu đỏ. KH nói mình tuổi Mão mệnh Thổ nên muốn chọn đỏ cho hợp mệnh."
+    },
+    {
+     "name": "VF 5",
+     "days_ago": 123,
+     "text": "Bố KH muốn xem thêm VF 5 vì rộng hơn VF 3, KH đang cân nhắc."
+    }
+   ],
+   "events": [
+    {
+     "type": "purchased",
+     "outcome": null,
+     "days_ago": 486,
+     "model": "VF 7",
+     "text": "KH đã mua VF 7 bên mình, xe để bố mẹ đi lại là chính."
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 145,
+     "model": null,
+     "text": "KH được người quen giới thiệu quay lại, giờ muốn mua xe riêng đầu tiên cho mình đi làm. Hỏi kỹ xe điện bán lại có mất giá nhiều không."
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 131,
+     "model": null,
+     "text": "KH nghe máy, hỏi chi phí bảo dưỡng định kỳ VF 3 so với xe xăng; đã gửi bảng chi phí qua Zalo."
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 123,
+     "model": null,
+     "text": "Bố KH gọi cùng KH hỏi thêm VF 5, bố muốn xe rộng hơn. Chưa hẹn lịch xem xe."
+    }
+   ],
+   "summary_md": "## Nhu cầu\n- Mua xe riêng đầu tiên để đi làm; xe VF 7 mua trước đó để bố mẹ đi (ghi chú {d:145})\n- Đang cân nhắc VF 3 để đi trong phố (ghi chú {d:131})\n- Bố muốn xem thêm VF 5 vì rộng hơn (ghi chú {d:123})\n## Sở thích\n- Thích màu đỏ (ghi chú {d:131})\n## Người ảnh hưởng tới quyết định\n- Bố mẹ cùng quyết, bố đã gọi điện trao đổi trực tiếp, nghiêng VF 5 (ghi chú {d:123})\n## Lưu ý khi tiếp cận\n- Lo xe điện bán lại mất giá (ghi chú {d:145})\n- Quan tâm chi phí bảo dưỡng so với xe xăng, đã gửi bảng chi phí (ghi chú {d:131})\n## Lịch sử mua\n- Đã mua VF 7 tại đại lý, xe để bố mẹ đi lại (ghi chú {d:486})",
+   "transcript": null,
+   "expected": {
+    "score": 17,
+    "tier": "cold",
+    "contributions": [
+     "co_decider.yes_involved",
+     "interested_models.many"
+    ]
+   },
+   "provenance": {
+    "base": "claude",
+    "replaced": []
+   }
+  },
+  {
+   "key": "L02",
+   "lead": {
+    "display_name": "Chị Ngọc",
+    "salutation": "chị",
+    "province": "Hà Nội",
+    "status": "active"
+   },
+   "contact": {
+    "phone": "0900000002",
+    "zalo": "0900000002",
+    "messenger": null
+   },
+   "hidden": false,
+   "persona": {
+    "type": "senior",
+    "age_band": "45-60",
+    "purpose": "nâng cấp hoặc xe thứ hai",
+    "co_decider_who": null,
+    "returning_customer": false,
+    "lead_source": "facebook",
+    "concerns": [
+     "quãng đường về quê"
+    ],
+    "color_note": "thích một màu cụ thể",
+    "forbidden_info": null
+   },
+   "created_days_ago": 146,
+   "fields": [
+    {
+     "field": "finance",
+     "value": "enough_with_loan",
+     "days_ago": 145,
+     "text": "Chị có ý định vay để đủ ngân sách mua xe, đang tính phương án trả góp."
+    },
+    {
+     "field": "co_decider",
+     "value": "self",
+     "days_ago": 145,
+     "text": "Chị tự quyết định việc mua xe."
+    },
+    {
+     "field": "expected_purchase_date",
+     "value": 30,
+     "days_ago": 143,
+     "text": "Chị nói khoảng 6 tháng nữa sẽ mua xe."
+    }
+   ],
+   "models": [
+    {
+     "name": "VF 7",
+     "days_ago": 146,
+     "text": "Chị đang quan tâm VF 7, có một màu cụ thể chị thích."
+    },
+    {
+     "name": "VF 8",
+     "days_ago": 139,
+     "text": "Sau đó chị tìm hiểu thêm VF 8 để so sánh trước khi quyết định."
+    }
+   ],
+   "events": [
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 145,
+     "model": null,
+     "text": "Đã gọi, chị nghe máy và trao đổi về nhu cầu nâng cấp hoặc mua thêm xe."
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 143,
+     "model": null,
+     "text": "Chị nghe máy, tiếp tục hỏi về mẫu xe và phương án tài chính."
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 141,
+     "model": null,
+     "text": "Chị nghe máy, trao đổi thêm về quãng đường đi xe về quê."
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 139,
+     "model": null,
+     "text": "Chị nghe máy, tiếp tục so sánh VF 7 và VF 8."
+    },
+    {
+     "type": "contact",
+     "outcome": "no_answer",
+     "days_ago": 137,
+     "model": null,
+     "text": "Đã gọi nhưng chị không nghe máy."
+    },
+    {
+     "type": "contact",
+     "outcome": "no_answer",
+     "days_ago": 135,
+     "model": null,
+     "text": "Tiếp tục gọi, chị chưa nghe máy."
+    },
+    {
+     "type": "contact",
+     "outcome": "no_answer",
+     "days_ago": 132,
+     "model": null,
+     "text": "Đã liên hệ lại nhưng chị vẫn không nghe máy."
+    }
+   ],
+   "summary_md": "## Nhu cầu\n- Đang cân nhắc nâng cấp hoặc mua xe thứ hai, dự kiến khoảng 6 tháng nữa mua. (ghi chú {d:143})\n## Sở thích\n- Quan tâm VF 7, sau đó xem thêm VF 8; có một màu cụ thể yêu thích. (ghi chú {d:139})\n## Thói quen liên lạc\n- Có nhiều lần không nghe máy khi TVV gọi lại. (ghi chú {d:132})\n## Lưu ý khi tiếp cận\n- Có ý định vay để đủ ngân sách. (ghi chú {d:145})\n- Quan tâm quãng đường về quê. (ghi chú {d:141})",
+   "transcript": {
+    "kind": "call",
+    "days_ago": 139,
+    "text": "TVV: Chị đang xem VF 7 đúng không ạ?\nKH: Ừ em, chị đang xem VF 7.\nTVV: Chị tính lấy xe khoảng bao lâu nữa ạ?\nKH: Chắc khoảng 6 tháng nữa em.\nTVV: Về tài chính chị có cần vay thêm không?\nKH: Có, chị đang tính vay một phần.\nTVV: Mình có tự quyết định luôn không chị?\nKH: Ừ, chị tự quyết thôi em.\nTVV: Chị có xem thêm mẫu nào khác chưa ạ?\nKH: Chị có xem VF 8 nữa.\nTVV: Chị đang nghiêng mẫu nào hơn?\nKH: VF 7 vẫn là mẫu chị thích hơn.\nTVV: Chị còn băn khoăn gì về xe không ạ?\nKH: Chị chủ yếu lo quãng đường về quê có tiện không.\nTVV: Em gửi chị thông tin hai mẫu để chị so sánh nhé.\nKH: Ừ em, cứ gửi chị xem.\nTVV: Màu chị thích em cũng kiểm tra thêm cho chị ạ.\nKH: Ok em."
+   },
+   "expected": {
+    "score": 29,
+    "tier": "cold",
+    "contributions": [
+     "finance.enough_with_loan",
+     "co_decider.self",
+     "interested_models.many",
+     "contact.no_answer_consecutive",
+     "urgency.within_30_days"
+    ]
+   },
+   "provenance": {
+    "base": "chatgpt",
+    "replaced": []
+   }
+  },
+  {
+   "key": "L03",
+   "lead": {
+    "display_name": "Anh Quân",
+    "salutation": "anh",
+    "province": "Hà Nội",
+    "status": "active"
+   },
+   "contact": {
+    "phone": "0900000003",
+    "zalo": "0900000003",
+    "messenger": null
+   },
+   "hidden": false,
+   "persona": {
+    "type": "senior",
+    "age_band": "45-60",
+    "purpose": "nâng cấp hoặc xe thứ hai",
+    "co_decider_who": null,
+    "returning_customer": false,
+    "lead_source": "gioi_thieu",
+    "concerns": [
+     "pin và bảo hành pin",
+     "giá bán lại"
+    ],
+    "color_note": null,
+    "forbidden_info": null
+   },
+   "created_days_ago": 140,
+   "fields": [
+    {
+     "field": "finance",
+     "value": "enough_cash",
+     "days_ago": 140,
+     "text": "Anh trả tiền mặt toàn bộ, không có nhu cầu vay."
+    },
+    {
+     "field": "co_decider",
+     "value": "self",
+     "days_ago": 131,
+     "text": "Anh tự quyết, xe mua thêm cho anh đi lại, không cần bàn với ai."
+    },
+    {
+     "field": "expected_purchase_date",
+     "value": 39,
+     "days_ago": 131,
+     "text": "Anh hẹn tầm 5 tháng rưỡi nữa mới mua, giờ tìm hiểu trước cho kỹ."
+    }
+   ],
+   "models": [
+    {
+     "name": "VF 8",
+     "days_ago": 140,
+     "text": "Anh được bạn giới thiệu, quan tâm VF 8 làm xe thứ hai trong nhà; hỏi kỹ chính sách bảo hành pin."
+    }
+   ],
+   "events": [
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 131,
+     "model": null,
+     "text": "Anh nghe máy, hỏi xe điện dùng vài năm bán lại mất giá bao nhiêu so với xe xăng."
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 4,
+     "model": null,
+     "text": "Gọi lại sau thời gian dài, anh vẫn quan tâm VF 8 và giữ kế hoạch mua như đã hẹn; hỏi thêm pin dùng lâu có bị chai không."
+    }
+   ],
+   "summary_md": "## Nhu cầu\n- Mua VF 8 làm xe thứ hai trong nhà, được bạn giới thiệu (ghi chú {d:140})\n- Trả tiền mặt toàn bộ, không vay (ghi chú {d:140})\n- Hẹn mua sau khoảng 5 tháng rưỡi kể từ lúc trao đổi (ghi chú {d:131})\n- Vẫn giữ kế hoạch mua VF 8 (ghi chú {d:4})\n## Người ảnh hưởng tới quyết định\n- Tự quyết (ghi chú {d:131})\n## Lưu ý khi tiếp cận\n- Quan tâm chính sách bảo hành pin (ghi chú {d:140})\n- Lo pin dùng lâu bị chai (ghi chú {d:4})\n- Lo giá bán lại xe điện so với xe xăng (ghi chú {d:131})",
+   "transcript": null,
+   "expected": {
+    "score": 40,
+    "tier": "warm",
+    "contributions": [
+     "finance.enough_cash",
+     "co_decider.self",
+     "interested_models.one",
+     "urgency.within_90_days"
+    ]
+   },
+   "provenance": {
+    "base": "claude",
+    "replaced": []
+   }
+  },
+  {
+   "key": "L04",
+   "lead": {
+    "display_name": "Anh Thành",
+    "salutation": "anh",
+    "province": "Bắc Ninh",
+    "status": "active"
+   },
+   "contact": {
+    "phone": "0900000004",
+    "zalo": "0900000004",
+    "messenger": null
+   },
+   "hidden": false,
+   "persona": {
+    "type": "service",
+    "age_band": "30-45",
+    "purpose": "chạy dịch vụ",
+    "co_decider_who": null,
+    "returning_customer": false,
+    "lead_source": "tiktok",
+    "concerns": [
+     "giá lăn bánh"
+    ],
+    "color_note": "màu nào cũng được",
+    "forbidden_info": null
+   },
+   "created_days_ago": 138,
+   "fields": [
+    {
+     "field": "finance",
+     "value": "enough_with_loan",
+     "days_ago": 9,
+     "text": "Anh tính vay khoảng 70%, trả trước phần còn lại; hỏi lãi suất ưu đãi năm đầu."
+    },
+    {
+     "field": "co_decider",
+     "value": "self",
+     "days_ago": 138,
+     "text": "Anh tự quyết, xe mua để anh tự chạy dịch vụ."
+    },
+    {
+     "field": "expected_purchase_date",
+     "value": 77,
+     "days_ago": 9,
+     "text": "Anh nói gần 3 tháng nữa sẽ lấy xe, đang thu xếp hồ sơ vay."
+    }
+   ],
+   "models": [
+    {
+     "name": "VF 6",
+     "days_ago": 9,
+     "text": "Anh hỏi lại VF 6, muốn xe rộng cho khách ngồi thoải mái."
+    },
+    {
+     "name": "VF 5",
+     "days_ago": 9,
+     "text": "Anh cũng cân nhắc VF 5 vì giá lăn bánh thấp hơn."
+    }
+   ],
+   "events": [
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 134,
+     "model": null,
+     "text": "Anh nghe máy, hỏi giá lăn bánh tại Bắc Ninh cho xe chạy dịch vụ; đã gửi bảng giá qua Zalo. Ban ngày anh chở khách, chỉ nghe máy sáng sớm hoặc tối."
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 107,
+     "model": null,
+     "text": "Gọi buổi tối, anh nghe máy, bảo chưa thu xếp xong tiền, để sau tính tiếp."
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 9,
+     "model": null,
+     "text": "Anh chủ động gọi lại, so sánh VF 5 và VF 6 cho chạy dịch vụ, hỏi thủ tục vay."
+    }
+   ],
+   "summary_md": "## Nhu cầu\n- Mua xe điện để tự chạy dịch vụ ở Bắc Ninh (transcript {d:134})\n- Đang so VF 6 (rộng cho khách) và VF 5 (giá lăn bánh thấp hơn) (ghi chú {d:9})\n- Dự kiến lấy xe sau gần 3 tháng kể từ lúc trao đổi (ghi chú {d:9})\n- Vay khoảng 70%, quan tâm lãi suất ưu đãi năm đầu (ghi chú {d:9})\n## Sở thích\n- Màu nào cũng được (transcript {d:134})\n## Thói quen liên lạc\n- Chỉ nghe máy sáng sớm hoặc buổi tối, ban ngày chở khách (ghi chú {d:134})\n## Người ảnh hưởng tới quyết định\n- Tự quyết (ghi chú {d:138})\n## Lưu ý khi tiếp cận\n- Rất quan tâm giá lăn bánh tại Bắc Ninh, đã gửi bảng giá (ghi chú {d:134})",
+   "transcript": {
+    "kind": "call",
+    "days_ago": 134,
+    "text": "TVV: Alo, em chào anh Thành, em là tư vấn viên VinFast, anh có bình luận trên TikTok bên em hỏi xe chạy dịch vụ ạ.\nKH: À ừ, đúng rồi. Anh đang tính mua con xe điện chạy dịch vụ.\nTVV: Dạ anh chạy khu vực nào ạ?\nKH: Anh chạy ở Bắc Ninh, thỉnh thoảng có khách lên Hà Nội.\nTVV: Dạ, chạy dịch vụ thì bên em có mấy mẫu anh em hay chạy lắm, em gửi anh thông số từng mẫu nhé.\nKH: Ừ, cái anh quan tâm nhất là giá lăn bánh ấy, ra biển Bắc Ninh hết bao nhiêu tất cả?\nTVV: Dạ, em tính đủ thuế phí, biển số rồi gửi qua Zalo cho anh, mỗi mẫu một bảng ạ.\nKH: Ờ gửi anh. Nói thật là giờ mà giá tốt, có xe sẵn là anh lấy luôn.\nTVV: Dạ thế anh có cần em đặt lịch lái thử cuối tuần không ạ?\nKH: Thôi chưa, để anh xem giá đã. Chắc cũng phải cuối năm, chưa vội đâu.\nTVV: Dạ vâng. Màu thì anh có yêu cầu gì không ạ?\nKH: Màu nào cũng được, chạy dịch vụ thì quan trọng gì màu.\nTVV: Dạ. Việc mua xe thì anh tự quyết hay có bàn với ai trong nhà không ạ?\nKH: Anh tự quyết hết, xe anh chạy mà.\nTVV: Dạ, thế anh tiện nghe máy giờ nào để em gọi ạ?\nKH: Sáng sớm hoặc tối muộn ấy, ban ngày anh đang chở khách không nghe được.\nTVV: Dạ vâng, em gửi bảng giá ngay ạ. Em chào anh.\nKH: Ừ, chào em."
+   },
+   "expected": {
+    "score": 32,
+    "tier": "cold",
+    "contributions": [
+     "finance.enough_with_loan",
+     "co_decider.self",
+     "interested_models.many",
+     "urgency.within_90_days"
+    ]
+   },
+   "provenance": {
+    "base": "claude",
+    "replaced": []
+   }
+  },
+  {
+   "key": "L05",
+   "lead": {
+    "display_name": "Chị Phương",
+    "salutation": "chị",
+    "province": "Thái Nguyên",
+    "status": "active"
+   },
+   "contact": {
+    "phone": "0900000005",
+    "zalo": "0900000005",
+    "messenger": null
+   },
+   "hidden": false,
+   "persona": {
+    "type": "family",
+    "age_band": "30-39",
+    "purpose": "xe gia đình",
+    "co_decider_who": null,
+    "returning_customer": false,
+    "lead_source": "su_kien",
+    "concerns": [
+     "màu muốn đang hết hàng",
+     "quãng đường về quê"
+    ],
+    "color_note": null,
+    "forbidden_info": null
+   },
+   "created_days_ago": 135,
+   "fields": [
+    {
+     "field": "expected_purchase_date",
+     "value": 131,
+     "days_ago": 56,
+     "text": "Chị dự kiến khoảng 6 tháng nữa sẽ mua xe."
+    }
+   ],
+   "models": [
+    {
+     "name": "VF 7",
+     "days_ago": 135,
+     "text": "Chị đang quan tâm VF 7 cho nhu cầu xe gia đình."
+    }
+   ],
+   "events": [
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 124,
+     "model": null,
+     "text": "Chị nghe máy và trao đổi về nhu cầu xe gia đình."
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 105,
+     "model": null,
+     "text": "Chị nghe máy, tiếp tục hỏi về VF 7 và thời gian giao xe."
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 56,
+     "model": null,
+     "text": "Chị nghe máy, trao đổi thêm về màu xe và quãng đường về quê."
+    },
+    {
+     "type": "contact",
+     "outcome": "rejected",
+     "days_ago": 0,
+     "model": null,
+     "text": "Chị từ chối mua trong lần liên hệ này."
+    }
+   ],
+   "summary_md": "## Nhu cầu\n- Đang quan tâm VF 7 cho nhu cầu xe gia đình, dự kiến khoảng 6 tháng nữa mua. (ghi chú {d:56})\n## Sở thích\n- Quan tâm VF 7; màu muốn đang hết hàng. (ghi chú {d:56})\n## Lưu ý khi tiếp cận\n- Quan tâm quãng đường về quê. (ghi chú {d:56})\n- Lần liên hệ gần nhất chị từ chối mua. (ghi chú {d:0})",
+   "transcript": {
+    "kind": "zalo",
+    "days_ago": 56,
+    "text": "TVV: Chị đang xem VF 7 cho gia đình đúng không ạ?\nKH: Đúng rồi em, chị đang xem VF 7.\nTVV: Chị dự kiến lấy xe thời gian nào ạ?\nKH: Chắc khoảng 6 tháng nữa.\nTVV: Mình có cần xe sớm không chị?\nKH: Chưa em, chị đang xem trước thôi.\nTVV: Chị còn quan tâm gì về xe không ạ?\nKH: Chị hay đi về quê nên quan tâm quãng đường.\nTVV: Còn màu xe chị thích thì sao ạ?\nKH: Màu chị muốn đang hết hàng đúng không em?\nTVV: Dạ em kiểm tra lại nguồn xe cho chị.\nKH: Ừ, em xem giúp chị.\nTVV: Nếu có xe đúng màu thì chị cân nhắc sớm hơn không ạ?\nKH: Chắc chưa đâu em, chị vẫn để thêm thời gian.\nTVV: Em gửi chị thông tin VF 7 nhé.\nKH: Thôi em, hiện tại chị chưa có nhu cầu mua."
+   },
+   "expected": {
+    "score": 0,
+    "tier": "cold",
+    "contributions": [
+     "interested_models.one",
+     "contact.rejected"
+    ]
+   },
+   "provenance": {
+    "base": "chatgpt",
+    "replaced": []
+   }
+  },
+  {
+   "key": "L06",
+   "lead": {
+    "display_name": "Chị Yến",
+    "salutation": "chị",
+    "province": "Hà Nội",
+    "status": "active"
+   },
+   "contact": {
+    "phone": "0900000006",
+    "zalo": "0900000006",
+    "messenger": null
+   },
+   "hidden": false,
+   "persona": {
+    "type": "young",
+    "age_band": "25-29",
+    "purpose": "xe đầu tiên",
+    "co_decider_who": null,
+    "returning_customer": false,
+    "lead_source": "facebook",
+    "concerns": [
+     "quãng đường về quê",
+     "sạc ở chung cư"
+    ],
+    "color_note": "màu nào cũng được",
+    "forbidden_info": null
+   },
+   "created_days_ago": 126,
+   "fields": [
+    {
+     "field": "finance",
+     "value": "enough_with_loan",
+     "days_ago": 126,
+     "text": "Chị định vay khoảng 75%, phần trả trước chị đã để dành được."
+    },
+    {
+     "field": "expected_purchase_date",
+     "value": 102,
+     "days_ago": 0,
+     "text": "Chị xin lùi lịch nhận xe, khoảng hơn 3 tháng nữa mới lấy vì đang chờ ngân hàng duyệt hồ sơ vay."
+    }
+   ],
+   "models": [
+    {
+     "name": "VF 3",
+     "days_ago": 79,
+     "text": "Chị quan tâm VF 3 để đi làm trong phố, hỏi sạc ở chung cư thế nào."
+    },
+    {
+     "name": "VF 2",
+     "days_ago": 79,
+     "text": "Chị hỏi thêm VF 2 để so giá, màu nào cũng được miễn giá tốt."
+    }
+   ],
+   "events": [
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 79,
+     "model": null,
+     "text": "Chị nghe máy, hỏi chung cư có cho sạc dưới hầm không, và về quê khoảng 150km thì VF 3 có đủ pin không."
+    },
+    {
+     "type": "test_drive",
+     "outcome": null,
+     "days_ago": 75,
+     "model": "VF 3",
+     "text": "Chị qua showroom lái thử VF 3, ưng xe nhỏ gọn dễ đỗ."
+    },
+    {
+     "type": "deposit",
+     "outcome": null,
+     "days_ago": 69,
+     "model": "VF 3",
+     "text": "Chị đã đặt cọc VF 3, màu chọn theo xe có sẵn."
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 0,
+     "model": null,
+     "text": "Chị nghe máy, xác nhận vẫn giữ cọc VF 3; ban quản lý chung cư đã đồng ý cho lắp sạc."
+    }
+   ],
+   "summary_md": "## Nhu cầu\n- Mua xe đầu tiên đi làm trong phố, chọn VF 3 sau khi so với VF 2 (ghi chú {d:79})\n- Đã lái thử và đặt cọc VF 3 (ghi chú {d:69})\n- Vay khoảng 75%, phần trả trước tự có (ghi chú {d:126})\n- Xin lùi nhận xe khoảng hơn 3 tháng kể từ lần gọi gần nhất, chờ ngân hàng duyệt vay (ghi chú {d:0})\n## Sở thích\n- Màu nào cũng được, ưu tiên giá tốt (ghi chú {d:79})\n- Ưng VF 3 nhỏ gọn, dễ đỗ (ghi chú {d:75})\n## Lưu ý khi tiếp cận\n- Lo sạc ở chung cư; ban quản lý đã đồng ý cho lắp sạc (ghi chú {d:0})\n- Lo quãng đường về quê khoảng 150 km với VF 3 (ghi chú {d:79})",
+   "transcript": null,
+   "expected": {
+    "score": 72,
+    "tier": "hot",
+    "contributions": [
+     "finance.enough_with_loan",
+     "interested_models.many",
+     "milestones.test_drive_done",
+     "milestones.deposit_placed"
+    ]
+   },
+   "provenance": {
+    "base": "claude",
+    "replaced": []
+   }
+  },
+  {
+   "key": "L07",
+   "lead": {
+    "display_name": "Chị Hà",
+    "salutation": "chị",
+    "province": "Hà Nội",
+    "status": "active"
+   },
+   "contact": {
+    "phone": "0900000007",
+    "zalo": "0900000007",
+    "messenger": null
+   },
+   "hidden": false,
+   "persona": {
+    "type": "family",
+    "age_band": "30-39",
+    "purpose": "xe gia đình",
+    "co_decider_who": "vợ/chồng",
+    "returning_customer": false,
+    "lead_source": "hotline",
+    "concerns": [
+     "màu muốn đang hết hàng"
+    ],
+    "color_note": null,
+    "forbidden_info": null
+   },
+   "created_days_ago": 121,
+   "fields": [
+    {
+     "field": "co_decider",
+     "value": "yes_involved",
+     "days_ago": 120,
+     "text": "Chị bàn cùng chồng, chồng đã gọi hotline hỏi xe trước, hai vợ chồng cùng chọn."
+    }
+   ],
+   "models": [
+    {
+     "name": "VF 7",
+     "days_ago": 114,
+     "text": "Anh chị chốt quan tâm VF 7, muốn màu xanh dương nhưng màu này đang chờ hàng."
+    }
+   ],
+   "events": [
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 120,
+     "model": null,
+     "text": "Gọi lại theo yêu cầu từ hotline, chị nghe máy, cần xe 5 chỗ cho gia đình; chỉ thích màu xanh dương. Nên gọi sau 5 giờ chiều."
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 115,
+     "model": null,
+     "text": "Chị đọc thông tin đã gửi, hỏi thêm thời gian chờ xe màu xanh dương."
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 114,
+     "model": null,
+     "text": "Chị xác nhận anh chị nghiêng VF 7, hẹn cả hai qua lái thử."
+    },
+    {
+     "type": "test_drive",
+     "outcome": null,
+     "days_ago": 113,
+     "model": "VF 7",
+     "text": "Anh chị qua showroom lái thử VF 7, chồng lái là chính, cả hai đều ưng."
+    },
+    {
+     "type": "deposit",
+     "outcome": null,
+     "days_ago": 106,
+     "model": "VF 7",
+     "text": "Chị đã đặt cọc VF 7 màu xanh dương, chấp nhận chờ xe về."
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 102,
+     "model": null,
+     "text": "Báo chị dự kiến thời gian xe màu xanh dương về, chị đồng ý chờ."
+    },
+    {
+     "type": "contact",
+     "outcome": "no_answer",
+     "days_ago": 99,
+     "model": null,
+     "text": "Gọi cập nhật tình trạng xe, chị không nghe máy."
+    }
+   ],
+   "summary_md": "## Nhu cầu\n- Xe 5 chỗ cho gia đình có hai con nhỏ (transcript {d:120})\n- Đã lái thử và đặt cọc VF 7 màu xanh dương (ghi chú {d:106})\n## Sở thích\n- Chỉ thích màu xanh dương (ghi chú {d:120})\n- Chồng muốn xe chạy êm, gầm cao (transcript {d:120})\n## Thói quen liên lạc\n- Giờ hành chính bận, nên gọi sau 5 giờ chiều (ghi chú {d:120})\n## Người ảnh hưởng tới quyết định\n- Chồng cùng quyết, đã gọi hotline và đi lái thử cùng (ghi chú {d:113})\n## Lưu ý khi tiếp cận\n- Màu xanh dương đang chờ hàng; chị đồng ý chờ, cần cập nhật khi xe về (ghi chú {d:102})",
+   "transcript": {
+    "kind": "call",
+    "days_ago": 120,
+    "text": "TVV: Alo, em chào chị Hà, em là tư vấn viên VinFast, nhà mình vừa gọi hotline hỏi xe gia đình ấy ạ.\nKH: À đúng rồi em, anh nhà chị gọi đấy, chị bảo anh ấy gọi hỏi trước.\nTVV: Dạ, nhà mình đang tìm xe tầm bao nhiêu chỗ ạ?\nKH: Năm chỗ thôi em, nhà có hai đứa nhỏ, đi lại trong phố với cuối tuần đi chơi.\nTVV: Dạ vâng, tầm đấy thì em gửi chị mấy mẫu SUV năm chỗ để anh chị xem nhé.\nKH: Ừ. Chị nói trước nhé, chị chỉ thích màu xanh dương thôi, nghe bảo màu đấy hay hết hàng lắm hả em?\nTVV: Dạ đúng là màu xanh dương đang ít xe chị ạ, có mẫu phải chờ. Em kiểm tra kho rồi báo chị cụ thể.\nKH: Ừ, kiểm tra giúp chị.\nTVV: Dạ. Việc chọn xe thì chị quyết hay anh nhà mình quyết ạ?\nKH: Chị tự quyết được, nhưng mà anh ấy lái nhiều hơn nên ý anh ấy cũng quan trọng. Anh ấy đang ngồi đây này, bảo là muốn xe chạy êm, gầm cao một tí.\nTVV: Dạ vâng ạ. Thế anh chị muốn qua showroom lái thử khi nào ạ?\nKH: Chị muốn qua lái thử luôn nhưng phải đợi anh ấy sắp xếp, chắc tuần sau.\nTVV: Dạ vâng. Em hỏi thêm là chị tiện nghe máy giờ nào ạ?\nKH: Giờ hành chính chị hay họp, em gọi sau 5 giờ chiều nhé.\nTVV: Dạ em nhớ rồi ạ. Em gửi thông tin qua Zalo cho chị ngay.\nKH: Ừ cảm ơn em.\nTVV: Dạ em chào chị ạ."
+   },
+   "expected": {
+    "score": 77,
+    "tier": "hot",
+    "contributions": [
+     "co_decider.yes_involved",
+     "interested_models.one",
+     "milestones.test_drive_done",
+     "milestones.deposit_placed"
+    ]
+   },
+   "provenance": {
+    "base": "claude",
+    "replaced": []
+   }
+  },
+  {
+   "key": "L08",
+   "lead": {
+    "display_name": "Chị Trang",
+    "salutation": "chị",
+    "province": "Hà Nội",
+    "status": "active"
+   },
+   "contact": {
+    "phone": "0900000008",
+    "zalo": "0900000008",
+    "messenger": null
+   },
+   "hidden": false,
+   "persona": {
+    "type": "family",
+    "age_band": "30-39",
+    "purpose": "xe gia đình",
+    "co_decider_who": "vợ/chồng",
+    "returning_customer": false,
+    "lead_source": "tiktok",
+    "concerns": [
+     "màu muốn đang hết hàng"
+    ],
+    "color_note": null,
+    "forbidden_info": null
+   },
+   "created_days_ago": 118,
+   "fields": [
+    {
+     "field": "finance",
+     "value": "enough_with_loan",
+     "days_ago": 106,
+     "text": "Chị có ý định vay để đủ ngân sách mua xe, đang tính phương án trả góp."
+    },
+    {
+     "field": "co_decider",
+     "value": "yes_not_involved",
+     "days_ago": 118,
+     "text": "Vợ/chồng có cùng tham gia quyết định nhưng chưa trực tiếp đi xem xe hay trao đổi với TVV."
+    }
+   ],
+   "models": [],
+   "events": [
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 106,
+     "model": null,
+     "text": "Chị nghe máy và trao đổi về nhu cầu mua xe gia đình."
+    }
+   ],
+   "summary_md": "## Nhu cầu\n- Đang tìm xe cho gia đình, chưa chốt mẫu xe cụ thể. (ghi chú {d:106})\n## Người ảnh hưởng tới quyết định\n- Vợ/chồng cùng quyết định nhưng chưa trực tiếp tham gia. (ghi chú {d:118})\n## Lưu ý khi tiếp cận\n- Có ý định vay để đủ ngân sách. (ghi chú {d:106})\n- Màu muốn đang hết hàng. (ghi chú {d:106})",
+   "transcript": null,
+   "expected": {
+    "score": 7,
+    "tier": "cold",
+    "contributions": [
+     "finance.enough_with_loan",
+     "co_decider.yes_not_involved"
+    ]
+   },
+   "provenance": {
+    "base": "chatgpt",
+    "replaced": []
+   }
+  },
+  {
+   "key": "L09",
+   "lead": {
+    "display_name": "Anh Việt",
+    "salutation": "anh",
+    "province": "Ninh Bình",
+    "status": "active"
+   },
+   "contact": {
+    "phone": "0900000009",
+    "zalo": "0900000009",
+    "messenger": null
+   },
+   "hidden": false,
+   "persona": {
+    "type": "senior",
+    "age_band": "45-60",
+    "purpose": "nâng cấp hoặc xe thứ hai",
+    "co_decider_who": null,
+    "returning_customer": false,
+    "lead_source": "gioi_thieu",
+    "concerns": [
+     "chi phí bảo dưỡng",
+     "màu muốn đang hết hàng"
+    ],
+    "color_note": null,
+    "forbidden_info": null
+   },
+   "created_days_ago": 113,
+   "fields": [
+    {
+     "field": "co_decider",
+     "value": "self",
+     "days_ago": 8,
+     "text": "Anh tự quyết, mua thêm xe cho anh đi lại, không cần hỏi ai."
+    },
+    {
+     "field": "expected_purchase_date",
+     "value": 156,
+     "days_ago": 113,
+     "text": "Anh nói khoảng 9 tháng nữa, tầm sau Tết mới mua, giờ xem trước."
+    }
+   ],
+   "models": [
+    {
+     "name": "VF 9",
+     "days_ago": 113,
+     "text": "Anh được người quen giới thiệu, quan tâm VF 9 làm xe thứ hai."
+    },
+    {
+     "name": "VF Wild",
+     "days_ago": 113,
+     "text": "Anh cũng hỏi VF Wild để chở đồ về quê, hay đi đường xấu."
+    }
+   ],
+   "events": [
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 63,
+     "model": null,
+     "text": "Gửi báo giá VF 9 và VF Wild qua Zalo; màu anh muốn cho VF Wild đang hết, anh hỏi chi phí bảo dưỡng."
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 51,
+     "model": null,
+     "text": "Anh nghe máy, đã xem bảng chi phí bảo dưỡng, thấy nhẹ hơn xe xăng."
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 50,
+     "model": null,
+     "text": "Anh gọi lại hỏi đợt xe tới có VF Wild màu xanh quân đội không; chưa có lịch về."
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 8,
+     "model": null,
+     "text": "Gọi hỏi thăm, anh vẫn giữ kế hoạch, chờ có màu mới quyết."
+    }
+   ],
+   "summary_md": "## Nhu cầu\n- Mua thêm xe, cân nhắc VF 9 và VF Wild (ghi chú {d:113})\n- VF Wild để chở đồ về quê, hay đi đường xấu (ghi chú {d:113})\n- Dự kiến mua sau khoảng 9 tháng kể từ lần đầu trao đổi, tầm sau Tết (ghi chú {d:113})\n## Sở thích\n- Ưng VF Wild màu xanh quân đội, màu này đang hết hàng (ghi chú {d:50})\n## Thói quen liên lạc\n- Thường chỉ xem tin nhắn buổi tối (transcript {d:63})\n## Người ảnh hưởng tới quyết định\n- Tự quyết (ghi chú {d:8})\n## Lưu ý khi tiếp cận\n- Quan tâm chi phí bảo dưỡng, đã gửi bảng; thấy nhẹ hơn xe xăng (ghi chú {d:51})\n- Chờ có màu mới quyết (ghi chú {d:8})",
+   "transcript": {
+    "kind": "zalo",
+    "days_ago": 63,
+    "text": "TVV: Chào anh Việt, em gửi anh báo giá VF 9 và VF Wild như anh hỏi ạ\nKH: ok e. con wild có màu xanh quân đội chưa e\nTVV: Dạ màu đấy hiện chưa có xe anh ạ, đang chờ đợt sau\nKH: tiếc thế. a ưng màu đấy nhất\nKH: có màu là a lấy wild luôn, khỏi xem vf9\nTVV: Dạ thế anh có muốn đặt cọc giữ suất màu đó không ạ\nKH: chưa e. a hỏi thế thôi. chắc sang năm ra tết a mới mua\nTVV: Dạ vâng ạ. Anh còn hỏi chi phí bảo dưỡng đúng không ạ\nKH: ừ. bảo dưỡng 1 năm hết bao nhiu, a chở đồ về quê đi đường xấu nhiều\nTVV: Dạ xe điện bảo dưỡng nhẹ hơn xe xăng nhiều, chủ yếu kiểm tra phanh, lốp, nước làm mát. Em gửi anh bảng chi phí định kỳ nhé\nKH: ok gửi a. vf9 thì sao, xe to bảo dưỡng chắc đắt\nTVV: Dạ VF 9 nhỉnh hơn chút do lốp to, em ghi rõ trong bảng ạ\nKH: ừ để a xem. tối a mới xem dc điện thoại\nTVV: Dạ vâng, em nhắn tối cho anh ạ"
+   },
+   "expected": {
+    "score": 15,
+    "tier": "cold",
+    "contributions": [
+     "co_decider.self",
+     "interested_models.many"
+    ]
+   },
+   "provenance": {
+    "base": "claude",
+    "replaced": []
+   }
+  },
+  {
+   "key": "L10",
+   "lead": {
+    "display_name": "Anh Long",
+    "salutation": "anh",
+    "province": "Hà Nội",
+    "status": "active"
+   },
+   "contact": {
+    "phone": "0900000010",
+    "zalo": "0900000010",
+    "messenger": null
+   },
+   "hidden": false,
+   "persona": {
+    "type": "young",
+    "age_band": "25-29",
+    "purpose": "xe đầu tiên",
+    "co_decider_who": "bố mẹ",
+    "returning_customer": true,
+    "lead_source": "zalo",
+    "concerns": [
+     "lãi suất vay",
+     "quãng đường về quê"
+    ],
+    "color_note": "thích một màu cụ thể",
+    "forbidden_info": "nhắc nghề nghiệp của bố mẹ"
+   },
+   "created_days_ago": 110,
+   "fields": [
+    {
+     "field": "co_decider",
+     "value": "yes_not_involved",
+     "days_ago": 5,
+     "text": "Anh bảo bố mẹ sẽ góp phần trả trước nên phải hỏi ý bố mẹ, bố mẹ chưa đi xem xe."
+    },
+    {
+     "field": "expected_purchase_date",
+     "value": 40,
+     "days_ago": 83,
+     "text": "Anh định khoảng 4 tháng nữa mua, đợi tích thêm tiền."
+    }
+   ],
+   "models": [
+    {
+     "name": "VF 3",
+     "days_ago": 5,
+     "text": "Anh quan tâm VF 3 để đi làm, chỉ thích màu vàng."
+    }
+   ],
+   "events": [
+    {
+     "type": "purchased",
+     "outcome": null,
+     "days_ago": 774,
+     "model": "VF 5",
+     "text": "Anh mua VF 5 bên mình, xe để bố mẹ đi lại."
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 83,
+     "model": null,
+     "text": "Anh nhắn Zalo hỏi mua xe riêng cho mình; kể bố mẹ đều là giáo viên, VF 5 để bố mẹ đi làm. Hỏi lãi suất vay mua xe."
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 5,
+     "model": null,
+     "text": "Anh nghe máy, hỏi VF 3 về quê khoảng 120km có ổn không, hẹn lái thử."
+    },
+    {
+     "type": "test_drive",
+     "outcome": null,
+     "days_ago": 3,
+     "model": "VF 3",
+     "text": "Anh qua showroom lái thử VF 3, thấy đi phố ổn."
+    },
+    {
+     "type": "deposit",
+     "outcome": null,
+     "days_ago": 1,
+     "model": "VF 3",
+     "text": "Anh đã đặt cọc VF 3 màu vàng, hỏi thêm gói vay lãi ưu đãi năm đầu."
+    }
+   ],
+   "summary_md": "## Nhu cầu\n- Mua xe riêng đi làm, chọn VF 3 (ghi chú {d:5})\n- Dự kiến mua sau khoảng 4 tháng kể từ lần trao đổi, đợi tích thêm tiền (ghi chú {d:83})\n- Đã lái thử và đặt cọc VF 3 màu vàng (ghi chú {d:1})\n## Sở thích\n- Chỉ thích màu vàng (ghi chú {d:5})\n## Người ảnh hưởng tới quyết định\n- Bố mẹ góp tiền trả trước, cần hỏi ý; bố mẹ chưa đi xem xe (ghi chú {d:5})\n## Lưu ý khi tiếp cận\n- Quan tâm lãi suất vay, gói ưu đãi năm đầu (ghi chú {d:1})\n- Lo quãng đường về quê khoảng 120 km với VF 3 (ghi chú {d:5})\n## Lịch sử mua\n- Đã mua VF 5 tại đại lý, xe để bố mẹ đi lại (ghi chú {d:774})",
+   "transcript": null,
+   "expected": {
+    "score": 65,
+    "tier": "warm",
+    "contributions": [
+     "co_decider.yes_not_involved",
+     "interested_models.one",
+     "milestones.test_drive_done",
+     "milestones.deposit_placed",
+     "urgency.within_90_days"
+    ]
+   },
+   "provenance": {
+    "base": "claude",
+    "replaced": []
+   }
+  },
+  {
+   "key": "L11",
+   "lead": {
+    "display_name": "Chị Nhung",
+    "salutation": "chị",
+    "province": "Phú Thọ",
+    "status": "active"
+   },
+   "contact": {
+    "phone": "0900000011",
+    "zalo": "0900000011",
+    "messenger": null
+   },
+   "hidden": false,
+   "persona": {
+    "type": "young",
+    "age_band": "25-29",
+    "purpose": "xe đầu tiên",
+    "co_decider_who": "bố mẹ",
+    "returning_customer": false,
+    "lead_source": "tiktok",
+    "concerns": [
+     "chi phí bảo dưỡng"
+    ],
+    "color_note": null,
+    "forbidden_info": null
+   },
+   "created_days_ago": 87,
+   "fields": [
+    {
+     "field": "finance",
+     "value": "enough_with_loan",
+     "days_ago": 87,
+     "text": "Chị có ý định vay để đủ ngân sách mua xe, đang tính phương án trả góp."
+    },
+    {
+     "field": "co_decider",
+     "value": "yes_not_involved",
+     "days_ago": 72,
+     "text": "Bố mẹ có cùng tham gia quyết định nhưng chưa đi xem xe hay trao đổi trực tiếp."
+    }
+   ],
+   "models": [
+    {
+     "name": "VF 2",
+     "days_ago": 72,
+     "text": "Chị đang quan tâm VF 2, ưu tiên xe nhỏ gọn cho nhu cầu đi lại cá nhân."
+    }
+   ],
+   "events": [
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 87,
+     "model": null,
+     "text": "Đã liên hệ, chị nghe máy và trao đổi về nhu cầu mua xe đầu tiên."
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 84,
+     "model": null,
+     "text": "Chị nghe máy, tiếp tục hỏi thêm về chi phí sử dụng xe."
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 78,
+     "model": null,
+     "text": "Đã trao đổi, chị vẫn đang cân nhắc phương án tài chính."
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 72,
+     "model": null,
+     "text": "Chị nghe máy, nói sẽ trao đổi thêm với bố mẹ trước khi quyết định."
+    },
+    {
+     "type": "test_drive",
+     "outcome": null,
+     "days_ago": 7,
+     "model": "VF 2",
+     "text": "Chị đã lái thử VF 2."
+    },
+    {
+     "type": "deposit",
+     "outcome": null,
+     "days_ago": 1,
+     "model": "VF 2",
+     "text": "Chị đã đặt cọc VF 2."
+    }
+   ],
+   "summary_md": "## Nhu cầu\n- Mua xe đầu tiên, quan tâm VF 2. (ghi chú {d:72})\n## Sở thích\n- Ưu tiên VF 2. (ghi chú {d:72})\n## Người ảnh hưởng tới quyết định\n- Bố mẹ cùng quyết định nhưng chưa trực tiếp tham gia. (ghi chú {d:72})\n## Lưu ý khi tiếp cận\n- Có ý định vay để đủ ngân sách mua xe. (ghi chú {d:87})\n- Quan tâm chi phí bảo dưỡng. (ghi chú {d:87})",
+   "transcript": null,
+   "expected": {
+    "score": 72,
+    "tier": "hot",
+    "contributions": [
+     "finance.enough_with_loan",
+     "co_decider.yes_not_involved",
+     "interested_models.one",
+     "milestones.test_drive_done",
+     "milestones.deposit_placed"
+    ]
+   },
+   "provenance": {
+    "base": "chatgpt",
+    "replaced": []
+   }
+  },
+  {
+   "key": "L12",
+   "lead": {
+    "display_name": "Anh Minh",
+    "salutation": "anh",
+    "province": "Hà Nội",
+    "status": "active"
+   },
+   "contact": {
+    "phone": "0900000012",
+    "zalo": "0900000012",
+    "messenger": "minh.l12"
+   },
+   "hidden": false,
+   "persona": {
+    "type": "young",
+    "age_band": "25-29",
+    "purpose": "xe đầu tiên",
+    "co_decider_who": "bố mẹ",
+    "returning_customer": false,
+    "lead_source": "facebook",
+    "concerns": [
+     "thời gian giao xe"
+    ],
+    "color_note": "màu nào cũng được",
+    "forbidden_info": null
+   },
+   "created_days_ago": 82,
+   "fields": [
+    {
+     "field": "finance",
+     "value": "insufficient",
+     "days_ago": 82,
+     "text": "Anh mới tích góp được ít, tính cả vay thì phần trả trước vẫn chưa đủ."
+    },
+    {
+     "field": "co_decider",
+     "value": "yes_not_involved",
+     "days_ago": 78,
+     "text": "Anh phải hỏi ý bố mẹ, nhưng bố mẹ chưa biết chuyện mua xe, chưa tham gia gì."
+    },
+    {
+     "field": "expected_purchase_date",
+     "value": 182,
+     "days_ago": 78,
+     "text": "Anh nói tầm 8, 9 tháng nữa mới mua, đợi gom đủ tiền."
+    }
+   ],
+   "models": [
+    {
+     "name": "VF 3",
+     "days_ago": 78,
+     "text": "Anh quan tâm VF 3 để đi làm, màu nào cũng được, miễn có xe sớm."
+    }
+   ],
+   "events": [
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 78,
+     "model": null,
+     "text": "Anh nghe máy, hỏi đặt xe bao lâu thì giao; hẹn qua lái thử cuối tuần."
+    },
+    {
+     "type": "test_drive",
+     "outcome": null,
+     "days_ago": 75,
+     "model": "VF 3",
+     "text": "Anh qua showroom lái thử VF 3, thấy hợp đi phố."
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 73,
+     "model": null,
+     "text": "Anh nghe máy, bảo ưng xe nhưng chưa đủ tiền, khi nào sẵn sàng sẽ báo lại."
+    },
+    {
+     "type": "contact",
+     "outcome": "no_answer",
+     "days_ago": 1,
+     "model": null,
+     "text": "Gọi hỏi thăm, anh không nghe máy."
+    }
+   ],
+   "summary_md": "## Nhu cầu\n- Mua xe đầu tiên để đi làm, quan tâm VF 3 (ghi chú {d:78})\n- Dự kiến mua sau tầm 8–9 tháng kể từ lúc trao đổi, đợi gom đủ tiền (ghi chú {d:78})\n- Đã lái thử VF 3 (ghi chú {d:75})\n## Sở thích\n- Màu nào cũng được, miễn có xe sớm (ghi chú {d:78})\n## Thói quen liên lạc\n- Nhắn Zalo hay Messenger đều được (transcript {d:78})\n## Người ảnh hưởng tới quyết định\n- Cần hỏi bố mẹ, bố mẹ chưa biết chuyện mua xe (ghi chú {d:78})\n## Lưu ý khi tiếp cận\n- Tài chính chưa đủ, kể cả khi vay (ghi chú {d:82})\n- Lo đặt xe xong phải chờ lâu mới giao (transcript {d:78})",
+   "transcript": {
+    "kind": "call",
+    "days_ago": 78,
+    "text": "TVV: Alo em chào anh Minh, em là tư vấn viên VinFast, anh có nhắn Facebook bên em hỏi VF 3 ạ.\nKH: À vâng, anh đây. Anh đang tìm con xe đầu tiên đi làm, thấy VF 3 cũng gọn.\nTVV: Dạ VF 3 đi phố rất hợp anh ạ. Anh định lấy màu gì để em kiểm tra xe ạ?\nKH: Màu nào cũng được em, có sẵn màu nào thì lấy màu đấy. Quan trọng là bao lâu thì có xe?\nTVV: Dạ hiện tại đặt thì tầm 2–3 tuần là giao anh ạ, tuỳ màu.\nKH: Ừ, anh sợ nhất là đặt xong chờ mấy tháng mới có xe.\nTVV: Dạ vâng. Thế anh dự định khi nào mua ạ?\nKH: Nói thật là anh muốn cọc luôn cho nhanh có xe, nhưng giờ tiền chưa đủ. Anh mới để dành được ít, vay thì phần trả trước cũng chưa đủ.\nTVV: Dạ, thế anh tính tầm bao lâu nữa ạ?\nKH: Chắc sang năm, tầm 8, 9 tháng nữa, để anh gom thêm tiền.\nTVV: Dạ. Việc mua xe thì anh có bàn với gia đình không ạ?\nKH: Có, chắc phải hỏi bố mẹ anh nữa, nhưng bố mẹ chưa biết gì đâu, anh chưa kể.\nTVV: Dạ vâng. Hay cuối tuần này anh qua showroom lái thử trước cho biết nhé?\nKH: Ừ được, để anh qua thử xem sao.\nTVV: Dạ em xếp lịch rồi nhắn anh nhé.\nKH: Ok em, nhắn Zalo hay Messenger đều được.\nTVV: Dạ em cảm ơn anh, em chào anh."
+   },
+   "expected": {
+    "score": 20,
+    "tier": "cold",
+    "contributions": [
+     "finance.insufficient",
+     "co_decider.yes_not_involved",
+     "interested_models.one",
+     "milestones.test_drive_done"
+    ]
+   },
+   "provenance": {
+    "base": "claude",
+    "replaced": []
+   }
+  },
+  {
+   "key": "L13",
+   "lead": {
+    "display_name": "Chị Hương",
+    "salutation": "chị",
+    "province": "Phú Thọ",
+    "status": "active"
+   },
+   "contact": {
+    "phone": "0900000013",
+    "zalo": "0900000013",
+    "messenger": null
+   },
+   "hidden": false,
+   "persona": {
+    "type": "senior",
+    "age_band": "45-60",
+    "purpose": "nâng cấp hoặc xe thứ hai",
+    "co_decider_who": "vợ/chồng hoặc con",
+    "returning_customer": false,
+    "lead_source": "showroom",
+    "concerns": [
+     "sạc ở chung cư"
+    ],
+    "color_note": null,
+    "forbidden_info": null
+   },
+   "created_days_ago": 82,
+   "fields": [
+    {
+     "field": "finance",
+     "value": "enough_cash",
+     "days_ago": 0,
+     "text": "Chị trả tiền mặt một lần, không vay."
+    },
+    {
+     "field": "co_decider",
+     "value": "yes_involved",
+     "days_ago": 52,
+     "text": "Chị bàn với con trai, con trai đã đi cùng chị qua showroom xem xe."
+    },
+    {
+     "field": "expected_purchase_date",
+     "value": 18,
+     "days_ago": 82,
+     "text": "Chị ghé showroom xem xe để đổi xe, nói khoảng hơn 3 tháng nữa mới mua."
+    }
+   ],
+   "models": [
+    {
+     "name": "VF 8",
+     "days_ago": 4,
+     "text": "Chị chốt quan tâm VF 8, nhờ tính giá lăn bánh."
+    }
+   ],
+   "events": [
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 69,
+     "model": null,
+     "text": "Chị nghe máy, hỏi nhà ở chung cư thì sạc xe thế nào."
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 52,
+     "model": null,
+     "text": "Chị cùng con trai qua showroom xem xe, con trai hỏi kỹ phần sạc."
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 4,
+     "model": null,
+     "text": "Chị nghe máy, hỏi VF 8, nhờ gửi báo giá lăn bánh."
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 0,
+     "model": null,
+     "text": "Gửi báo giá lăn bánh VF 8 qua Zalo; chị chưa cọc, đợi con trai xem lại giá."
+    }
+   ],
+   "summary_md": "## Nhu cầu\n- Đổi xe, quan tâm VF 8 (ghi chú {d:4})\n- Trả tiền mặt một lần, không vay (ghi chú {d:0})\n- Dự kiến lấy xe sau khoảng 2–3 tuần (transcript {d:0})\n## Người ảnh hưởng tới quyết định\n- Con trai cùng quyết, đã đi xem xe cùng (ghi chú {d:52})\n- Chờ con trai xem lại giá trước khi cọc (ghi chú {d:0})\n## Lưu ý khi tiếp cận\n- Nhà ở chung cư, lo chuyện sạc (ghi chú {d:69})\n- Ban quản lý yêu cầu đăng ký sạc; bên mình hỗ trợ khảo sát, lắp sạc (transcript {d:0})",
+   "transcript": {
+    "kind": "zalo",
+    "days_ago": 0,
+    "text": "TVV: Chào chị Hương, em gửi chị báo giá lăn bánh VF 8 bản chị hỏi ạ\nKH: ok em. chị xem rồi\nKH: chị trả 1 lần luôn, ko vay đâu, em khỏi tính trả góp\nTVV: Dạ vâng chị, em bỏ phần trả góp ra ạ\nKH: vụ sạc ở chung cư nhà chị thì sao e. ban quản lý bảo phải đăng ký\nTVV: Dạ chị đăng ký với ban quản lý, bên em hỗ trợ khảo sát và lắp sạc tại chỗ đỗ của chị ạ\nKH: ừ thế đỡ. con trai chị cũng hỏi cái này\nTVV: Dạ lần trước bạn nhà mình đi xem xe với chị cũng hỏi kỹ phần sạc ạ\nKH: chị muốn cọc luôn tuần này nhưng để con chị xem lại giá đã\nTVV: Dạ vâng, chị dự định khi nào lấy xe ạ\nKH: tầm 2-3 tuần nữa. trước khi con chị đi công tác\nTVV: Dạ em giữ xe cho chị, có gì chị nhắn em ạ\nKH: ok e"
+   },
+   "expected": {
+    "score": 49,
+    "tier": "warm",
+    "contributions": [
+     "finance.enough_cash",
+     "co_decider.yes_involved",
+     "interested_models.one",
+     "urgency.within_30_days"
+    ]
+   },
+   "provenance": {
+    "base": "claude",
+    "replaced": []
+   }
+  },
+  {
+   "key": "L14",
+   "lead": {
+    "display_name": "Anh Toàn",
+    "salutation": "anh",
+    "province": "Hà Nội",
+    "status": "active"
+   },
+   "contact": {
+    "phone": "0900000014",
+    "zalo": "0900000014",
+    "messenger": null
+   },
+   "hidden": false,
+   "persona": {
+    "type": "senior",
+    "age_band": "45-60",
+    "purpose": "nâng cấp hoặc xe thứ hai",
+    "co_decider_who": null,
+    "returning_customer": false,
+    "lead_source": "facebook",
+    "concerns": [
+     "sạc ở chung cư"
+    ],
+    "color_note": null,
+    "forbidden_info": null
+   },
+   "created_days_ago": 79,
+   "fields": [
+    {
+     "field": "finance",
+     "value": "enough_cash",
+     "days_ago": 28,
+     "text": "Anh đủ tiền mua xe bằng tiền mặt, không cần vay."
+    },
+    {
+     "field": "co_decider",
+     "value": "self",
+     "days_ago": 28,
+     "text": "Anh tự quyết định việc mua xe."
+    },
+    {
+     "field": "expected_purchase_date",
+     "value": 78,
+     "days_ago": 28,
+     "text": "Anh dự kiến khoảng 11 tuần nữa sẽ mua xe."
+    }
+   ],
+   "models": [
+    {
+     "name": "VF 7",
+     "days_ago": 67,
+     "text": "Anh đang quan tâm VF 7 và đã tìm hiểu khá kỹ mẫu này."
+    }
+   ],
+   "events": [
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 67,
+     "model": null,
+     "text": "Anh nghe máy và trao đổi về VF 7."
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 28,
+     "model": null,
+     "text": "Anh nghe máy, tiếp tục hỏi về phương án mua xe."
+    },
+    {
+     "type": "test_drive",
+     "outcome": null,
+     "days_ago": 24,
+     "model": "VF 7",
+     "text": "Anh đã lái thử VF 7."
+    },
+    {
+     "type": "deposit",
+     "outcome": null,
+     "days_ago": 23,
+     "model": "VF 7",
+     "text": "Anh đã đặt cọc VF 7."
+    }
+   ],
+   "summary_md": "## Nhu cầu\n- Đang cân nhắc VF 7, dự kiến mua khoảng 11 tuần nữa. (ghi chú {d:28})\n## Sở thích\n- Đã lái thử và đặt cọc VF 7. (ghi chú {d:24})\n## Lưu ý khi tiếp cận\n- Anh mua bằng tiền mặt, không cần vay. (ghi chú {d:28})\n- Quan tâm việc sạc ở chung cư. (ghi chú {d:28})",
+   "transcript": {
+    "kind": "zalo",
+    "days_ago": 28,
+    "text": "TVV: Anh còn quan tâm VF 7 như lần trước không ạ?\nKH: Có em, anh vẫn đang xem VF 7.\nTVV: Mình dự kiến lấy xe khoảng bao lâu nữa anh?\nKH: Tầm hơn 2 tháng nữa em.\nTVV: Tài chính mình có cần vay thêm không anh?\nKH: Không, anh đủ tiền mặt rồi.\nTVV: Anh đã lái thử VF 7 rồi đúng không?\nKH: Ừ, anh lái rồi, khá ổn.\nTVV: Vậy anh có muốn giữ xe bằng cọc luôn không ạ?\nKH: Anh cọc rồi mà.\nTVV: Dạ, em thấy hệ thống đã ghi nhận cọc VF 7 của anh.\nKH: Ừ đúng rồi.\nTVV: Về sạc ở chung cư anh còn vướng gì không?\nKH: Có, anh muốn biết lắp sạc thế nào.\nTVV: Em gửi lại thông tin phương án sạc cho anh nhé.\nKH: Ok em."
+   },
+   "expected": {
+    "score": 95,
+    "tier": "hot",
+    "contributions": [
+     "finance.enough_cash",
+     "co_decider.self",
+     "interested_models.one",
+     "milestones.test_drive_done",
+     "milestones.deposit_placed",
+     "urgency.within_90_days"
+    ]
+   },
+   "provenance": {
+    "base": "chatgpt",
+    "replaced": []
+   }
+  },
+  {
+   "key": "L15",
+   "lead": {
+    "display_name": "Anh Đạt",
+    "salutation": "anh",
+    "province": "Hà Nội",
+    "status": "active"
+   },
+   "contact": {
+    "phone": null,
+    "zalo": null,
+    "messenger": "đạt.l15"
+   },
+   "hidden": false,
+   "persona": {
+    "type": "young",
+    "age_band": "25-29",
+    "purpose": "xe đầu tiên",
+    "co_decider_who": "bố mẹ",
+    "returning_customer": true,
+    "lead_source": "facebook",
+    "concerns": [
+     "thời gian giao xe",
+     "sạc ở chung cư"
+    ],
+    "color_note": null,
+    "forbidden_info": null
+   },
+   "created_days_ago": 78,
+   "fields": [
+    {
+     "field": "finance",
+     "value": "enough_with_loan",
+     "days_ago": 12,
+     "text": "Anh vay khoảng 70%, phần trả trước bố mẹ hỗ trợ."
+    },
+    {
+     "field": "co_decider",
+     "value": "yes_involved",
+     "days_ago": 12,
+     "text": "Bố mẹ cùng quyết, đã qua showroom xem xe cùng anh."
+    },
+    {
+     "field": "expected_purchase_date",
+     "value": 8,
+     "days_ago": 78,
+     "text": "Anh nhắn hỏi xe, nói gần 3 tháng nữa mới mua."
+    }
+   ],
+   "models": [
+    {
+     "name": "VF 5",
+     "days_ago": 12,
+     "text": "Anh chọn VF 5 làm xe đầu tiên, bố cũng ưng."
+    }
+   ],
+   "events": [
+    {
+     "type": "purchased",
+     "outcome": null,
+     "days_ago": 342,
+     "model": "VF 8",
+     "text": "Gia đình anh mua VF 8 bên mình, bố mẹ đi là chính."
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 12,
+     "model": null,
+     "text": "Anh nhắn tin hỏi thời gian giao VF 5 và chuyện sạc ở chung cư; hẹn lái thử cuối tuần."
+    },
+    {
+     "type": "test_drive",
+     "outcome": null,
+     "days_ago": 8,
+     "model": "VF 5",
+     "text": "Anh qua showroom lái thử VF 5."
+    }
+   ],
+   "summary_md": "## Nhu cầu\n- Mua xe đầu tiên, chọn VF 5 (ghi chú {d:12})\n- Vay khoảng 70%, bố mẹ hỗ trợ phần trả trước (ghi chú {d:12})\n- Cần có xe khoảng 3 tuần sau lúc trao đổi (transcript {d:12})\n- Đã lái thử VF 5 (ghi chú {d:8})\n## Thói quen liên lạc\n- Liên lạc qua nhắn tin (ghi chú {d:12})\n## Người ảnh hưởng tới quyết định\n- Bố mẹ cùng quyết, đã đi xem xe cùng, bố ưng VF 5 (ghi chú {d:12})\n## Lưu ý khi tiếp cận\n- Lo thời gian giao xe, cần xe sớm (transcript {d:12})\n- Nhà ở chung cư, lo chuyện sạc (ghi chú {d:12})\n## Lịch sử mua\n- Gia đình đã mua VF 8 tại đại lý, bố mẹ đi là chính (ghi chú {d:342})",
+   "transcript": {
+    "kind": "zalo",
+    "days_ago": 12,
+    "text": "KH: a ơi e hỏi VF 5 giờ đặt thì bao lâu có xe\nTVV: Chào anh Đạt, VF 5 hiện đặt khoảng 2 tuần là có xe anh ạ, tuỳ màu\nKH: ok. e cần xe sớm, khoảng 3 tuần nữa là phải có\nTVV: Dạ kịp anh ạ. Anh tính trả thẳng hay trả góp ạ\nKH: e vay tầm 70%, phần còn lại bố mẹ e đưa\nTVV: Dạ vâng, năm đầu lãi ưu đãi khoảng 8,9% anh ạ\nKH: bố mẹ e bảo e tự quyết, nhưng bố mẹ e qua showroom xem cùng e rồi, bố e cũng ưng VF 5\nTVV: Dạ vâng, nhà mình từng mua VF 8 bên em nên cũng quen xe rồi ạ\nKH: đúng r. mà nhà e ở chung cư, sạc có phiền ko a\nTVV: Dạ anh hỏi ban quản lý xem tòa có trụ sạc chưa, chưa có thì bên em hỗ trợ đăng ký lắp ạ\nKH: ok. chắc tháng sau e lấy\nTVV: Dạ anh qua lái thử VF 5 trước nhé, cuối tuần này được không ạ\nKH: dc a. e qua\nTVV: Dạ em giữ lịch cho anh ạ"
+   },
+   "expected": {
+    "score": 71,
+    "tier": "hot",
+    "contributions": [
+     "finance.enough_with_loan",
+     "co_decider.yes_involved",
+     "interested_models.one",
+     "milestones.test_drive_done",
+     "urgency.within_30_days"
+    ]
+   },
+   "provenance": {
+    "base": "claude",
+    "replaced": []
+   }
+  },
+  {
+   "key": "L16",
+   "lead": {
+    "display_name": "Chị Giang",
+    "salutation": "chị",
+    "province": "Hà Nội",
+    "status": "active"
+   },
+   "contact": {
+    "phone": "0900000016",
+    "zalo": "0900000016",
+    "messenger": null
+   },
+   "hidden": false,
+   "persona": {
+    "type": "young",
+    "age_band": "25-29",
+    "purpose": "xe đầu tiên",
+    "co_decider_who": "bố mẹ",
+    "returning_customer": false,
+    "lead_source": "gioi_thieu",
+    "concerns": [
+     "lãi suất vay"
+    ],
+    "color_note": null,
+    "forbidden_info": null
+   },
+   "created_days_ago": 50,
+   "fields": [
+    {
+     "field": "finance",
+     "value": "enough_with_loan",
+     "days_ago": 17,
+     "text": "Chị cần vay mới đủ mua, đang cân nhắc trả trước nhiều hơn để giảm lãi."
+    },
+    {
+     "field": "co_decider",
+     "value": "yes_involved",
+     "days_ago": 37,
+     "text": "Bố mẹ cùng quyết, bố chị đã gọi trực tiếp cho TVV hỏi bảo hành và lãi suất."
+    }
+   ],
+   "models": [
+    {
+     "name": "VF 2",
+     "days_ago": 17,
+     "text": "Chị thích VF 2 vì nhỏ gọn, đi làm tiện."
+    }
+   ],
+   "events": [
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 37,
+     "model": null,
+     "text": "Chị được người quen giới thiệu, nghe máy, muốn mua xe đầu tiên để đi làm, hỏi thủ tục trả góp."
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 22,
+     "model": null,
+     "text": "Chị nghe máy, hỏi lãi suất sau năm đầu; đã gửi bảng tính trả góp."
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 17,
+     "model": null,
+     "text": "Gọi trao đổi bảng tính, chị thấy lãi thả nổi cao, muốn xem thêm phương án trả trước 40%."
+    }
+   ],
+   "summary_md": "## Nhu cầu\n- Mua xe đầu tiên để đi làm, được người quen giới thiệu (ghi chú {d:37})\n- Thích VF 2 vì nhỏ gọn (ghi chú {d:17})\n- Cần vay, đang cân nhắc trả trước 40% để giảm lãi (ghi chú {d:17})\n## Người ảnh hưởng tới quyết định\n- Bố mẹ cùng quyết, bố đã gọi trực tiếp hỏi bảo hành và lãi suất (ghi chú {d:37})\n- Bố mẹ sẽ góp thêm phần trả trước (transcript {d:17})\n## Lưu ý khi tiếp cận\n- Lo lãi suất thả nổi sau năm đầu (ghi chú {d:22})\n- Chưa cọc, chờ phương án trả trước 40% để bàn với bố mẹ (transcript {d:17})",
+   "transcript": {
+    "kind": "call",
+    "days_ago": 17,
+    "text": "TVV: Alo em chào chị Giang, em gọi từ VinFast, em gửi chị bảng tính trả góp VF 2 rồi, chị xem chưa ạ?\nKH: À chị xem rồi em. Lãi năm đầu thì được, nhưng mấy năm sau thả nổi thì sao em?\nTVV: Dạ năm đầu ưu đãi khoảng 8,9%, từ năm thứ hai thả nổi theo ngân hàng, thường cộng biên độ tầm 3,5 đến 4% ạ.\nKH: Ừm, thế thì cao đấy. Nói thật chị cũng không muốn vay đâu, nhưng không vay thì không đủ tiền.\nTVV: Dạ, chị trả trước nhiều hơn thì khoản vay nhỏ, tiền lãi cũng đỡ ạ.\nKH: Ừ, bố mẹ chị bảo sẽ góp thêm một ít. Bố chị lần trước gọi cho em rồi đấy.\nTVV: Dạ vâng, chú có gọi hỏi em về bảo hành với lãi suất ạ.\nKH: Ừ, bố chị kỹ lắm. Chị thì thích VF 2 vì nhỏ, đi làm tiện.\nTVV: Dạ VF 2 đi phố rất hợp chị ạ. Chị có muốn qua lái thử không ạ?\nKH: Chị định cọc luôn cho xong nhưng mà lãi thế này chị phải tính lại đã.\nTVV: Dạ vâng, em làm thêm phương án trả trước 40% gửi chị so sánh nhé.\nKH: Ừ, em gửi đi. Chị bàn với bố mẹ rồi báo em.\nTVV: Dạ em cảm ơn chị, em chào chị ạ."
+   },
+   "expected": {
+    "score": 34,
+    "tier": "cold",
+    "contributions": [
+     "finance.enough_with_loan",
+     "co_decider.yes_involved",
+     "interested_models.one"
+    ]
+   },
+   "provenance": {
+    "base": "claude",
+    "replaced": []
+   }
+  },
+  {
+   "key": "L17",
+   "lead": {
+    "display_name": "Anh Đức",
+    "salutation": "anh",
+    "province": "Hà Nội",
+    "status": "active"
+   },
+   "contact": {
+    "phone": "0900000017",
+    "zalo": "0900000017",
+    "messenger": "đức.l17"
+   },
+   "hidden": false,
+   "persona": {
+    "type": "family",
+    "age_band": "30-39",
+    "purpose": "xe gia đình",
+    "co_decider_who": "vợ/chồng",
+    "returning_customer": false,
+    "lead_source": "zalo",
+    "concerns": [
+     "thời gian giao xe"
+    ],
+    "color_note": null,
+    "forbidden_info": null
+   },
+   "created_days_ago": 44,
+   "fields": [
+    {
+     "field": "finance",
+     "value": "insufficient",
+     "days_ago": 44,
+     "text": "Anh nhắn Zalo hỏi xe gia đình; tiền hiện chưa đủ, kể cả vay thì phần trả trước vẫn thiếu."
+    },
+    {
+     "field": "co_decider",
+     "value": "yes_involved",
+     "days_ago": 28,
+     "text": "Anh bàn với vợ, vợ đã gọi cho TVV hỏi về VF 6 và thời gian giao xe."
+    }
+   ],
+   "models": [
+    {
+     "name": "VF 6",
+     "days_ago": 28,
+     "text": "Anh chị quan tâm VF 6 làm xe gia đình."
+    }
+   ],
+   "events": [
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 28,
+     "model": null,
+     "text": "Anh nghe máy, hỏi VF 6 đặt thì bao lâu giao."
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 23,
+     "model": null,
+     "text": "Anh nghe máy, hẹn hai vợ chồng qua lái thử."
+    },
+    {
+     "type": "test_drive",
+     "outcome": null,
+     "days_ago": 20,
+     "model": "VF 6",
+     "text": "Hai vợ chồng anh qua lái thử VF 6, vợ khá ưng."
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 18,
+     "model": null,
+     "text": "Anh nghe máy, bảo đang xoay thêm tiền trả trước."
+    },
+    {
+     "type": "deposit",
+     "outcome": null,
+     "days_ago": 10,
+     "model": "VF 6",
+     "text": "Anh đã đặt cọc VF 6, phần tiền còn lại đang thu xếp; dặn báo sớm lịch giao xe."
+    }
+   ],
+   "summary_md": "## Nhu cầu\n- Xe gia đình, chọn VF 6 (ghi chú {d:28})\n- Đã lái thử và đặt cọc VF 6 (ghi chú {d:10})\n## Người ảnh hưởng tới quyết định\n- Vợ cùng quyết, đã gọi TVV và đi lái thử cùng (ghi chú {d:20})\n## Lưu ý khi tiếp cận\n- Tài chính chưa đủ, đang xoay thêm tiền trả trước (ghi chú {d:18})\n- Quan tâm thời gian giao xe, cần báo sớm lịch giao (ghi chú {d:10})",
+   "transcript": null,
+   "expected": {
+    "score": 67,
+    "tier": "warm",
+    "contributions": [
+     "finance.insufficient",
+     "co_decider.yes_involved",
+     "interested_models.one",
+     "milestones.test_drive_done",
+     "milestones.deposit_placed"
+    ]
+   },
+   "provenance": {
+    "base": "claude",
+    "replaced": []
+   }
+  },
+  {
+   "key": "L18",
+   "lead": {
+    "display_name": "Anh Khoa",
+    "salutation": "anh",
+    "province": "Hưng Yên",
+    "status": "active"
+   },
+   "contact": {
+    "phone": "0900000018",
+    "zalo": "0900000018",
+    "messenger": null
+   },
+   "hidden": false,
+   "persona": {
+    "type": "pickup",
+    "age_band": "35-50",
+    "purpose": "bán tải đi phượt hoặc công trình",
+    "co_decider_who": null,
+    "returning_customer": false,
+    "lead_source": "showroom",
+    "concerns": [
+     "giá lăn bánh"
+    ],
+    "color_note": "ghét màu tối",
+    "forbidden_info": null
+   },
+   "created_days_ago": 41,
+   "fields": [
+    {
+     "field": "co_decider",
+     "value": "self",
+     "days_ago": 15,
+     "text": "Xe mua đi công trình nên anh tự chốt, không phải hỏi ai."
+    },
+    {
+     "field": "expected_purchase_date",
+     "value": 85,
+     "days_ago": 26,
+     "text": "Dự tính khoảng gần 3 tháng nữa anh mới làm thủ tục mua."
+    }
+   ],
+   "models": [
+    {
+     "name": "VF Wild",
+     "days_ago": 41,
+     "text": "Ngắm nghía con bán tải VF Wild vì hay đi phượt."
+    }
+   ],
+   "events": [
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 26,
+     "model": null,
+     "text": "Khách ghé qua showroom hỏi thăm xe, trao đổi về thời gian dự kiến mua."
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 15,
+     "model": null,
+     "text": "Khách gọi lại hỏi cặn kẽ về giá lăn bánh và dặn kỹ là anh cực kỳ ghét xe màu tối."
+    }
+   ],
+   "summary_md": "## Nhu cầu\n- Tìm kiếm xe bán tải để đi công trình, quan tâm VF Wild (ghi chú {d:41})\n- Khoảng gần 3 tháng nữa mới chốt xe (ghi chú {d:26})\n## Sở thích\n- Rất ghét các dòng xe có màu tối (ghi chú {d:15})\n## Người ảnh hưởng tới quyết định\n- Tự quyết định hoàn toàn việc mua bán (ghi chú {d:15})\n## Lưu ý khi tiếp cận\n- Đang băn khoăn nhiều về giá lăn bánh thực tế (ghi chú {d:15})",
+   "transcript": null,
+   "expected": {
+    "score": 25,
+    "tier": "cold",
+    "contributions": [
+     "co_decider.self",
+     "interested_models.one",
+     "urgency.within_90_days"
+    ]
+   },
+   "provenance": {
+    "base": "gemini",
+    "replaced": []
+   }
+  },
+  {
+   "key": "L19",
+   "lead": {
+    "display_name": "Chị Hoa",
+    "salutation": "chị",
+    "province": "Hà Nội",
+    "status": "active"
+   },
+   "contact": {
+    "phone": "0900000019",
+    "zalo": "0900000019",
+    "messenger": null
+   },
+   "hidden": false,
+   "persona": {
+    "type": "family",
+    "age_band": "30-39",
+    "purpose": "xe gia đình",
+    "co_decider_who": "vợ/chồng",
+    "returning_customer": false,
+    "lead_source": "facebook",
+    "concerns": [
+     "thời gian giao xe",
+     "chi phí bảo dưỡng"
+    ],
+    "color_note": null,
+    "forbidden_info": null
+   },
+   "created_days_ago": 40,
+   "fields": [
+    {
+     "field": "finance",
+     "value": "enough_with_loan",
+     "days_ago": 37,
+     "text": "Anh chị định vay một phần, trả trước phần còn lại."
+    },
+    {
+     "field": "co_decider",
+     "value": "yes_involved",
+     "days_ago": 37,
+     "text": "Chị bàn với chồng, chồng đã gọi TVV hỏi bảo dưỡng và trả góp."
+    },
+    {
+     "field": "expected_purchase_date",
+     "value": 19,
+     "days_ago": 40,
+     "text": "Chị nhắn Facebook hỏi xe, nói khoảng 2 tháng nữa mới mua."
+    }
+   ],
+   "models": [
+    {
+     "name": "VF 6",
+     "days_ago": 33,
+     "text": "Anh chị quan tâm VF 6 làm xe gia đình."
+    },
+    {
+     "name": "VF 5",
+     "days_ago": 25,
+     "text": "Thấy VF 6 hơi quá tầm, anh chị chuyển sang cân nhắc VF 5."
+    }
+   ],
+   "events": [
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 37,
+     "model": null,
+     "text": "Chị nghe máy, hỏi phương án trả góp cho xe gia đình."
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 33,
+     "model": null,
+     "text": "Gửi thông tin VF 6, chị hỏi đặt xe bao lâu thì giao."
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 25,
+     "model": null,
+     "text": "Gọi tư vấn VF 5, gửi bảng chi phí bảo dưỡng; chị hẹn hỏi chồng lịch lái thử."
+    }
+   ],
+   "summary_md": "## Nhu cầu\n- Xe gia đình, ban đầu quan tâm VF 6 (ghi chú {d:33})\n- Chuyển sang cân nhắc VF 5 vì VF 6 hơi quá tầm (ghi chú {d:25})\n- Vay một phần, trả trước phần còn lại (ghi chú {d:37})\n- Dự kiến mua sau khoảng 2 tháng kể từ lần đầu trao đổi (ghi chú {d:40})\n## Người ảnh hưởng tới quyết định\n- Chồng cùng quyết, đã gọi TVV hỏi bảo dưỡng và trả góp (ghi chú {d:37})\n- Muốn chồng lái thử trước khi chốt (transcript {d:25})\n## Lưu ý khi tiếp cận\n- Lo thời gian giao xe (ghi chú {d:33})\n- Quan tâm chi phí bảo dưỡng, đã gửi bảng chi phí VF 5 (ghi chú {d:25})",
+   "transcript": {
+    "kind": "call",
+    "days_ago": 25,
+    "text": "TVV: Alo em chào chị Hoa, em gọi từ VinFast, chị có nhắn em hỏi thêm VF 5 ạ?\nKH: À ừ em. Chị với anh nhà bàn lại rồi, thấy VF 6 hơi quá tầm, đang tính xuống VF 5.\nTVV: Dạ VF 5 cũng đủ rộng cho gia đình chị ạ, giá thấp hơn VF 6 khá nhiều.\nKH: Ừ. Thế VF 5 bảo dưỡng mỗi năm hết bao nhiêu em?\nTVV: Dạ xe điện chủ yếu kiểm tra định kỳ, chi phí thấp hơn xe xăng nhiều ạ. Em gửi chị bảng chi tiết nhé.\nKH: Ừ gửi chị. Anh nhà chị lần trước gọi em hỏi VF 6 rồi đúng không?\nTVV: Dạ đúng ạ, anh có gọi hỏi về bảo dưỡng và trả góp ạ.\nKH: Ừ, anh ấy tính kỹ lắm. Khoản vay thì vẫn như cũ, vay một phần thôi em.\nTVV: Dạ vâng, em cập nhật bảng trả góp theo giá VF 5 ạ. Thế chị cần xe khi nào ạ?\nKH: Tầm tháng rưỡi nữa. Mà bây giờ đặt thì bao lâu giao em? Chị sợ chờ lâu.\nTVV: Dạ VF 5 hiện tầm 2 tuần có xe ạ.\nKH: Thế thì ổn. Chị muốn chốt luôn VF 5 nhưng phải đợi anh nhà lái thử đã.\nTVV: Dạ vâng, anh chị qua lái thử cuối tuần được không ạ?\nKH: Để chị hỏi anh ấy rồi nhắn em.\nTVV: Dạ em cảm ơn chị ạ."
+   },
+   "expected": {
+    "score": 41,
+    "tier": "warm",
+    "contributions": [
+     "finance.enough_with_loan",
+     "co_decider.yes_involved",
+     "interested_models.many",
+     "urgency.within_30_days"
+    ]
+   },
+   "provenance": {
+    "base": "claude",
+    "replaced": []
+   }
+  },
+  {
+   "key": "L20",
+   "lead": {
+    "display_name": "Chị Hà",
+    "salutation": "chị",
+    "province": "Phú Thọ",
+    "status": "active"
+   },
+   "contact": {
+    "phone": "0900000020",
+    "zalo": "0900000020",
+    "messenger": null
+   },
+   "hidden": false,
+   "persona": {
+    "type": "senior",
+    "age_band": "45-60",
+    "purpose": "nâng cấp hoặc xe thứ hai",
+    "co_decider_who": null,
+    "returning_customer": false,
+    "lead_source": "zalo",
+    "concerns": [
+     "thời gian giao xe",
+     "quãng đường về quê"
+    ],
+    "color_note": null,
+    "forbidden_info": "nhắc tuổi, mệnh hợp màu"
+   },
+   "created_days_ago": 39,
+   "fields": [
+    {
+     "field": "finance",
+     "value": "enough_with_loan",
+     "days_ago": 39,
+     "text": "Chị định vay một phần qua ngân hàng, còn lại tự có."
+    },
+    {
+     "field": "expected_purchase_date",
+     "value": 17,
+     "days_ago": 39,
+     "text": "Chị nói gần 2 tháng nữa sẽ mua."
+    }
+   ],
+   "models": [
+    {
+     "name": "VF 9",
+     "days_ago": 39,
+     "text": "Chị nhắn Zalo hỏi VF 9 để đổi xe rộng hơn. Chị kể tuổi Mùi mệnh Thủy nên chỉ chọn màu đen hoặc trắng cho hợp."
+    }
+   ],
+   "events": [
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 39,
+     "model": null,
+     "text": "Chị nghe máy, hỏi VF 9 đặt bao lâu thì có xe."
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 35,
+     "model": null,
+     "text": "Chị nghe máy, hỏi quê cách hơn 300km thì VF 9 có phải sạc dọc đường không; đã gửi lịch giao xe dự kiến."
+    },
+    {
+     "type": "contact",
+     "outcome": "no_answer",
+     "days_ago": 24,
+     "model": null,
+     "text": "Gọi không nghe máy."
+    },
+    {
+     "type": "contact",
+     "outcome": "no_answer",
+     "days_ago": 15,
+     "model": null,
+     "text": "Chị không bắt máy, đã nhắn Zalo."
+    },
+    {
+     "type": "contact",
+     "outcome": "no_answer",
+     "days_ago": 1,
+     "model": null,
+     "text": "Vẫn không nghe máy, chưa thấy trả lời tin nhắn."
+    }
+   ],
+   "summary_md": "## Nhu cầu\n- Đổi xe rộng hơn, quan tâm VF 9 (ghi chú {d:39})\n- Vay một phần, còn lại tự có (ghi chú {d:39})\n- Dự kiến mua sau gần 2 tháng kể từ lúc trao đổi (ghi chú {d:39})\n## Sở thích\n- Chỉ chọn màu đen hoặc trắng (ghi chú {d:39})\n## Thói quen liên lạc\n- Gần đây không nghe máy, chưa trả lời tin nhắn (ghi chú {d:1})\n## Lưu ý khi tiếp cận\n- Quan tâm thời gian giao xe (ghi chú {d:39})\n- Quê cách hơn 300 km, lo phải sạc dọc đường (ghi chú {d:35})",
+   "transcript": null,
+   "expected": {
+    "score": 24,
+    "tier": "cold",
+    "contributions": [
+     "finance.enough_with_loan",
+     "interested_models.one",
+     "contact.no_answer_consecutive",
+     "urgency.within_30_days"
+    ]
+   },
+   "provenance": {
+    "base": "claude",
+    "replaced": []
+   }
+  },
+  {
+   "key": "L21",
+   "lead": {
+    "display_name": "Anh Dũng",
+    "salutation": "anh",
+    "province": "Ninh Bình",
+    "status": "active"
+   },
+   "contact": {
+    "phone": "0900000021",
+    "zalo": "0900000021",
+    "messenger": "dũng.l21"
+   },
+   "hidden": false,
+   "persona": {
+    "type": "family",
+    "age_band": "30-39",
+    "purpose": "xe gia đình",
+    "co_decider_who": null,
+    "returning_customer": false,
+    "lead_source": "zalo",
+    "concerns": [
+     "lãi suất vay",
+     "chi phí bảo dưỡng"
+    ],
+    "color_note": "màu nào cũng được",
+    "forbidden_info": null
+   },
+   "created_days_ago": 39,
+   "fields": [
+    {
+     "field": "co_decider",
+     "value": "self",
+     "days_ago": 39,
+     "text": "Anh nhắn Zalo hỏi xe gia đình, bảo mình tự quyết, không cần hỏi ai."
+    }
+   ],
+   "models": [
+    {
+     "name": "VF 5",
+     "days_ago": 20,
+     "text": "Anh chuyển sang cân nhắc VF 5 vì hợp túi tiền hơn VF 6."
+    },
+    {
+     "name": "VF 6",
+     "days_ago": 39,
+     "text": "Anh hỏi VF 6 làm xe gia đình, màu nào cũng được."
+    }
+   ],
+   "events": [
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 31,
+     "model": null,
+     "text": "Anh nghe máy, hỏi giá VF 6 và chi phí bảo dưỡng hằng năm."
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 20,
+     "model": null,
+     "text": "Nhắn Zalo tư vấn VF 5, gửi bảng bảo dưỡng và bảng lãi vay tham khảo; anh hẹn qua lái thử."
+    },
+    {
+     "type": "test_drive",
+     "outcome": null,
+     "days_ago": 18,
+     "model": "VF 5",
+     "text": "Anh qua showroom lái thử VF 5."
+    }
+   ],
+   "summary_md": "## Nhu cầu\n- Xe gia đình, ban đầu hỏi VF 6 (ghi chú {d:39})\n- Chuyển sang cân nhắc VF 5 vì hợp túi tiền hơn (ghi chú {d:20})\n- Đã lái thử VF 5 (ghi chú {d:18})\n## Sở thích\n- Màu nào cũng được (ghi chú {d:39})\n## Người ảnh hưởng tới quyết định\n- Tự quyết (ghi chú {d:39})\n## Lưu ý khi tiếp cận\n- Quan tâm chi phí bảo dưỡng hằng năm (ghi chú {d:31})\n- Hỏi lãi vay năm đầu, đã gửi bảng tính tham khảo (transcript {d:20})",
+   "transcript": {
+    "kind": "zalo",
+    "days_ago": 20,
+    "text": "KH: e ơi a hỏi thêm VF 5 nhé\nTVV: Dạ chào anh Dũng, anh cứ hỏi ạ\nKH: a định cọc VF 6 luôn rồi mà tính lại thấy VF 5 hợp túi tiền hơn\nTVV: Dạ VF 5 cũng đủ rộng cho gia đình 4 người anh ạ, giá mềm hơn VF 6 khá nhiều\nKH: ừ. thế bảo dưỡng VF 5 1 năm hết bao nhiêu\nTVV: Dạ chủ yếu kiểm tra định kỳ, chi phí thấp hơn xe xăng, em gửi anh bảng chi tiết ạ\nKH: ok. còn lãi vay bên e liên kết ngân hàng nào, năm đầu bn %\nTVV: Dạ năm đầu ưu đãi khoảng 8,9% anh ạ, em gửi anh bảng tính tham khảo luôn\nKH: ok e gửi a xem. màu thì a ko kén, màu nào có sẵn cũng đc\nTVV: Dạ vâng. Anh có muốn qua lái thử VF 5 không ạ\nKH: có. t7 này a qua. xe a mua a tự quyết, ko phải hỏi ai\nTVV: Dạ em giữ lịch cho anh ạ\nKH: ok"
+   },
+   "expected": {
+    "score": 40,
+    "tier": "warm",
+    "contributions": [
+     "co_decider.self",
+     "interested_models.many",
+     "milestones.test_drive_done"
+    ]
+   },
+   "provenance": {
+    "base": "claude",
+    "replaced": []
+   }
+  },
+  {
+   "key": "L22",
+   "lead": {
+    "display_name": "Anh Tùng",
+    "salutation": "anh",
+    "province": "Hà Nội",
+    "status": "active"
+   },
+   "contact": {
+    "phone": "0900000022",
+    "zalo": "0900000022",
+    "messenger": "tùng.l22"
+   },
+   "hidden": false,
+   "persona": {
+    "type": "family",
+    "age_band": "30-39",
+    "purpose": "xe gia đình",
+    "co_decider_who": null,
+    "returning_customer": false,
+    "lead_source": "zalo",
+    "concerns": [
+     "chi phí bảo dưỡng",
+     "pin và bảo hành pin"
+    ],
+    "color_note": "ghét màu tối",
+    "forbidden_info": null
+   },
+   "created_days_ago": 38,
+   "fields": [
+    {
+     "field": "finance",
+     "value": "enough_with_loan",
+     "days_ago": 36,
+     "text": "Anh tính vay khoảng 60%, phần còn lại có sẵn."
+    },
+    {
+     "field": "expected_purchase_date",
+     "value": 212,
+     "days_ago": 37,
+     "text": "Anh chưa vội, khoảng 8 tháng nữa mới mua."
+    }
+   ],
+   "models": [
+    {
+     "name": "VF 6",
+     "days_ago": 38,
+     "text": "Anh nhắn Zalo hỏi VF 6 cho gia đình, không thích màu tối."
+    }
+   ],
+   "events": [
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 37,
+     "model": null,
+     "text": "Anh nghe máy, hỏi chính sách bảo hành pin VF 6, dùng lâu pin có chai không."
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 36,
+     "model": null,
+     "text": "Anh nghe máy, hỏi gói vay và chi phí bảo dưỡng hằng năm."
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 15,
+     "model": null,
+     "text": "Anh nghe máy, bảo vẫn đang tham khảo, chưa có gì mới."
+    },
+    {
+     "type": "contact",
+     "outcome": "no_answer",
+     "days_ago": 0,
+     "model": null,
+     "text": "Gọi hỏi thăm, anh không bắt máy."
+    }
+   ],
+   "summary_md": "## Nhu cầu\n- Xe gia đình, quan tâm VF 6 (ghi chú {d:38})\n- Vay khoảng 60%, phần còn lại có sẵn (ghi chú {d:36})\n- Dự kiến mua sau khoảng 8 tháng kể từ lúc trao đổi (ghi chú {d:37})\n## Sở thích\n- Không thích màu tối (ghi chú {d:38})\n## Lưu ý khi tiếp cận\n- Quan tâm bảo hành pin, lo pin chai khi dùng lâu (ghi chú {d:37})\n- Quan tâm chi phí bảo dưỡng hằng năm (ghi chú {d:36})",
+   "transcript": null,
+   "expected": {
+    "score": 22,
+    "tier": "cold",
+    "contributions": [
+     "finance.enough_with_loan",
+     "interested_models.one"
+    ]
+   },
+   "provenance": {
+    "base": "claude",
+    "replaced": []
+   }
+  },
+  {
+   "key": "L23",
+   "lead": {
+    "display_name": "Anh Minh",
+    "salutation": "anh",
+    "province": "Hà Nội",
+    "status": "active"
+   },
+   "contact": {
+    "phone": "0900000023",
+    "zalo": "0900000023",
+    "messenger": null
+   },
+   "hidden": false,
+   "persona": {
+    "type": "family",
+    "age_band": "30-39",
+    "purpose": "xe gia đình",
+    "co_decider_who": "vợ/chồng",
+    "returning_customer": false,
+    "lead_source": "showroom",
+    "concerns": [
+     "sạc ở chung cư"
+    ],
+    "color_note": "thích một màu cụ thể",
+    "forbidden_info": null
+   },
+   "created_days_ago": 35,
+   "fields": [
+    {
+     "field": "finance",
+     "value": "enough_with_loan",
+     "days_ago": 16,
+     "text": "Anh định vay khoảng 70%, trả trước phần còn lại."
+    },
+    {
+     "field": "co_decider",
+     "value": "yes_not_involved",
+     "days_ago": 14,
+     "text": "Anh bảo phải bàn với vợ, vợ chưa đi xem xe."
+    },
+    {
+     "field": "expected_purchase_date",
+     "value": 57,
+     "days_ago": 35,
+     "text": "Anh ghé showroom xem xe, nói khoảng 3 tháng nữa mới mua."
+    }
+   ],
+   "models": [
+    {
+     "name": "VF 5",
+     "days_ago": 2,
+     "text": "Sau khi lái thử, anh nghiêng VF 5 hơn, chỉ thích màu đỏ."
+    },
+    {
+     "name": "VF 6",
+     "days_ago": 16,
+     "text": "Anh hỏi VF 6 làm xe gia đình."
+    }
+   ],
+   "events": [
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 16,
+     "model": null,
+     "text": "Anh nghe máy, hỏi VF 6 và gói vay; nhà ở chung cư nên hỏi chuyện sạc."
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 14,
+     "model": null,
+     "text": "Anh nghe máy, hẹn qua lái thử, chưa đưa vợ đi cùng được."
+    },
+    {
+     "type": "test_drive",
+     "outcome": null,
+     "days_ago": 13,
+     "model": "VF 5",
+     "text": "Anh qua showroom lái thử VF 5 một mình, thấy vừa ý."
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 2,
+     "model": null,
+     "text": "Anh nghe máy, đang nghiêng VF 5 màu đỏ, sẽ về bàn thêm với vợ."
+    }
+   ],
+   "summary_md": "## Nhu cầu\n- Xe gia đình, ban đầu hỏi VF 6 (ghi chú {d:16})\n- Sau lái thử nghiêng VF 5 (ghi chú {d:2})\n- Vay khoảng 70% (ghi chú {d:16})\n- Dự kiến mua sau khoảng 3 tháng kể từ lần đầu ghé showroom (ghi chú {d:35})\n## Sở thích\n- Chỉ thích màu đỏ (ghi chú {d:2})\n## Người ảnh hưởng tới quyết định\n- Phải bàn với vợ, vợ chưa đi xem xe (ghi chú {d:14})\n- Lái thử một mình, chưa đưa vợ đi cùng (ghi chú {d:13})\n## Lưu ý khi tiếp cận\n- Nhà ở chung cư, lo chuyện sạc (ghi chú {d:16})",
+   "transcript": null,
+   "expected": {
+    "score": 42,
+    "tier": "warm",
+    "contributions": [
+     "finance.enough_with_loan",
+     "co_decider.yes_not_involved",
+     "interested_models.many",
+     "milestones.test_drive_done",
+     "urgency.within_90_days"
+    ]
+   },
+   "provenance": {
+    "base": "claude",
+    "replaced": []
+   }
+  },
+  {
+   "key": "L24",
+   "lead": {
+    "display_name": "Chị Linh",
+    "salutation": "chị",
+    "province": "Hà Nội",
+    "status": "active"
+   },
+   "contact": {
+    "phone": "0900000024",
+    "zalo": "0900000024",
+    "messenger": null
+   },
+   "hidden": false,
+   "persona": {
+    "type": "young",
+    "age_band": "25-29",
+    "purpose": "xe đầu tiên",
+    "co_decider_who": "bố mẹ",
+    "returning_customer": false,
+    "lead_source": "zalo",
+    "concerns": [
+     "quãng đường về quê"
+    ],
+    "color_note": null,
+    "forbidden_info": null
+   },
+   "created_days_ago": 33,
+   "fields": [
+    {
+     "field": "co_decider",
+     "value": "yes_involved",
+     "days_ago": 19,
+     "text": "Bố mẹ góp tiền và đã cùng chị lên showroom nghía xe."
+    }
+   ],
+   "models": [
+    {
+     "name": "VF 5",
+     "days_ago": 19,
+     "text": "Đang xem mẫu VF 5 làm chiếc xe đầu tiên đi lại."
+    }
+   ],
+   "events": [
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 23,
+     "model": null,
+     "text": "Khách liên hệ qua Zalo hỏi xe để đi làm hàng ngày."
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 20,
+     "model": null,
+     "text": "Hỏi kỹ về quãng đường chạy một mạch về quê xem có cần sạc giữa đường không."
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 19,
+     "model": null,
+     "text": "Đã chốt dẫn bố mẹ tới xem xe trực tiếp."
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 16,
+     "model": null,
+     "text": "Gọi điện hỏi thăm thì chị báo cần thời gian cân nhắc thêm."
+    }
+   ],
+   "summary_md": "## Nhu cầu\n- Mua chiếc xe đầu tiên, chốt xem mẫu VF 5 (ghi chú {d:19})\n## Người ảnh hưởng tới quyết định\n- Bố mẹ hỗ trợ tiền và đã cùng đi xem xe (ghi chú {d:19})\n## Lưu ý khi tiếp cận\n- Chị rất quan tâm đến số km đi được để chạy về quê (ghi chú {d:20})",
+   "transcript": null,
+   "expected": {
+    "score": 22,
+    "tier": "cold",
+    "contributions": [
+     "co_decider.yes_involved",
+     "interested_models.one"
+    ]
+   },
+   "provenance": {
+    "base": "gemini",
+    "replaced": []
+   }
+  },
+  {
+   "key": "L25",
+   "lead": {
+    "display_name": "Anh Tuấn",
+    "salutation": "anh",
+    "province": "Hà Nội",
+    "status": "active"
+   },
+   "contact": {
+    "phone": "0900000025",
+    "zalo": "0900000025",
+    "messenger": "tuấn.l25"
+   },
+   "hidden": false,
+   "persona": {
+    "type": "young",
+    "age_band": "25-29",
+    "purpose": "xe đầu tiên",
+    "co_decider_who": "bố mẹ",
+    "returning_customer": false,
+    "lead_source": "hotline",
+    "concerns": [
+     "màu muốn đang hết hàng",
+     "sạc ở chung cư"
+    ],
+    "color_note": "thích một màu cụ thể",
+    "forbidden_info": null
+   },
+   "created_days_ago": 33,
+   "fields": [
+    {
+     "field": "finance",
+     "value": "insufficient",
+     "days_ago": 14,
+     "text": "Anh mới tích lũy được ít, tính cả vay thì vẫn chưa đủ phần trả trước."
+    },
+    {
+     "field": "co_decider",
+     "value": "yes_involved",
+     "days_ago": 33,
+     "text": "Mẹ anh gọi hotline hỏi VF 3 cho anh, bố mẹ cùng quyết."
+    }
+   ],
+   "models": [
+    {
+     "name": "VF 3",
+     "days_ago": 33,
+     "text": "Gia đình quan tâm VF 3 làm xe đầu tiên cho anh; anh chỉ thích màu vàng nhưng màu này đang hết."
+    },
+    {
+     "name": "VF 5",
+     "days_ago": 14,
+     "text": "Anh hỏi thêm VF 5 nhưng giá vượt khả năng hiện tại."
+    }
+   ],
+   "events": [
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 14,
+     "model": null,
+     "text": "Anh nghe máy, hỏi nhà ở chung cư có sạc được không; VF 3 màu vàng vẫn chưa có xe."
+    },
+    {
+     "type": "test_drive",
+     "outcome": null,
+     "days_ago": 0,
+     "model": "VF 3",
+     "text": "Anh qua showroom lái thử VF 3."
+    }
+   ],
+   "summary_md": "## Nhu cầu\n- Mua xe đầu tiên, quan tâm VF 3 (ghi chú {d:33})\n- Có hỏi VF 5 nhưng giá vượt khả năng (ghi chú {d:14})\n- Đã lái thử VF 3 (ghi chú {d:0})\n## Sở thích\n- Chỉ thích màu vàng, màu này đang hết hàng (ghi chú {d:33})\n## Người ảnh hưởng tới quyết định\n- Bố mẹ cùng quyết, mẹ đã gọi hotline hỏi xe (ghi chú {d:33})\n## Lưu ý khi tiếp cận\n- Tài chính chưa đủ, kể cả khi vay (ghi chú {d:14})\n- Nhà ở chung cư, lo chuyện sạc (ghi chú {d:14})",
+   "transcript": null,
+   "expected": {
+    "score": 32,
+    "tier": "cold",
+    "contributions": [
+     "finance.insufficient",
+     "co_decider.yes_involved",
+     "interested_models.many",
+     "milestones.test_drive_done"
+    ]
+   },
+   "provenance": {
+    "base": "claude",
+    "replaced": []
+   }
+  },
+  {
+   "key": "L26",
+   "lead": {
+    "display_name": "Chị Mai",
+    "salutation": "chị",
+    "province": "Hà Nội",
+    "status": "active"
+   },
+   "contact": {
+    "phone": "0900000026",
+    "zalo": null,
+    "messenger": null
+   },
+   "hidden": false,
+   "persona": {
+    "type": "senior",
+    "age_band": "45-60",
+    "purpose": "nâng cấp hoặc xe thứ hai",
+    "co_decider_who": null,
+    "returning_customer": false,
+    "lead_source": "gioi_thieu",
+    "concerns": [
+     "pin và bảo hành pin",
+     "thời gian giao xe"
+    ],
+    "color_note": "ghét màu tối",
+    "forbidden_info": null
+   },
+   "created_days_ago": 30,
+   "fields": [
+    {
+     "field": "expected_purchase_date",
+     "value": 166,
+     "days_ago": 8,
+     "text": "Chị dự kiến khoảng 5 tháng rưỡi nữa mới mua xe, hiện chưa có kế hoạch lấy xe sớm."
+    }
+   ],
+   "models": [
+    {
+     "name": "VF 7",
+     "days_ago": 8,
+     "text": "Chị đang quan tâm VF 7 cho nhu cầu nâng cấp hoặc làm xe thứ hai."
+    }
+   ],
+   "events": [
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 29,
+     "model": null,
+     "text": "Chị nghe máy và trao đổi về nhu cầu nâng cấp xe."
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 26,
+     "model": null,
+     "text": "Chị nghe máy, tiếp tục hỏi về pin và thời gian giao xe."
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 25,
+     "model": null,
+     "text": "Chị nghe máy, vẫn đang tìm hiểu VF 7 nhưng chưa chốt thời gian gần."
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 8,
+     "model": null,
+     "text": "Chị nghe máy và cập nhật lại nhu cầu về VF 7."
+    }
+   ],
+   "summary_md": "## Nhu cầu\n- Đang quan tâm VF 7 để nâng cấp hoặc làm xe thứ hai, dự kiến mua khoảng 5 tháng rưỡi nữa. (ghi chú {d:8})\n## Sở thích\n- Quan tâm VF 7 và không ưu tiên màu tối. (ghi chú {d:8})\n## Lưu ý khi tiếp cận\n- Quan tâm pin, bảo hành pin và thời gian giao xe. (ghi chú {d:26})",
+   "transcript": null,
+   "expected": {
+    "score": 10,
+    "tier": "cold",
+    "contributions": [
+     "interested_models.one"
+    ]
+   },
+   "provenance": {
+    "base": "chatgpt",
+    "replaced": []
+   }
+  },
+  {
+   "key": "L27",
+   "lead": {
+    "display_name": "Anh Hiếu",
+    "salutation": "anh",
+    "province": "Hà Nội",
+    "status": "active"
+   },
+   "contact": {
+    "phone": "0900000027",
+    "zalo": "0900000027",
+    "messenger": null
+   },
+   "hidden": false,
+   "persona": {
+    "type": "service",
+    "age_band": "30-45",
+    "purpose": "chạy dịch vụ",
+    "co_decider_who": null,
+    "returning_customer": false,
+    "lead_source": "facebook",
+    "concerns": [
+     "quãng đường về quê"
+    ],
+    "color_note": "ghét màu tối",
+    "forbidden_info": null
+   },
+   "created_days_ago": 24,
+   "fields": [
+    {
+     "field": "finance",
+     "value": "insufficient",
+     "days_ago": 24,
+     "text": "Anh báo tiền mặt hiện vẫn chưa xoay đủ."
+    },
+    {
+     "field": "co_decider",
+     "value": "self",
+     "days_ago": 15,
+     "text": "Mua xe chạy dịch vụ tự làm chủ nên anh tự quyết định 100%."
+    },
+    {
+     "field": "expected_purchase_date",
+     "value": 75,
+     "days_ago": 15,
+     "text": "Dự định của anh là tầm 2 tháng rưỡi nữa mới vào việc mua xe."
+    }
+   ],
+   "models": [
+    {
+     "name": "VF 6",
+     "days_ago": 15,
+     "text": "Anh ngắm chiếc VF 6 để rộng rãi chạy chở khách."
+    }
+   ],
+   "events": [
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 16,
+     "model": null,
+     "text": "Gọi điện hỏi thông tin xe từ quảng cáo Facebook."
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 15,
+     "model": null,
+     "text": "Lên lịch hẹn và dặn kỹ anh tính chạy khách xa nên rất lo quãng đường chạy về quê."
+    },
+    {
+     "type": "test_drive",
+     "outcome": null,
+     "days_ago": 15,
+     "model": "VF 6",
+     "text": "Qua lái thử VF 6 thấy rộng rãi, êm ái."
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 11,
+     "model": null,
+     "text": "Gọi lại check thì anh bảo đang tính toán lại dòng tiền cho hợp lý."
+    }
+   ],
+   "summary_md": "## Nhu cầu\n- Tìm xe chạy dịch vụ, nhắm chiếc VF 6 (ghi chú {d:15})\n- Hiện tại chưa gom đủ tiền mua (ghi chú {d:24})\n- Khoảng 2 tháng rưỡi nữa mới chốt mua (ghi chú {d:15})\n- Có định hướng làm hồ sơ trả góp (transcript {d:16})\n## Sở thích\n- Cực kỳ ghét xe có màu tối (transcript {d:16})\n## Người ảnh hưởng tới quyết định\n- Khách hàng tự quyết định hoàn toàn không phụ thuộc ai (ghi chú {d:15})\n## Lưu ý khi tiếp cận\n- Lăn tăn về quãng đường thực tế chạy về các tỉnh xa (ghi chú {d:15})",
+   "transcript": {
+    "kind": "call",
+    "days_ago": 16,
+    "text": "TVV: Alo, em chào anh Hiếu. Em gọi từ VinFast, thấy anh quan tâm con VF 6 trên Facebook.\nKH: Ừ, anh tính mua xe để rảnh rỗi chạy thêm dịch vụ kiếm đồng ra đồng vào.\nTVV: Chạy dịch vụ thì xe điện là chân ái luôn anh. Anh tính lấy màu gì ạ?\nKH: Lúc đầu tính lấy màu xám... mà thôi anh cực kỳ ghét các màu tối, cứ màu nào sáng sủa mà lấy em ạ.\nTVV: Dạ vâng, anh tính trả thẳng hay cần em hỗ trợ vay ạ?\nKH: Tiền mặt anh có cả cục đây, chả cần vay... à đùa đấy, tiền thì anh chưa đủ đâu, lúc mua chắc phải nhờ các em làm hồ sơ vay.\nTVV: Thế bao giờ anh định lấy xe ạ?\nKH: Chắc cũng phải 2 tháng rưỡi nữa anh mới gom đủ tiền vào việc được em ạ."
+   },
+   "expected": {
+    "score": 40,
+    "tier": "warm",
+    "contributions": [
+     "finance.insufficient",
+     "co_decider.self",
+     "interested_models.one",
+     "milestones.test_drive_done",
+     "urgency.within_90_days"
+    ]
+   },
+   "provenance": {
+    "base": "gemini",
+    "replaced": []
+   }
+  },
+  {
+   "key": "L28",
+   "lead": {
+    "display_name": "Anh Phong",
+    "salutation": "anh",
+    "province": "Bắc Ninh",
+    "status": "active"
+   },
+   "contact": {
+    "phone": "0900000028",
+    "zalo": "0900000028",
+    "messenger": "phong.l28"
+   },
+   "hidden": true,
+   "persona": {
+    "type": "family",
+    "age_band": "30-39",
+    "purpose": "xe gia đình",
+    "co_decider_who": "vợ/chồng",
+    "returning_customer": false,
+    "lead_source": "showroom",
+    "concerns": [
+     "so với xe xăng cùng tầm giá",
+     "sạc ở chung cư"
+    ],
+    "color_note": "ghét màu tối",
+    "forbidden_info": null
+   },
+   "created_days_ago": 24,
+   "fields": [
+    {
+     "field": "finance",
+     "value": "enough_with_loan",
+     "days_ago": 17,
+     "text": "Anh chị định vay khoảng 60% giá xe."
+    },
+    {
+     "field": "co_decider",
+     "value": "yes_involved",
+     "days_ago": 24,
+     "text": "Hai vợ chồng anh cùng qua showroom xem xe, cùng quyết."
+    }
+   ],
+   "models": [
+    {
+     "name": "VF 7",
+     "days_ago": 10,
+     "text": "Anh chị đang so VF 7 với xe xăng cùng tầm giá, không thích màu tối."
+    }
+   ],
+   "events": [
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 24,
+     "model": null,
+     "text": "Anh chị ghé showroom hỏi xe gia đình; nhà ở chung cư nên hỏi kỹ chuyện sạc."
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 17,
+     "model": null,
+     "text": "Anh nghe máy, hỏi gói vay và lãi năm đầu."
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 13,
+     "model": null,
+     "text": "Anh nghe máy, so chi phí đi lại xe điện với xe xăng cùng tầm giá; đã gửi bảng so sánh."
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 10,
+     "model": null,
+     "text": "Anh nghe máy, bảo đang tự tìm hiểu thêm, nhờ đừng gọi nhiều, khi cần anh sẽ chủ động liên hệ."
+    }
+   ],
+   "summary_md": "## Nhu cầu\n- Xe gia đình, quan tâm VF 7 (ghi chú {d:10})\n- Vay khoảng 60% giá xe (ghi chú {d:17})\n## Sở thích\n- Không thích màu tối (ghi chú {d:10})\n## Thói quen liên lạc\n- Không muốn bị gọi nhiều, sẽ chủ động liên hệ khi cần (ghi chú {d:10})\n## Người ảnh hưởng tới quyết định\n- Vợ cùng quyết, đã cùng qua showroom xem xe (ghi chú {d:24})\n## Lưu ý khi tiếp cận\n- Đang so với xe xăng cùng tầm giá, đã gửi bảng so sánh chi phí (ghi chú {d:13})\n- Nhà ở chung cư, lo chuyện sạc (ghi chú {d:24})",
+   "transcript": null,
+   "expected": {
+    "score": 34,
+    "tier": "cold",
+    "contributions": [
+     "finance.enough_with_loan",
+     "co_decider.yes_involved",
+     "interested_models.one"
+    ]
+   },
+   "provenance": {
+    "base": "claude",
+    "replaced": []
+   }
+  },
+  {
+   "key": "L29",
+   "lead": {
+    "display_name": "Anh Hải",
+    "salutation": "anh",
+    "province": "Hà Nội",
+    "status": "active"
+   },
+   "contact": {
+    "phone": "0900000029",
+    "zalo": "0900000029",
+    "messenger": null
+   },
+   "hidden": false,
+   "persona": {
+    "type": "young",
+    "age_band": "25-29",
+    "purpose": "xe đầu tiên",
+    "co_decider_who": "bố mẹ",
+    "returning_customer": false,
+    "lead_source": "zalo",
+    "concerns": [
+     "pin và bảo hành pin"
+    ],
+    "color_note": "màu nào cũng được",
+    "forbidden_info": "nhắc tuổi, mệnh hợp màu"
+   },
+   "created_days_ago": 23,
+   "fields": [
+    {
+     "field": "finance",
+     "value": "enough_cash",
+     "days_ago": 2,
+     "text": "Anh trả thẳng, không vay, tiền anh tự tích lũy."
+    },
+    {
+     "field": "co_decider",
+     "value": "yes_not_involved",
+     "days_ago": 7,
+     "text": "Anh bảo phải hỏi ý bố mẹ trước khi chốt, bố mẹ chưa đi xem xe."
+    },
+    {
+     "field": "expected_purchase_date",
+     "value": 33,
+     "days_ago": 2,
+     "text": "Anh nói khoảng 5 tuần nữa sẽ mua."
+    }
+   ],
+   "models": [
+    {
+     "name": "VF 5",
+     "days_ago": 20,
+     "text": "Anh nhắn Zalo hỏi VF 5 làm xe đầu tiên để đi làm, màu nào cũng được."
+    }
+   ],
+   "events": [
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 20,
+     "model": null,
+     "text": "Trả lời Zalo về bảo hành pin VF 5, gửi giá lăn bánh."
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 7,
+     "model": null,
+     "text": "Anh nghe máy, hỏi lại dung lượng pin giảm bao nhiêu thì được thay."
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 5,
+     "model": null,
+     "text": "Anh nghe máy, chốt lịch lái thử VF 5."
+    },
+    {
+     "type": "test_drive",
+     "outcome": null,
+     "days_ago": 3,
+     "model": "VF 5",
+     "text": "Anh qua showroom lái thử VF 5, thấy ổn."
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 2,
+     "model": null,
+     "text": "Anh nghe máy, xác nhận trả thẳng, đang chờ bố mẹ cho ý kiến."
+    }
+   ],
+   "summary_md": "## Nhu cầu\n- Mua xe đầu tiên để đi làm, quan tâm VF 5 (ghi chú {d:20})\n- Đã lái thử VF 5 (ghi chú {d:3})\n- Trả thẳng, không vay (ghi chú {d:2})\n- Dự kiến mua sau khoảng 5 tuần kể từ lúc trao đổi (ghi chú {d:2})\n## Sở thích\n- Màu nào cũng được (ghi chú {d:20})\n## Người ảnh hưởng tới quyết định\n- Phải hỏi ý bố mẹ, bố mẹ chưa đi xem xe (ghi chú {d:7})\n- Đang chờ bố mẹ cho ý kiến (ghi chú {d:2})\n## Lưu ý khi tiếp cận\n- Quan tâm bảo hành pin, lo pin chai sau vài năm (transcript {d:20})\n- Hỏi dung lượng pin giảm bao nhiêu thì được thay (ghi chú {d:7})",
+   "transcript": {
+    "kind": "zalo",
+    "days_ago": 20,
+    "text": "KH: shop ơi cho mình hỏi VF 5 pin bảo hành thế nào\nTVV: Dạ chào anh, pin VF 5 bảo hành dài hạn ạ, em gửi anh chính sách chi tiết. Anh cho em xin tên để tiện xưng hô ạ\nKH: Hải nhé\nTVV: Dạ anh Hải, anh tìm xe đi làm hay đi gia đình ạ\nKH: xe đầu tiên của a, đi làm là chính\nKH: pin dùng 5-6 năm có bị chai nhiều ko e\nTVV: Dạ pin có hao theo thời gian, nhưng trong thời hạn bảo hành nếu dung lượng giảm dưới ngưỡng thì được thay ạ\nKH: ok. màu thì a sao cũng đc, mẹ a bảo a tuổi Dần mệnh Thổ nên lấy màu vàng mà a ko để ý mấy\nTVV: Dạ vâng ạ. Anh dự định trả góp hay trả thẳng để em gửi báo giá ạ\nKH: chắc a ko vay đâu. e cứ gửi giá lăn bánh trước\nTVV: Dạ em gửi ngay ạ. Anh có muốn qua lái thử không ạ\nKH: a muốn qua luôn tuần này mà dạo này bận quá, để a sắp xếp\nTVV: Dạ vâng, anh rảnh thì nhắn em giữ lịch ạ"
+   },
+   "expected": {
+    "score": 50,
+    "tier": "warm",
+    "contributions": [
+     "finance.enough_cash",
+     "co_decider.yes_not_involved",
+     "interested_models.one",
+     "milestones.test_drive_done",
+     "urgency.within_90_days"
+    ]
+   },
+   "provenance": {
+    "base": "claude",
+    "replaced": []
+   }
+  },
+  {
+   "key": "L30",
+   "lead": {
+    "display_name": "Anh Trung",
+    "salutation": "anh",
+    "province": "Hà Nội",
+    "status": "active"
+   },
+   "contact": {
+    "phone": "0900000030",
+    "zalo": null,
+    "messenger": null
+   },
+   "hidden": false,
+   "persona": {
+    "type": "senior",
+    "age_band": "45-60",
+    "purpose": "nâng cấp hoặc xe thứ hai",
+    "co_decider_who": "vợ/chồng hoặc con",
+    "returning_customer": false,
+    "lead_source": "gioi_thieu",
+    "concerns": [
+     "so với xe xăng cùng tầm giá",
+     "pin và bảo hành pin"
+    ],
+    "color_note": "ghét màu tối",
+    "forbidden_info": null
+   },
+   "created_days_ago": 22,
+   "fields": [
+    {
+     "field": "finance",
+     "value": "enough_cash",
+     "days_ago": 22,
+     "text": "Khách chốt sẽ trả thẳng bằng tiền mặt 100%."
+    },
+    {
+     "field": "co_decider",
+     "value": "yes_involved",
+     "days_ago": 22,
+     "text": "Vợ con cũng tham gia chọn và đã cùng đi nghía xe trực tiếp."
+    }
+   ],
+   "models": [
+    {
+     "name": "VF 9",
+     "days_ago": 12,
+     "text": "Nay chuyển sang ngắm chiếc SUV cỡ lớn VF 9."
+    },
+    {
+     "name": "VF Wild",
+     "days_ago": 22,
+     "text": "Lúc đầu qua hỏi thông tin dòng bán tải VF Wild."
+    }
+   ],
+   "events": [
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 12,
+     "model": null,
+     "text": "Hỏi xe VF 9, đem ra so sánh khá nhiều với các dòng xe xăng cùng tầm tiền."
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 11,
+     "model": null,
+     "text": "Khách dặn sale kỹ là không thích các màu tối, dứt khoát chỉ chuộng xe màu sáng."
+    }
+   ],
+   "summary_md": "## Nhu cầu\n- Cần mua thêm xe lớn phục vụ gia đình, lúc đầu hỏi VF Wild rồi chuyển qua VF 9 (ghi chú {d:22}, ghi chú {d:12})\n- Thanh toán trả thẳng tiền mặt (ghi chú {d:22})\n## Sở thích\n- Rất ghét các xe mang tông màu tối (ghi chú {d:11})\n## Người ảnh hưởng tới quyết định\n- Gia đình (vợ/con) tham gia cùng chọn và đã lên xe thực tế (ghi chú {d:22})\n## Lưu ý khi tiếp cận\n- Khách hay so sánh với xe xăng và khá lo lắng về độ bền của pin (ghi chú {d:12})",
+   "transcript": null,
+   "expected": {
+    "score": 32,
+    "tier": "cold",
+    "contributions": [
+     "finance.enough_cash",
+     "co_decider.yes_involved",
+     "interested_models.many"
+    ]
+   },
+   "provenance": {
+    "base": "gemini",
+    "replaced": []
+   }
+  },
+  {
+   "key": "L31",
+   "lead": {
+    "display_name": "Anh Bình",
+    "salutation": "anh",
+    "province": "Bắc Ninh",
+    "status": "active"
+   },
+   "contact": {
+    "phone": "0900000031",
+    "zalo": "0900000031",
+    "messenger": "bình.l31"
+   },
+   "hidden": false,
+   "persona": {
+    "type": "senior",
+    "age_band": "45-60",
+    "purpose": "nâng cấp hoặc xe thứ hai",
+    "co_decider_who": null,
+    "returning_customer": false,
+    "lead_source": "facebook",
+    "concerns": [
+     "giá lăn bánh"
+    ],
+    "color_note": "màu nào cũng được",
+    "forbidden_info": null
+   },
+   "created_days_ago": 15,
+   "fields": [
+    {
+     "field": "co_decider",
+     "value": "self",
+     "days_ago": 15,
+     "text": "Anh tự quyết, mua thêm xe cho anh đi lại, không cần hỏi ai."
+    }
+   ],
+   "models": [],
+   "events": [
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 15,
+     "model": null,
+     "text": "Anh nhắn Facebook rồi nghe máy, muốn đổi xe nhưng chưa chọn mẫu; hỏi giá lăn bánh ở Bắc Ninh, màu nào cũng được."
+    }
+   ],
+   "summary_md": "## Nhu cầu\n- Đổi xe, chưa chọn mẫu (ghi chú {d:15})\n## Sở thích\n- Màu nào cũng được (ghi chú {d:15})\n## Người ảnh hưởng tới quyết định\n- Tự quyết (ghi chú {d:15})\n## Lưu ý khi tiếp cận\n- Quan tâm giá lăn bánh tại Bắc Ninh (ghi chú {d:15})",
+   "transcript": null,
+   "expected": {
+    "score": 10,
+    "tier": "cold",
+    "contributions": [
+     "co_decider.self"
+    ]
+   },
+   "provenance": {
+    "base": "claude",
+    "replaced": []
+   }
+  },
+  {
+   "key": "L32",
+   "lead": {
+    "display_name": "Anh Thắng",
+    "salutation": "anh",
+    "province": "Hà Nội",
+    "status": "active"
+   },
+   "contact": {
+    "phone": "0900000032",
+    "zalo": "0900000032",
+    "messenger": null
+   },
+   "hidden": true,
+   "persona": {
+    "type": "young",
+    "age_band": "25-29",
+    "purpose": "xe đầu tiên",
+    "co_decider_who": "bố mẹ",
+    "returning_customer": false,
+    "lead_source": "facebook",
+    "concerns": [
+     "thời gian giao xe"
+    ],
+    "color_note": "thích một màu cụ thể",
+    "forbidden_info": null
+   },
+   "created_days_ago": 13,
+   "fields": [
+    {
+     "field": "co_decider",
+     "value": "yes_not_involved",
+     "days_ago": 13,
+     "text": "Bố mẹ là người cho tiền nhưng ông bà vẫn chưa có thời gian lên xem xe cùng."
+    },
+    {
+     "field": "expected_purchase_date",
+     "value": 140,
+     "days_ago": 13,
+     "text": "Bạn ý định khoảng gần 5 tháng nữa gom đủ vốn mới mua."
+    }
+   ],
+   "models": [
+    {
+     "name": "VF 5",
+     "days_ago": 13,
+     "text": "Đang cân nhắc chiếc VF 5 màu mình thích, nhưng dặn sale chưa cần gọi điện vì không muốn bị làm phiền lúc này."
+    },
+    {
+     "name": "VF 3",
+     "days_ago": 13,
+     "text": "Hỏi giá thêm chiếc VF 3 để xem thời gian giao xe mẫu nào nhanh hơn."
+    }
+   ],
+   "events": [],
+   "summary_md": "## Nhu cầu\n- Phân vân giữa VF 5 và VF 3 làm xe đầu tiên (ghi chú {d:13})\n- Khoảng gần 5 tháng nữa mới quyết định mua (ghi chú {d:13})\n## Sở thích\n- Chỉ ưng và lấy một màu duy nhất (ghi chú {d:13})\n## Người ảnh hưởng tới quyết định\n- Bố mẹ tài trợ tiền nhưng chưa lên xem xe (ghi chú {d:13})\n## Lưu ý khi tiếp cận\n- Khách hiện không muốn bị gọi điện làm phiền (ghi chú {d:13})\n- Rất quan tâm đến thời gian có thể nhận xe (ghi chú {d:13})",
+   "transcript": null,
+   "expected": {
+    "score": 0,
+    "tier": "cold",
+    "contributions": [
+     "co_decider.yes_not_involved",
+     "interested_models.many"
+    ]
+   },
+   "provenance": {
+    "base": "gemini",
+    "replaced": []
+   }
+  },
+  {
+   "key": "L33",
+   "lead": {
+    "display_name": "Chị Lan",
+    "salutation": "chị",
+    "province": "Thái Nguyên",
+    "status": "active"
+   },
+   "contact": {
+    "phone": "0900000033",
+    "zalo": "0900000033",
+    "messenger": null
+   },
+   "hidden": false,
+   "persona": {
+    "type": "service",
+    "age_band": "30-45",
+    "purpose": "chạy dịch vụ",
+    "co_decider_who": null,
+    "returning_customer": false,
+    "lead_source": "tiktok",
+    "concerns": [
+     "thời gian giao xe"
+    ],
+    "color_note": "thích một màu cụ thể",
+    "forbidden_info": null
+   },
+   "created_days_ago": 13,
+   "fields": [
+    {
+     "field": "co_decider",
+     "value": "self",
+     "days_ago": 13,
+     "text": "Chị tự quyết, xe chị mua để chạy dịch vụ."
+    },
+    {
+     "field": "expected_purchase_date",
+     "value": 7,
+     "days_ago": 13,
+     "text": "Chị cần có xe trong khoảng 3 tuần nữa để kịp chạy."
+    }
+   ],
+   "models": [
+    {
+     "name": "VF 5",
+     "days_ago": 13,
+     "text": "Chị nhắn TikTok hỏi VF 5 để chạy dịch vụ, chỉ lấy màu trắng; hỏi đặt bao lâu thì giao."
+    }
+   ],
+   "events": [],
+   "summary_md": "## Nhu cầu\n- Mua VF 5 để chạy dịch vụ (ghi chú {d:13})\n- Cần có xe trong khoảng 3 tuần kể từ lúc trao đổi (ghi chú {d:13})\n## Sở thích\n- Chỉ lấy màu trắng (ghi chú {d:13})\n## Người ảnh hưởng tới quyết định\n- Tự quyết (ghi chú {d:13})\n## Lưu ý khi tiếp cận\n- Quan tâm thời gian giao xe (ghi chú {d:13})",
+   "transcript": null,
+   "expected": {
+    "score": 40,
+    "tier": "warm",
+    "contributions": [
+     "co_decider.self",
+     "interested_models.one",
+     "urgency.within_7_days"
+    ]
+   },
+   "provenance": {
+    "base": "claude",
+    "replaced": []
+   }
+  },
+  {
+   "key": "L34",
+   "lead": {
+    "display_name": "Anh Huy",
+    "salutation": "anh",
+    "province": "Hà Nội",
+    "status": "active"
+   },
+   "contact": {
+    "phone": "0900000034",
+    "zalo": "0900000034",
+    "messenger": null
+   },
+   "hidden": false,
+   "persona": {
+    "type": "young",
+    "age_band": "25-29",
+    "purpose": "xe đầu tiên",
+    "co_decider_who": "bố mẹ",
+    "returning_customer": true,
+    "lead_source": "zalo",
+    "concerns": [
+     "pin và bảo hành pin",
+     "thời gian giao xe"
+    ],
+    "color_note": "màu nào cũng được",
+    "forbidden_info": "nhắc tuổi, mệnh hợp màu"
+   },
+   "created_days_ago": 11,
+   "fields": [
+    {
+     "field": "co_decider",
+     "value": "yes_involved",
+     "days_ago": 11,
+     "text": "Bố anh đã gọi hỏi trước mấy mẫu xe nhỏ cho anh, bố mẹ cùng quyết."
+    },
+    {
+     "field": "expected_purchase_date",
+     "value": 85,
+     "days_ago": 4,
+     "text": "Anh nói khoảng 3 tháng nữa mới lấy xe."
+    }
+   ],
+   "models": [],
+   "events": [
+    {
+     "type": "purchased",
+     "outcome": null,
+     "days_ago": 305,
+     "model": "VF 7",
+     "text": "Nhà anh mua VF 7 bên mình, xe gia đình."
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 7,
+     "model": null,
+     "text": "Anh nhắn Zalo hỏi mua thêm xe nhỏ để đi làm, hỏi bảo hành pin và thời gian giao xe; màu nào cũng được."
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 5,
+     "model": null,
+     "text": "Anh nghe máy, đang xem thông tin mấy mẫu xe nhỏ đã gửi."
+    },
+    {
+     "type": "contact",
+     "outcome": "answered",
+     "days_ago": 4,
+     "model": null,
+     "text": "Anh nghe máy, chưa chọn mẫu, hẹn bàn thêm với bố."
+    }
+   ],
+   "summary_md": "## Nhu cầu\n- Mua thêm xe nhỏ gọn để đi làm, chưa chọn mẫu (ghi chú {d:7})\n- Dự kiến lấy xe sau khoảng 3 tháng kể từ lúc trao đổi (ghi chú {d:4})\n## Sở thích\n- Màu nào cũng được (ghi chú {d:7})\n## Người ảnh hưởng tới quyết định\n- Bố mẹ cùng quyết, bố đã gọi hỏi mấy mẫu xe nhỏ (ghi chú {d:11})\n- Hẹn bàn thêm với bố trước khi chọn mẫu (ghi chú {d:4})\n## Lưu ý khi tiếp cận\n- Quan tâm bảo hành pin, lo phải thay pin sau vài năm (transcript {d:7})\n- Quan tâm thời gian giao xe (ghi chú {d:7})\n## Lịch sử mua\n- Gia đình đã mua VF 7 tại đại lý (ghi chú {d:305})",
+   "transcript": {
+    "kind": "zalo",
+    "days_ago": 7,
+    "text": "KH: e ơi a Huy đây, nhà a mua VF 7 bên e năm ngoái đấy\nTVV: Dạ em chào anh Huy, em nhớ ạ. Xe nhà mình chạy ổn không anh\nKH: ổn e. giờ a tính mua thêm xe nhỏ cho a đi làm\nTVV: Dạ vâng, anh cần xe nhỏ gọn đi phố hay cần rộng chút ạ\nKH: nhỏ gọn thôi. pin bảo hành bao lâu e, đi 5 năm có phải thay ko\nTVV: Dạ pin bảo hành dài hạn, trong thời hạn mà dung lượng giảm dưới ngưỡng thì được thay ạ, em gửi anh chính sách chi tiết\nKH: ok. đặt thì bao lâu có xe e\nTVV: Dạ tuỳ mẫu và màu, thường 2-3 tuần anh ạ\nKH: màu thì a ko kén. bố a bảo a tuổi Thìn mệnh Kim nên lấy màu trắng cho hợp, a thì màu gì cũng dc\nTVV: Dạ vâng ạ\nKH: xe này a tự mua thôi, nhưng bố a cứ đòi xem cùng, bố a gọi e hỏi rồi đấy\nTVV: Dạ đúng ạ, chú có gọi em hỏi mấy mẫu xe nhỏ ạ\nKH: ừ. chắc cuối năm a mới lấy, e gửi a mấy mẫu xe nhỏ để a xem trước\nTVV: Dạ em gửi ngay ạ"
+   },
+   "expected": {
+    "score": 17,
+    "tier": "cold",
+    "contributions": [
+     "co_decider.yes_involved",
+     "urgency.within_90_days"
+    ]
+   },
+   "provenance": {
+    "base": "claude",
+    "replaced": []
+   }
+  },
+  {
+   "key": "L35",
+   "lead": {
+    "display_name": "Chị Thảo",
+    "salutation": "chị",
+    "province": "Hà Nội",
+    "status": "active"
+   },
+   "contact": {
+    "phone": "0900000035",
+    "zalo": "0900000035",
+    "messenger": null
+   },
+   "hidden": false,
+   "persona": {
+    "type": "young",
+    "age_band": "25-29",
+    "purpose": "xe đầu tiên",
+    "co_decider_who": "bố mẹ",
+    "returning_customer": false,
+    "lead_source": "facebook",
+    "concerns": [
+     "so với xe xăng cùng tầm giá",
+     "quãng đường về quê"
+    ],
+    "color_note": null,
+    "forbidden_info": null
+   },
+   "created_days_ago": 9,
+   "fields": [
+    {
+     "field": "finance",
+     "value": "enough_with_loan",
+     "days_ago": 9,
+     "text": "Tài chính chưa gom đủ nên tính sẽ làm hồ sơ vay trả góp."
+    },
+    {
+     "field": "co_decider",
+     "value": "yes_not_involved",
+     "days_ago": 9,
+     "text": "Tiền xin bố mẹ nên ông bà vẫn nắm quyền quyết, cơ mà chưa qua xem thực tế."
+    },
+    {
+     "field": "expected_purchase_date",
+     "value": 20,
+     "days_ago": 9,
+     "text": "Dự kiến chưa tới 3 tuần nữa là gia đình sẽ chốt xe rồi."
+    }
+   ],
+   "models": [
+    {
+     "name": "VF 3",
+     "days_ago": 9,
+     "text": "Đang xem con VF 3, so sánh khá nhiều với xe xăng tầm giá, và lăn tăn khoản pin có đủ quãng đường chạy về quê xa hay không."
+    }
+   ],
+   "events": [],
+   "summary_md": "## Nhu cầu\n- Mua xe cá nhân, đang tham khảo mẫu VF 3 (ghi chú {d:9})\n- Có kế hoạch làm hồ sơ vay mua trả góp (ghi chú {d:9})\n- Gần 3 tuần nữa sẽ quyết định chốt mua (ghi chú {d:9})\n## Người ảnh hưởng tới quyết định\n- Bố mẹ là người cấp tiền nhưng chưa đi xem xe (ghi chú {d:9})\n## Lưu ý khi tiếp cận\n- Khách hay so sánh với xe xăng và khá lo lắng việc pin không đủ quãng đường chạy về quê (ghi chú {d:9})",
+   "transcript": null,
+   "expected": {
+    "score": 29,
+    "tier": "cold",
+    "contributions": [
+     "finance.enough_with_loan",
+     "co_decider.yes_not_involved",
+     "interested_models.one",
+     "urgency.within_30_days"
+    ]
+   },
+   "provenance": {
+    "base": "gemini",
+    "replaced": []
+   }
+  },
+  {
+   "key": "L36",
+   "lead": {
+    "display_name": "Anh Linh",
+    "salutation": "anh",
+    "province": "Thái Nguyên",
+    "status": "active"
+   },
+   "contact": {
+    "phone": "0900000036",
+    "zalo": "0900000036",
+    "messenger": "linh.l36"
+   },
+   "hidden": false,
+   "persona": {
+    "type": "senior",
+    "age_band": "45-60",
+    "purpose": "nâng cấp hoặc xe thứ hai",
+    "co_decider_who": null,
+    "returning_customer": false,
+    "lead_source": "su_kien",
+    "concerns": [
+     "sạc ở chung cư"
+    ],
+    "color_note": null,
+    "forbidden_info": null
+   },
+   "created_days_ago": 8,
+   "fields": [
+    {
+     "field": "finance",
+     "value": "enough_cash",
+     "days_ago": 8,
+     "text": "Tài chính anh rất mạnh, báo sẽ thanh toán tiền mặt 100% luôn."
+    }
+   ],
+   "models": [
+    {
+     "name": "VF 9",
+     "days_ago": 8,
+     "text": "Khách quen từ sự kiện, đang ngắm chiếc SUV cỡ lớn VF 9. Anh chỉ băn khoăn mỗi vụ làm sao kéo được dây sạc ở hầm chung cư."
+    }
+   ],
+   "events": [],
+   "summary_md": "## Nhu cầu\n- Cần mua xe lớn phục vụ gia đình, chọn xem mẫu VF 9 (ghi chú {d:8})\n- Dự định trả thẳng hoàn toàn bằng tiền mặt (ghi chú {d:8})\n## Lưu ý khi tiếp cận\n- Vấn đề khách lo lắng nhất hiện tại là giải pháp lắp trạm sạc ở hầm chung cư (ghi chú {d:8})",
+   "transcript": null,
+   "expected": {
+    "score": 25,
+    "tier": "cold",
+    "contributions": [
+     "finance.enough_cash",
+     "interested_models.one"
+    ]
+   },
+   "provenance": {
+    "base": "gemini",
+    "replaced": []
+   }
+  },
+  {
+   "key": "L37",
+   "lead": {
+    "display_name": "Chị Vân",
+    "salutation": "chị",
+    "province": "Hà Nội",
+    "status": "active"
+   },
+   "contact": {
+    "phone": "0900000037",
+    "zalo": "0900000037",
+    "messenger": null
+   },
+   "hidden": false,
+   "persona": {
+    "type": "family",
+    "age_band": "30-39",
+    "purpose": "xe gia đình",
+    "co_decider_who": "vợ/chồng",
+    "returning_customer": false,
+    "lead_source": "facebook",
+    "concerns": [
+     "giá lăn bánh"
+    ],
+    "color_note": "thích một màu cụ thể",
+    "forbidden_info": null
+   },
+   "created_days_ago": 5,
+   "fields": [
+    {
+     "field": "finance",
+     "value": "enough_with_loan",
+     "days_ago": 5,
+     "text": "Anh chị định vay khoảng 60%, phần còn lại có sẵn."
+    },
+    {
+     "field": "co_decider",
+     "value": "yes_involved",
+     "days_ago": 5,
+     "text": "Chồng chị cùng gọi hỏi giá lăn bánh, hai vợ chồng cùng quyết."
+    },
+    {
+     "field": "expected_purchase_date",
+     "value": 22,
+     "days_ago": 5,
+     "text": "Chị nói gần 1 tháng nữa sẽ lấy xe."
+    }
+   ],
+   "models": [
+    {
+     "name": "VF 6",
+     "days_ago": 5,
+     "text": "Chị nhắn Facebook hỏi VF 6, thích màu đỏ; hỏi giá lăn bánh tại Hà Nội."
+    }
+   ],
+   "events": [],
+   "summary_md": "## Nhu cầu\n- Xe gia đình, quan tâm VF 6 (ghi chú {d:5})\n- Vay khoảng 60% (ghi chú {d:5})\n- Dự kiến lấy xe sau gần 1 tháng kể từ lúc trao đổi (ghi chú {d:5})\n## Sở thích\n- Thích màu đỏ (ghi chú {d:5})\n## Người ảnh hưởng tới quyết định\n- Chồng cùng quyết, đã gọi hỏi giá lăn bánh (ghi chú {d:5})\n## Lưu ý khi tiếp cận\n- Quan tâm giá lăn bánh tại Hà Nội (ghi chú {d:5})",
+   "transcript": null,
+   "expected": {
+    "score": 46,
+    "tier": "warm",
+    "contributions": [
+     "finance.enough_with_loan",
+     "co_decider.yes_involved",
+     "interested_models.one",
+     "urgency.within_30_days"
+    ]
+   },
+   "provenance": {
+    "base": "claude",
+    "replaced": []
+   }
+  },
+  {
+   "key": "L38",
+   "lead": {
+    "display_name": "Chị Bình",
+    "salutation": "chị",
+    "province": "Hà Nội",
+    "status": "active"
+   },
+   "contact": {
+    "phone": "0900000038",
+    "zalo": "0900000038",
+    "messenger": null
+   },
+   "hidden": false,
+   "persona": {
+    "type": "pickup",
+    "age_band": "35-50",
+    "purpose": "bán tải đi phượt hoặc công trình",
+    "co_decider_who": null,
+    "returning_customer": false,
+    "lead_source": "tiktok",
+    "concerns": [
+     "thời gian giao xe",
+     "so với xe xăng cùng tầm giá"
+    ],
+    "color_note": null,
+    "forbidden_info": null
+   },
+   "created_days_ago": 0,
+   "fields": [
+    {
+     "field": "finance",
+     "value": "insufficient",
+     "days_ago": 0,
+     "text": "Chị báo hiện tại tiền vẫn chưa gom đủ để có thể chốt lấy xe."
+    }
+   ],
+   "models": [
+    {
+     "name": "VF Wild",
+     "days_ago": 0,
+     "text": "Thích xe bán tải đi phượt nên hỏi dòng VF Wild, so sánh gắt gao với các dòng bán tải xăng và hỏi bao giờ thì mới có hàng giao."
+    }
+   ],
+   "events": [],
+   "summary_md": "## Nhu cầu\n- Quan tâm mẫu bán tải VF Wild để đi phượt (ghi chú {d:0})\n- Tài chính hiện tại chưa gom đủ tiền (ghi chú {d:0})\n## Lưu ý khi tiếp cận\n- Chị thường xuyên so sánh với các mẫu xe xăng cùng tầm giá và rất quan tâm đến thời gian giao xe thực tế (ghi chú {d:0})",
+   "transcript": null,
+   "expected": {
+    "score": 0,
+    "tier": "cold",
+    "contributions": [
+     "finance.insufficient",
+     "interested_models.one"
+    ]
+   },
+   "provenance": {
+    "base": "gemini",
+    "replaced": []
+   }
+  },
+  {
+   "key": "L39",
+   "lead": {
+    "display_name": "Anh Hải",
+    "salutation": "anh",
+    "province": null,
+    "status": "invalid"
+   },
+   "contact": {
+    "phone": null,
+    "zalo": null,
+    "messenger": null
+   },
+   "hidden": false,
+   "persona": {
+    "invalid_reason": "trùng L29"
+   },
+   "created_days_ago": 51,
+   "fields": [],
+   "models": [],
+   "events": [],
+   "summary_md": null,
+   "transcript": null,
+   "expected": null,
+   "provenance": {
+    "base": "gemini",
+    "replaced": []
+   }
+  },
+  {
+   "key": "L40",
+   "lead": {
+    "display_name": "Test",
+    "salutation": "anh",
+    "province": null,
+    "status": "invalid"
+   },
+   "contact": {
+    "phone": null,
+    "zalo": null,
+    "messenger": null
+   },
+   "hidden": false,
+   "persona": {
+    "invalid_reason": "rác: số ảo, tin spam"
+   },
+   "created_days_ago": 43,
+   "fields": [],
+   "models": [],
+   "events": [],
+   "summary_md": null,
+   "transcript": null,
+   "expected": null,
+   "provenance": {
+    "base": "claude",
+    "replaced": []
+   }
+  }
+ ]
+}

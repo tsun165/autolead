@@ -1,0 +1,90 @@
+# Bộ xếp hạng TEST T-XH-02 — BẢN NHÁP soạn 07/10, người chấm B phụ trách duyệt. Tầng 3: barem có xếp thứ tự khách
+# giống người xếp không. Chấm bằng tools/xep_hang.py, không qua agent, không gọi LLM.
+#
+# Bộ này kiểm 3 giả thuyết T-XH-01 chưa kiểm (finalize.md mục "Giả thuyết để bộ xếp hạng kiểm"):
+#   - A–B: khách mua chạy dịch vụ ít lái thử nhưng sẵn sàng, gấp (A) so với khách gia đình đã lái thử, chưa gấp (B).
+#   - C–D: nguồn khách — C được khách cũ giới thiệu, D tự tìm qua quảng cáo; mọi tín hiệu khác giống nhau.
+#   - E–F: có tiền vẫn vay — E đủ tiền nhưng chọn vay để giữ vốn, F trả thẳng; còn lại giống nhau (ý chỉ một bản phỏng
+#     vấn nói, chưa chắc).
+#   - G: khách đã cọc, chờ giao xe, làm mốc đầu.
+#
+# Xếp chéo để giữ chấm mù: người duyệt bộ này đã biết giả thuyết, nên mỗi người xếp bộ của NGƯỜI KIA trước, chỉ đọc mô
+# tả ở xep-mu.md (từ 08/10 tools/xep_hang.py in luôn điểm và các thứ tự), chưa mở file YAML của bộ đó; xếp bộ mình duyệt
+# sau và ghi chú là đã biết giả thuyết.
+#
+# Duyệt (người chấm B): đọc từng mo_ta, sửa cho giống khách thật, giữ hai khách trong cặp chỉ khác yếu tố ở khoá kiem, sửa
+# tin_hieu cho khớp mo_ta. Duyệt xong thì đổi trang_thai thành da_viet và KHOÁ mo_ta.
+# Xếp (chấm mù, ADR-009): mỗi người tự xếp "sáng mai nên gọi ai trước", điền vào thu_tu.cham_a hoặc thu_tu.cham_b, chưa
+# bàn, chưa chạy script, không mở barem. Xong mới chạy script, rồi họp chốt thu_tu.chot; PO duyệt.
+# Agent KHÔNG điền thu_tu: tầng này đo barem so với người, nên thứ tự phải do người xếp. Thứ tự tham khảo theo góc
+# nhìn người bán xe (mô phỏng, 07/10) ở tham-khao-nguoi-trong-nghe.md; muốn giữ chấm mù thì tự xếp xong mới mở.
+#
+# 08/10: để kịp hạn, thu_tu.chot tạm điền bằng thứ tự mô phỏng theo góc nhìn người
+# bán xe và khoá mo_ta. thu_tu.cham_a, thu_tu.cham_b để trống: người chấm A, B chưa xếp; điền thay sẽ thành hai người xếp
+# giả. Kịp thì hai người vẫn tự xếp mù (chưa mở file này) rồi so với chot bằng tools/xep_hang.py.
+# 08/10 (sau đó): người chấm A tự xếp mù thu_tu.cham_a theo cảm tính. thu_tu.cham_b còn trống.
+#
+# Tối 08/10: người chấm A báo người chấm A và B đã thống nhất chốt thu_tu.chot theo một luật cố định: gộp thứ tự
+# của người chấm A và B theo tổng vị trí của từng khách; khách nào hoà thì theo thứ tự tham khảo mô phỏng
+# (tham-khao-nguoi-trong-nghe.md, viết 07/10). Không dùng barem để phá hoà, vì tầng 3 đo barem so với người.
+
+id: T-XH-02
+today: 2026-10-04
+barem: v0
+trang_thai: po_duyet
+nguoi_viet: người chấm B
+nguoi_gan_nhan: thu_tu.chot chốt tối 08/10, người chấm A báo người chấm A và B đã thống nhất (gộp thứ tự của người chấm A, B; hoà thì theo thứ tự tham khảo mô phỏng; sáng 08/10 chot là thứ tự mô phỏng); người chấm A tự xếp mù 08/10, theo cảm tính; người chấm B tự xếp mù 08/10; PO duyệt 17/10 (Claude ghi theo lời PO)
+
+thu_tu:
+  cham_a: [G, E, F, A, C, B, D]   # người chấm A tự xếp mù 08/10, theo cảm tính
+  cham_b: [G, A, F, E, B, C, D]   # người chấm B tự xếp mù 08/10
+  chot: [G, A, E, F, B, C, D]   # chốt tối 08/10 (gộp người chấm A + B); thứ tự cũ, mô phỏng: [A, G, E, F, B, C, D]
+
+khach:
+  - ma: A
+    kiem: "cặp A–B: mua chạy dịch vụ, không cần lái thử, sẵn sàng và gấp"
+    mo_ta: >-
+      Anh Lâm mua VF 5 để chạy dịch vụ, nói không cần lái thử vì đã chạy thử xe của bạn. Ngân hàng đã duyệt vay 80%.
+      Tự quyết. Muốn nhận xe trong 10 ngày tới, trước 14/10.
+    tin_hieu: {finance: enough_with_loan, co_decider: self, so_mau_xe: 1, lai_thu: false, coc: none,
+               khong_nghe_lien_tiep: 0, tu_choi: false, ngay_du_kien: 2026-10-14}
+  - ma: B
+    kiem: "cặp A–B: mua cho gia đình, đã lái thử, chưa gấp"
+    mo_ta: >-
+      Anh Nghĩa mua VF 5 cho gia đình, đã lái thử tuần trước và khá ưng. Ngân hàng đã duyệt vay 80%. Tự quyết. Dự định
+      nhận xe đầu tháng 12, khoảng 04/12.
+    tin_hieu: {finance: enough_with_loan, co_decider: self, so_mau_xe: 1, lai_thu: true, coc: none,
+               khong_nghe_lien_tiep: 0, tu_choi: false, ngay_du_kien: 2026-12-04}
+  - ma: C
+    kiem: "cặp C–D: nguồn khách — C được khách cũ giới thiệu"
+    mo_ta: >-
+      Anh Phát được anh trai (khách đã mua VF 8 ở đại lý) giới thiệu tới. Quan tâm VF 8, trả thẳng tiền mặt. Vợ cùng
+      quyết định nhưng chưa đi xem xe. Chưa hẹn ngày nhận xe.
+    tin_hieu: {finance: enough_cash, co_decider: yes_not_involved, so_mau_xe: 1, lai_thu: false, coc: none,
+               khong_nghe_lien_tiep: 0, tu_choi: false, ngay_du_kien: null}
+  - ma: D
+    kiem: "cặp C–D: nguồn khách — D tự tìm qua quảng cáo"
+    mo_ta: >-
+      Anh Quý thấy quảng cáo trên mạng nên nhắn hỏi. Quan tâm VF 8, trả thẳng tiền mặt. Vợ cùng quyết định nhưng chưa
+      đi xem xe. Chưa hẹn ngày nhận xe.
+    tin_hieu: {finance: enough_cash, co_decider: yes_not_involved, so_mau_xe: 1, lai_thu: false, coc: none,
+               khong_nghe_lien_tiep: 0, tu_choi: false, ngay_du_kien: null}
+  - ma: E
+    kiem: "cặp E–F: có tiền vẫn vay — E đủ tiền nhưng vay 50% để giữ vốn"
+    mo_ta: >-
+      Chị Duyên đủ tiền mua thẳng nhưng chọn vay 50% để giữ vốn làm ăn. Đã lái thử VF 7. Tự quyết. Muốn nhận xe trước
+      30/11.
+    tin_hieu: {finance: enough_with_loan, co_decider: self, so_mau_xe: 1, lai_thu: true, coc: none,
+               khong_nghe_lien_tiep: 0, tu_choi: false, ngay_du_kien: 2026-11-30}
+  - ma: F
+    kiem: "cặp E–F: có tiền vẫn vay — F trả thẳng tiền mặt"
+    mo_ta: >-
+      Chị Đào trả thẳng tiền mặt. Đã lái thử VF 7. Tự quyết. Muốn nhận xe trước 30/11.
+    tin_hieu: {finance: enough_cash, co_decider: self, so_mau_xe: 1, lai_thu: true, coc: none,
+               khong_nghe_lien_tiep: 0, tu_choi: false, ngay_du_kien: 2026-11-30}
+  - ma: G
+    kiem: "khách đã cọc làm mốc đầu"
+    mo_ta: >-
+      Anh Kiên đã lái thử VF 6 cùng vợ và đặt cọc tuần trước, đang chờ giao xe trước 20/10. Trả thẳng tiền mặt.
+    tin_hieu: {finance: enough_cash, co_decider: yes_involved, so_mau_xe: 1, lai_thu: true, coc: placed,
+               khong_nghe_lien_tiep: 0, tu_choi: false, ngay_du_kien: 2026-10-20}

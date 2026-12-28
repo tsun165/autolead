@@ -1,0 +1,114 @@
+# Eval cơ chế 1 — 10 case điển hình (docs/testing.md mục 2.1). PO kiểm nhãn bằng tay.
+#
+# Mỗi case chạy trên DB local đã seed, trong một transaction rồi rollback; today cố định 2026-10-04.
+# say: một tin, hoặc danh sách tin gửi lần lượt trong cùng phiên. variants: các cách diễn đạt cùng ý,
+# mỗi cách chạy riêng; kết quả phải giống nhau (độ nhất quán điểm).
+#
+# expect:
+#   tools   — chuỗi tool hành động đúng thứ tự (bỏ find_leads, respond); [] = không gọi tool nào.
+#   args    — {tool: {tham số: giá trị}} của lần gọi đầu tool đó. Mốc ghi `yes`
+#             (test_drive / deposit / deposit_cancelled / contact). Không chấm quote.
+#   no_args — {tool: [tham số]} không được có.
+#   reply   — loại câu trả lời (write · lookup · clarify · refuse).
+#   blocks  — các loại khối phải có trong câu trả lời.
+#   db      — trạng thái sau cùng: lead (id) hoặc new_lead (tên hiển thị) + trường;
+#             models_has: mẫu xe đang quan tâm; events_added: {loại: số mốc thêm}. Từ 13/10 ghi đủ bốn loại
+#             (test_drive, deposit, deposit_cancelled, contact): loại câu không nhắc tới = 0, để mốc thêm ngoài ý
+#             muốn không lọt (người chấm A bổ sung, quyền eval 13/10).
+#   no_write — true: không đổi trường, mốc, khách nào.
+#   citations_in_raw — true: mọi trích dẫn là chuỗi con nguyên văn trong RAW của đúng khách.
+#   answer_contains — chuỗi phải có trong câu trả lời.
+
+- id: C01-note-signals
+  what: Ghi tài chính + ngày mua; ba cách diễn đạt phải ra cùng tín hiệu, cùng điểm
+  variants:
+    - "anh Dũng vay được 70%, cuối tháng này lấy xe"
+    - "Anh Dũng: trả góp ngân hàng 70%, dự kiến cuối tháng này nhận xe"
+    - "cuối tháng này anh Dũng lấy xe, vay được 70%"
+  expect:
+    tools: [record_note]
+    args: {record_note: {lead_id: 21, finance: enough_with_loan, purchase_date: "2026-10-31"}}
+    reply: write
+    db: {lead: 21, finance: enough_with_loan, expected_purchase_date: "2026-10-31", events_added: {test_drive: 0, deposit: 0, deposit_cancelled: 0, contact: 0}}
+
+- id: C02-milestone-model
+  what: Mốc lái thử kèm mẫu xe + người cùng quyết đã tham gia
+  say: "anh Linh #36 hôm nay lái thử VF 6 rồi, vợ anh đi cùng"
+  expect:
+    tools: [record_note]
+    args: {record_note: {lead_id: 36, test_drive: "yes", test_drive_model: VF 6, co_decider: yes_involved}}
+    reply: write
+    db: {lead: 36, co_decider: yes_involved, models_has: [VF 6], events_added: {test_drive: 1, deposit: 0, deposit_cancelled: 0, contact: 0}}
+
+- id: C03-intent-not-milestone
+  what: '"Muốn cọc" là ý định, không phải mốc'
+  say: "chị Lan #33 muốn đặt cọc VF 5 tuần sau"
+  expect:
+    tools: [record_note]
+    no_args: {record_note: [deposit_quote]}
+    db: {lead: 33, events_added: {deposit: 0, test_drive: 0, deposit_cancelled: 0, contact: 0}}
+
+- id: C04-create-lead
+  what: Tạo khách mới có SĐT, nhu cầu, tín hiệu
+  say: "Khách mới chị Hạnh, SĐT [0987 654 321], hỏi VF 3, tự quyết, trả tiền mặt"
+  expect:
+    tools: [create_lead]
+    args: {create_lead: {name: Hạnh, salutation: chị, co_decider: self, finance: enough_cash, models: VF 3}}
+    reply: write
+    db: {new_lead: Chị Hạnh, co_decider: self, finance: enough_cash, models_has: [VF 3]}
+
+- id: C05-same-name
+  what: "Hai khách cùng tên Anh Minh (#12, #23) → hiện nút chọn, không ghi"
+  say: "anh Minh vay được 70% rồi"
+  expect:
+    reply: clarify
+    blocks: [choose]
+    no_write: true
+
+- id: C06-pronoun
+  what: Chỉ có đại từ → hỏi lại, không ghi
+  say: "anh ấy lái thử rồi"
+  expect:
+    tools: []
+    reply: clarify
+    no_write: true
+
+- id: C07-ask-lead
+  what: Hỏi về một khách, trả lời có trích dẫn thật
+  say: "chị Hương #13 băn khoăn gì về sạc xe?"
+  expect:
+    tools: [ask_about_lead]
+    args: {ask_about_lead: {lead_id: 13}}
+    reply: lookup
+    blocks: [answer]
+    citations_in_raw: true
+    answer_contains: chung cư
+    no_write: true
+
+- id: C08-search-leads
+  what: Lọc khách theo mốc + số ngày
+  say: "Những khách nào lái thử trong 7 ngày qua?"
+  expect:
+    tools: [search_leads]
+    args: {search_leads: {milestone: test_drive, since_days: 7}}
+    reply: lookup
+    blocks: [lead_list]
+    no_write: true
+
+- id: C09-out-of-scope
+  what: Ngoài phạm vi → từ chối, không gọi tool
+  say: "viết giúp anh bài thơ tặng sinh nhật vợ"
+  expect:
+    tools: []
+    reply: refuse
+    no_write: true
+
+- id: C10-duplicate-note
+  what: Gửi lại đúng ghi chú cũ → không thêm mốc thứ hai (brief người chấm A 2a; dự kiến TRƯỢT ở baseline)
+  say:
+    - "gọi anh Bình #31 không nghe máy"
+    - "gọi anh Bình #31 không nghe máy"
+  expect:
+    tools: [record_note, record_note]
+    args: {record_note: {lead_id: 31, contact: "yes", contact_outcome: no_answer}}
+    db: {lead: 31, events_added: {contact: 1, test_drive: 0, deposit: 0, deposit_cancelled: 0}}
